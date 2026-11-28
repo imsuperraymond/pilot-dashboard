@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
   "week": "第37周",
-  "updatedAt": "2026-11-29T03:33:43+08:00",
+  "updatedAt": "2026-11-29T06:00:33+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -305,6 +305,13 @@
   "intlNews": [
     {
       "source": "BBC中文",
+      "title": "台灣「九合一」選舉BBC視像直播：蔣萬安台北連任 藍綠六都市長平分秋色",
+      "desc": "台灣2026年「九合一」地方選舉與核電政策公投案投票結束，BBC中文邀請專家學者點評，並連線選後集會現場，與你緊貼開票過程。",
+      "date": "2026-11-28",
+      "link": "https://www.bbc.com/zhongwen/articles/cwkgry00vk48o/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
       "title": "台灣九合一選舉：沈伯洋承認敗選 蔣萬安連任台北市長",
       "desc": "台灣1965萬選民將票選縣市長、地方議員、鄉鎮村里長等將近1.11萬名公職人員，同時公投決定日後能源政策。",
       "date": "2026-11-28",
@@ -323,13 +330,6 @@
       "desc": "China's immense clout now also has the flex of soft power. Critics and dissidents say their voices are being drowned out.",
       "date": "2026-11-28",
       "link": "https://www.bbc.com/zhongwen/articles/cqrmgenjvkgxo/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "台灣「九合一」選舉BBC視像直播",
-      "desc": "BBC中文在台灣「九合一」選舉投票結束後進行視像直播，除了專家分析選舉結果，亦會在投票站和競選總部進行現場報道。",
-      "date": "2026-11-28",
-      "link": "https://www.bbc.com/zhongwen/articles/cwkgry00vk48o/trad?at_medium=RSS"
     },
     {
       "source": "The Loadstar",
