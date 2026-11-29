@@ -1,7 +1,7 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "week": "第37周",
-  "updatedAt": "2026-11-29T23:59:08+08:00",
+  "updatedAt": "2026-11-30T01:21:48+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -311,6 +311,13 @@
       "link": "https://www.freightwaves.com/news/borderlands-mexico-tariffs-squeeze-north-american-automakers-as-chinese-rivals-gain-ground"
     },
     {
+      "source": "The Loadstar",
+      "title": "News in Brief Podcast | Week 47 | Pre-CNY contracting and DAWB woes",
+      "desc": "https://youtu.be/3lESHBPLjYQ To lock in ocean freight rates or wait until after Chinese New Year? And are smaller air freight forwarders being squeeze",
+      "date": "2026-11-29",
+      "link": "https://theloadstar.com/news-in-brief-podcast-week-47-pre-cny-contracting-and-dawb-woes/"
+    },
+    {
       "source": "BBC中文",
       "title": "台灣「九合一」選舉結果分析：蔣萬安連任、綠營翻轉六縣市、各黨備戰2028",
       "desc": "最受矚目的台北市長選戰中，爭取連任的國民黨候選人蔣萬安勝出。但民進黨候選人沈伯洋創下民進黨近兩屆在台北最佳成績。他在選戰中掀起的「洋流」效應，有助擴大民進黨支持基礎，帶動其他縣市選情。",
@@ -337,13 +344,6 @@
       "desc": "由英國和以色列公司組成的合資企業即將開始勘探石油和天然氣，但阿根廷以維護其主權為由試圖阻止該項目。",
       "date": "2026-11-29",
       "link": "https://www.bbc.com/zhongwen/articles/c933grlrzr26o/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "台灣九合一選舉：沈伯洋承認敗選 蔣萬安連任台北市長",
-      "desc": "台灣1965萬選民將票選縣市長、地方議員、鄉鎮村里長等將近1.11萬名公職人員，同時公投決定日後能源政策。",
-      "date": "2026-11-28",
-      "link": "https://www.bbc.com/zhongwen/live/c60evlqlpx32t/trad?at_medium=RSS"
     }
   ],
   "tpv": [
