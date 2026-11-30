@@ -1,7 +1,7 @@
 {
   "date": "2026-11-30",
   "week": "第37周",
-  "updatedAt": "2026-11-30T18:48:01+08:00",
+  "updatedAt": "2026-11-30T22:56:02+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -305,45 +305,45 @@
   "intlNews": [
     {
       "source": "The Loadstar",
-      "title": "DHL, K+N et al: your warehouse AI runs on chips Washington just embargoed",
-      "desc": "Make no mistake: US export controls are creating a two-tier compute world – and global logistics operators are about to discover they have a new infra",
+      "title": "OceanX: Net zero dead?; reliability sucks; forwarding M&A no ‘Kindergeburtstag’; Freightos",
+      "desc": "Another round of tariffs, that’s the latest pre-Christmas present we got. Nothing takes effect before late January, but it seems time to punch all key",
       "date": "2026-11-30",
-      "link": "https://theloadstar.com/dhl-kn-et-al-your-warehouse-ai-runs-on-chips-washington-just-embargoed/"
+      "link": "https://theloadstar.com/oceanx-net-zero-dead-reliability-sucks-forwarding-m-freightos/"
     },
     {
       "source": "The Loadstar",
-      "title": "Peter Tirschwell: New Mærsk worldview comes into focus",
-      "desc": "Peter Tirschwell writes: The new strategy and worldview of A.P. Moller – Maersk, hinted at in recent months, has now been fully unveiled. It boils dow",
+      "title": "EXCLUSIVE: DP World delays and rising charges ‘could put hauliers out of business’",
+      "desc": "Hauliers using London Gateway and Southampton are losing work thanks to port delays – and having to pay extra to salvage jobs when they cannot get the",
       "date": "2026-11-30",
-      "link": "https://theloadstar.com/peter-tirschwell-new-maersk-worldview-comes-into-focus/"
+      "link": "https://theloadstar.com/dp-world-delays-and-rising-charges-could-put-hauliers-out-of-business/"
     },
     {
-      "source": "BBC中文",
-      "title": "台灣「返核」浪潮：核電公投高票通過 ，如何影響2028總統大選？",
-      "desc": "有學者向BBC中文表示，這次在地方選舉很少討論核電議題下，公投同意票仍創下歷次「核電公投」新高，反映民眾對重啟核能有高度共識，當中包括部分民進黨支持者。",
+      "source": "FreightWaves",
+      "title": "TransUnion says aging drivers, high diesel raise commercial auto insurance risk",
+      "desc": "TransUnion's 2027 insurance outlook says older drivers aging out and diesel near $6 a gallon are tightening fleet margins and raising risk for commerc",
       "date": "2026-11-30",
-      "link": "https://www.bbc.com/zhongwen/articles/c69vw1degvg1o/trad?at_medium=RSS"
+      "link": "https://www.freightwaves.com/news/transunion-insurance-outlook-aging-truck-drivers"
     },
     {
-      "source": "BBC中文",
-      "title": "國際刑警組織「銀色通緝令」：新機制會否被中國、俄羅斯濫用？",
-      "desc": "儘管中方及香港官員強調，即將通過的銀色通緝令能有效針對網絡詐騙等跨國犯罪，但該機制仍引來被濫用的風險和擔憂。",
+      "source": "FreightWaves",
+      "title": "Hormuz crisis pushes container shipping spot rates up 300% to US West Coast",
+      "desc": "Xeneta data shows Asia–U.S. West Coast ocean spot rates still more than triple pre-war levels, even after recent declines. The post Hormuz crisis push",
       "date": "2026-11-30",
-      "link": "https://www.bbc.com/zhongwen/articles/c6074md4x093o/trad?at_medium=RSS"
+      "link": "https://www.freightwaves.com/news/hormuz-crisis-pushes-container-shipping-spot-rates-up-300-to-us-west-coast"
     },
     {
-      "source": "BBC中文",
-      "title": "西班牙大選變天：右翼聯盟國會過半 終結桑切斯八年執政",
-      "desc": "西班牙大選右翼政黨人民黨奪132席，與極右翼Vox合計184席過半，終結首相桑切斯執政八年。投票率逾78%創高。",
+      "source": "The Loadstar",
+      "title": "Mumbai airfreight rates soar as freighters divert from airport bottlenecks",
+      "desc": "Indian air cargo industry stakeholders are reporting serious supply chain disruption to freight moving in and out of Mumbai as many committed freighte",
       "date": "2026-11-30",
-      "link": "https://www.bbc.com/zhongwen/articles/cmze76l62ewpo/trad?at_medium=RSS"
+      "link": "https://theloadstar.com/mumbai-airfreight-rates-soar-as-freighters-divert-from-airport-bottlenecks/"
     },
     {
-      "source": "BBC中文",
-      "title": "被美防長赫格塞斯稱為導師的牧師，主張廢除女性投票權",
-      "desc": "美國保守派牧師威爾遜主張取消女性投票權，改行「家庭投票」。他獲國防部長赫格塞思稱讚為導師，其觀點雖屬邊緣，卻在保守基督徒中逐漸擴散。",
+      "source": "The Loadstar",
+      "title": "Three million teu of box ship capacity unavailable to shippers last month",
+      "desc": "Almost 3m teu of containership capacity was effectively unavailable to shippers in October, as deteriorating schedule reliability masked the true exte",
       "date": "2026-11-30",
-      "link": "https://www.bbc.com/zhongwen/articles/c6m2lvyxgvkeo/trad?at_medium=RSS"
+      "link": "https://theloadstar.com/three-million-teu-of-box-ship-capacity-unavailable-to-shippers-last-month/"
     }
   ],
   "tpv": [
