@@ -1,7 +1,7 @@
 {
   "date": "2026-12-01",
   "week": "第37周",
-  "updatedAt": "2026-12-01T01:47:00+08:00",
+  "updatedAt": "2026-12-01T03:55:08+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -311,25 +311,18 @@
       "link": "https://theloadstar.com/oceanx-net-zero-dead-reliability-sucks-forwarding-m-freightos/"
     },
     {
+      "source": "FreightWaves",
+      "title": "CargoNet warns cargo thieves are getting hired by trucking companies to steal freight",
+      "desc": "Criminals posing as drivers and dispatchers are exploiting legitimate hiring practices to access trucking company systems. CargoNet warns these scheme",
+      "date": "2026-11-30",
+      "link": "https://www.freightwaves.com/news/cargonet-warns-cargo-thieves-are-getting-hired-by-trucking-companies-to-steal-freight"
+    },
+    {
       "source": "The Loadstar",
       "title": "EXCLUSIVE: DP World delays and rising charges ‘could put hauliers out of business’",
       "desc": "Hauliers using London Gateway and Southampton are losing work thanks to port delays – and having to pay extra to salvage jobs when they cannot get the",
       "date": "2026-11-30",
       "link": "https://theloadstar.com/dp-world-delays-and-rising-charges-could-put-hauliers-out-of-business/"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "TransUnion says aging drivers, high diesel raise commercial auto insurance risk",
-      "desc": "TransUnion's 2027 insurance outlook says older drivers aging out and diesel near $6 a gallon are tightening fleet margins and raising risk for commerc",
-      "date": "2026-11-30",
-      "link": "https://www.freightwaves.com/news/transunion-insurance-outlook-aging-truck-drivers"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Hormuz crisis pushes container shipping spot rates up 300% to US West Coast",
-      "desc": "Xeneta data shows Asia–U.S. West Coast ocean spot rates still more than triple pre-war levels, even after recent declines. The post Hormuz crisis push",
-      "date": "2026-11-30",
-      "link": "https://www.freightwaves.com/news/hormuz-crisis-pushes-container-shipping-spot-rates-up-300-to-us-west-coast"
     },
     {
       "source": "The Loadstar",
@@ -344,6 +337,13 @@
       "desc": "Almost 3m teu of containership capacity was effectively unavailable to shippers in October, as deteriorating schedule reliability masked the true exte",
       "date": "2026-11-30",
       "link": "https://theloadstar.com/three-million-teu-of-box-ship-capacity-unavailable-to-shippers-last-month/"
+    },
+    {
+      "source": "The Loadstar",
+      "title": "DHL, K+N et al: your warehouse AI runs on chips Washington just embargoed",
+      "desc": "Make no mistake: US export controls are creating a two-tier compute world – and global logistics operators are about to discover they have a new infra",
+      "date": "2026-11-30",
+      "link": "https://theloadstar.com/dhl-kn-et-al-your-warehouse-ai-runs-on-chips-washington-just-embargoed/"
     }
   ],
   "tpv": [
