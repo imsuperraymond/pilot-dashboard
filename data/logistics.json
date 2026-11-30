@@ -1,7 +1,7 @@
 {
   "date": "2026-11-30",
   "week": "第37周",
-  "updatedAt": "2026-11-30T18:01:51+08:00",
+  "updatedAt": "2026-11-30T18:48:01+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -311,6 +311,27 @@
       "link": "https://theloadstar.com/dhl-kn-et-al-your-warehouse-ai-runs-on-chips-washington-just-embargoed/"
     },
     {
+      "source": "The Loadstar",
+      "title": "Peter Tirschwell: New Mærsk worldview comes into focus",
+      "desc": "Peter Tirschwell writes: The new strategy and worldview of A.P. Moller – Maersk, hinted at in recent months, has now been fully unveiled. It boils dow",
+      "date": "2026-11-30",
+      "link": "https://theloadstar.com/peter-tirschwell-new-maersk-worldview-comes-into-focus/"
+    },
+    {
+      "source": "BBC中文",
+      "title": "台灣「返核」浪潮：核電公投高票通過 ，如何影響2028總統大選？",
+      "desc": "有學者向BBC中文表示，這次在地方選舉很少討論核電議題下，公投同意票仍創下歷次「核電公投」新高，反映民眾對重啟核能有高度共識，當中包括部分民進黨支持者。",
+      "date": "2026-11-30",
+      "link": "https://www.bbc.com/zhongwen/articles/c69vw1degvg1o/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "國際刑警組織「銀色通緝令」：新機制會否被中國、俄羅斯濫用？",
+      "desc": "儘管中方及香港官員強調，即將通過的銀色通緝令能有效針對網絡詐騙等跨國犯罪，但該機制仍引來被濫用的風險和擔憂。",
+      "date": "2026-11-30",
+      "link": "https://www.bbc.com/zhongwen/articles/c6074md4x093o/trad?at_medium=RSS"
+    },
+    {
       "source": "BBC中文",
       "title": "西班牙大選變天：右翼聯盟國會過半 終結桑切斯八年執政",
       "desc": "西班牙大選右翼政黨人民黨奪132席，與極右翼Vox合計184席過半，終結首相桑切斯執政八年。投票率逾78%創高。",
@@ -323,27 +344,6 @@
       "desc": "美國保守派牧師威爾遜主張取消女性投票權，改行「家庭投票」。他獲國防部長赫格塞思稱讚為導師，其觀點雖屬邊緣，卻在保守基督徒中逐漸擴散。",
       "date": "2026-11-30",
       "link": "https://www.bbc.com/zhongwen/articles/c6m2lvyxgvkeo/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "獨自上高級餐廳，為何成為「照顧自己」的新潮流？",
-      "desc": "在英國，許多人開始獨自上館子用餐，有人說這讓自己感覺更有力量，是一種「照護自己」的行為。",
-      "date": "2026-11-30",
-      "link": "https://www.bbc.com/zhongwen/articles/c539g7vwwv2do/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "金正恩將訪華，中方首次定性為「國事訪問」",
-      "desc": "國事訪問是指國家元首應他國元首邀請進行的訪問，接待規格最高，一般都會舉行隆重的歡迎儀式，包括奏兩國國歌、檢閱儀仗隊、鳴放21響禮炮等。",
-      "date": "2026-11-30",
-      "link": "https://www.bbc.com/zhongwen/articles/cmly741wqgnlo/trad?at_medium=RSS"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground",
-      "desc": "Former Toyota Mexico CEO Luis Lozano says the U.S., Mexico and Canada need a unified industrial and trade strategy to compete with competition from Ch",
-      "date": "2026-11-29",
-      "link": "https://www.freightwaves.com/news/borderlands-mexico-tariffs-squeeze-north-american-automakers-as-chinese-rivals-gain-ground"
     }
   ],
   "tpv": [
