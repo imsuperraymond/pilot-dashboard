@@ -1,7 +1,7 @@
 {
   "date": "2026-11-30",
   "week": "第37周",
-  "updatedAt": "2026-11-30T06:16:28+08:00",
+  "updatedAt": "2026-11-30T14:05:28+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,6 +304,27 @@
   ],
   "intlNews": [
     {
+      "source": "BBC中文",
+      "title": "被美防長赫格塞斯稱為導師的牧師，主張廢除女性投票權",
+      "desc": "美國保守派牧師威爾遜主張取消女性投票權，改行「家庭投票」。他獲國防部長赫格塞思稱讚為導師，其觀點雖屬邊緣，卻在保守基督徒中逐漸擴散。",
+      "date": "2026-11-30",
+      "link": "https://www.bbc.com/zhongwen/articles/c6m2lvyxgvkeo/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "獨自上高級餐廳，為何成為「照顧自己」的新潮流？",
+      "desc": "在英國，許多人開始獨自上館子用餐，有人說這讓自己感覺更有力量，是一種「照護自己」的行為。",
+      "date": "2026-11-30",
+      "link": "https://www.bbc.com/zhongwen/articles/c539g7vwwv2do/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "金正恩將訪華，中方首次定性為「國事訪問」",
+      "desc": "國事訪問是指國家元首應他國元首邀請進行的訪問，接待規格最高，一般都會舉行隆重的歡迎儀式，包括奏兩國國歌、檢閱儀仗隊、鳴放21響禮炮等。",
+      "date": "2026-11-30",
+      "link": "https://www.bbc.com/zhongwen/articles/cmly741wqgnlo/trad?at_medium=RSS"
+    },
+    {
       "source": "FreightWaves",
       "title": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground",
       "desc": "Former Toyota Mexico CEO Luis Lozano says the U.S., Mexico and Canada need a unified industrial and trade strategy to compete with competition from Ch",
@@ -323,27 +344,6 @@
       "desc": "最受矚目的台北市長選戰中，爭取連任的國民黨候選人蔣萬安勝出。但民進黨候選人沈伯洋創下民進黨近兩屆在台北最佳成績。他在選戰中掀起的「洋流」效應，有助擴大民進黨支持基礎，帶動其他縣市選情。",
       "date": "2026-11-29",
       "link": "https://www.bbc.com/zhongwen/articles/cqr7g0k8ek4no/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "台灣地方選舉：16字全名「王妃」如何高票當選桃園市議員？",
-      "desc": "台灣開票夜反覆唱出十六字全名。「王妃天崩開局穿越整頓霸凌者佀廣洋」在桃園一選區何以拿下最高票。尋找她及其他素人參政的小商人又是誰？為何二戰二勝？",
-      "date": "2026-11-29",
-      "link": "https://www.bbc.com/zhongwen/articles/cmwy4lkq7jq7o/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "鞋盒內「一文不值」的中國老銀元 以2.8萬英鎊拍賣成交",
-      "desc": "這12枚在鞋盒中發現的罕見中國銀元，曾被原主人視為「一文不值」。",
-      "date": "2026-11-29",
-      "link": "https://www.bbc.com/zhongwen/articles/cqd017e13kp4o/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "英阿福克蘭群島爭議再起 阿根廷叫停石油鑽探遭駁回",
-      "desc": "由英國和以色列公司組成的合資企業即將開始勘探石油和天然氣，但阿根廷以維護其主權為由試圖阻止該項目。",
-      "date": "2026-11-29",
-      "link": "https://www.bbc.com/zhongwen/articles/c933grlrzr26o/trad?at_medium=RSS"
     }
   ],
   "tpv": [
