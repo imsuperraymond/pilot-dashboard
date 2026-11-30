@@ -1,7 +1,7 @@
 {
   "date": "2026-11-30",
   "week": "第37周",
-  "updatedAt": "2026-11-30T14:05:28+08:00",
+  "updatedAt": "2026-11-30T18:01:51+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,6 +304,20 @@
   ],
   "intlNews": [
     {
+      "source": "The Loadstar",
+      "title": "DHL, K+N et al: your warehouse AI runs on chips Washington just embargoed",
+      "desc": "Make no mistake: US export controls are creating a two-tier compute world – and global logistics operators are about to discover they have a new infra",
+      "date": "2026-11-30",
+      "link": "https://theloadstar.com/dhl-kn-et-al-your-warehouse-ai-runs-on-chips-washington-just-embargoed/"
+    },
+    {
+      "source": "BBC中文",
+      "title": "西班牙大選變天：右翼聯盟國會過半 終結桑切斯八年執政",
+      "desc": "西班牙大選右翼政黨人民黨奪132席，與極右翼Vox合計184席過半，終結首相桑切斯執政八年。投票率逾78%創高。",
+      "date": "2026-11-30",
+      "link": "https://www.bbc.com/zhongwen/articles/cmze76l62ewpo/trad?at_medium=RSS"
+    },
+    {
       "source": "BBC中文",
       "title": "被美防長赫格塞斯稱為導師的牧師，主張廢除女性投票權",
       "desc": "美國保守派牧師威爾遜主張取消女性投票權，改行「家庭投票」。他獲國防部長赫格塞思稱讚為導師，其觀點雖屬邊緣，卻在保守基督徒中逐漸擴散。",
@@ -330,20 +344,6 @@
       "desc": "Former Toyota Mexico CEO Luis Lozano says the U.S., Mexico and Canada need a unified industrial and trade strategy to compete with competition from Ch",
       "date": "2026-11-29",
       "link": "https://www.freightwaves.com/news/borderlands-mexico-tariffs-squeeze-north-american-automakers-as-chinese-rivals-gain-ground"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "News in Brief Podcast | Week 47 | Pre-CNY contracting and DAWB woes",
-      "desc": "https://youtu.be/3lESHBPLjYQ To lock in ocean freight rates or wait until after Chinese New Year? And are smaller air freight forwarders being squeeze",
-      "date": "2026-11-29",
-      "link": "https://theloadstar.com/news-in-brief-podcast-week-47-pre-cny-contracting-and-dawb-woes/"
-    },
-    {
-      "source": "BBC中文",
-      "title": "台灣「九合一」選舉結果分析：蔣萬安連任、綠營翻轉六縣市、各黨備戰2028",
-      "desc": "最受矚目的台北市長選戰中，爭取連任的國民黨候選人蔣萬安勝出。但民進黨候選人沈伯洋創下民進黨近兩屆在台北最佳成績。他在選戰中掀起的「洋流」效應，有助擴大民進黨支持基礎，帶動其他縣市選情。",
-      "date": "2026-11-29",
-      "link": "https://www.bbc.com/zhongwen/articles/cqr7g0k8ek4no/trad?at_medium=RSS"
     }
   ],
   "tpv": [
