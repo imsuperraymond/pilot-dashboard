@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
   "week": "第37周",
-  "updatedAt": "2026-12-02T02:19:45+08:00",
+  "updatedAt": "2026-12-02T06:16:02+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -305,10 +305,10 @@
   "intlNews": [
     {
       "source": "FreightWaves",
-      "title": "Freight fraud thrives when employees rely on technology without understanding the risk",
-      "desc": "A legitimate trucking company can still present a fraudulent transaction. Consistent verification processes, clear escalation procedures and sound jud",
+      "title": "More than a third of Port of Long Beach import containers wait 9 days or more for rail",
+      "desc": "More than a third of import containers at LA-Long Beach wait 9 or more days to move inland by rail. The post More than a third of Port of Long Beach i",
       "date": "2026-12-01",
-      "link": "https://www.freightwaves.com/news/freight-fraud-thrives-when-employees-rely-on-technology-without-understanding-the-risk"
+      "link": "https://www.freightwaves.com/news/more-than-a-third-of-port-of-long-beach-import-containers-wait-9-days-or-more-for-rail"
     },
     {
       "source": "The Loadstar",
@@ -316,6 +316,13 @@
       "desc": "DHL’s global head of ocean freight Casper Ellerbaek writes: Most teams review unit price and factory capacity long before they test how cargo will mov",
       "date": "2026-12-01",
       "link": "https://theloadstar.com/casper-ellerbaek-when-supplier-diversification-creates-the-illusion-of-resilience/"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "Augment raises $100 million to expand AI agents across freight and distribution",
+      "desc": "San Francisco-based Augment will use the funding to advance Augie, its AI agent platform for automating workflows across logistics and wholesale distr",
+      "date": "2026-12-01",
+      "link": "https://www.freightwaves.com/news/augment-raises-100-million-to-expand-ai-agents-across-freight-and-distribution"
     },
     {
       "source": "The Loadstar",
@@ -326,24 +333,17 @@
     },
     {
       "source": "FreightWaves",
+      "title": "Bonds to buy RXO ready to roll at C.H. Robinson; ratings agencies check in",
+      "desc": "C.H. Robinson is on the verge of its $3 billion debt offering to finance the acquisition of RXO, with the two key bond ratings agencies holding the co",
+      "date": "2026-12-01",
+      "link": "https://www.freightwaves.com/news/bonds-to-buy-rxo-ready-to-roll-at-c-h-robinson-ratings-agencies-check-in"
+    },
+    {
+      "source": "FreightWaves",
       "title": "U.S. manufacturing sees 11th month of expansion; 55.4 PMI beats consensus",
       "desc": "Despite cost pressures, U.S. manufacturing activity expanded for an 11th consecutive month in November with positive readings across all five key indi",
       "date": "2026-12-01",
       "link": "https://www.freightwaves.com/news/manufacturing-activity-logs-11th-month-of-expansion-55-4-beats-consensus"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Transpac rates still on the slide, despite prospect of more US tariffs",
-      "desc": "The new round of US tariffs is unlikely to arrest the decline in transpacific rates, even though another round of front-loading could occur. On 25 Nov",
-      "date": "2026-12-01",
-      "link": "https://theloadstar.com/transpac-rates-still-on-the-slide-despite-prospect-of-more-us-tariffs/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "FedEx’s InPost bet shows last-mile ‘delivery problem’ needs a solution",
-      "desc": "For decades, logistics companies have tried to outsource the cost and legal risks of residential delivery. Parcel lockers offer a different propositio",
-      "date": "2026-12-01",
-      "link": "https://theloadstar.com/fedexs-inpost-bet-shows-last-mile-delivery-problem-needs-a-solution/"
     }
   ],
   "tpv": [
