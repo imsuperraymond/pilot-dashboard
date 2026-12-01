@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "week": "第37周",
-  "updatedAt": "2026-12-01T22:12:22+08:00",
+  "updatedAt": "2026-12-02T01:36:03+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,11 +304,32 @@
   ],
   "intlNews": [
     {
+      "source": "FreightWaves",
+      "title": "Freight fraud thrives when employees rely on technology without understanding the risk",
+      "desc": "A legitimate trucking company can still present a fraudulent transaction. Consistent verification processes, clear escalation procedures and sound jud",
+      "date": "2026-12-01",
+      "link": "https://www.freightwaves.com/news/freight-fraud-thrives-when-employees-rely-on-technology-without-understanding-the-risk"
+    },
+    {
+      "source": "The Loadstar",
+      "title": "Casper Ellerbaek: when supplier diversification creates the illusion of resilience",
+      "desc": "DHL’s global head of ocean freight Casper Ellerbaek writes: Most teams review unit price and factory capacity long before they test how cargo will mov",
+      "date": "2026-12-01",
+      "link": "https://theloadstar.com/casper-ellerbaek-when-supplier-diversification-creates-the-illusion-of-resilience/"
+    },
+    {
       "source": "The Loadstar",
       "title": "Gemini partners to cut more port calls as congestion drags down reliability",
       "desc": "Hapag-Lloyd and Maersk’s Gemini Cooperation is set to further reduce the number of port calls on some of its mainline services as persistent congestio",
       "date": "2026-12-01",
       "link": "https://theloadstar.com/gemini-partners-to-cut-more-port-calls-as-congestion-drags-down-reliability/"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "U.S. manufacturing sees 11th month of expansion; 55.4 PMI beats consensus",
+      "desc": "Despite cost pressures, U.S. manufacturing activity expanded for an 11th consecutive month in November with positive readings across all five key indi",
+      "date": "2026-12-01",
+      "link": "https://www.freightwaves.com/news/manufacturing-activity-logs-11th-month-of-expansion-55-4-beats-consensus"
     },
     {
       "source": "The Loadstar",
@@ -323,27 +344,6 @@
       "desc": "For decades, logistics companies have tried to outsource the cost and legal risks of residential delivery. Parcel lockers offer a different propositio",
       "date": "2026-12-01",
       "link": "https://theloadstar.com/fedexs-inpost-bet-shows-last-mile-delivery-problem-needs-a-solution/"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Transportation capacity tightens, supply chain costs surge in November",
-      "desc": "According to a monthly survey of supply chain executives, the transportation market remained tight in November as available capacity continued to cont",
-      "date": "2026-12-01",
-      "link": "https://www.freightwaves.com/news/transportation-capacity-tightens-as-supply-chain-costs-surge-in-november"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Shifting trade flows bring airfreight opportunities for East Africa",
-      "desc": "Changing global trade patterns and manufacturers’ efforts to diversify their supply chains are creating new airfreight opportunities for East Africa, ",
-      "date": "2026-12-01",
-      "link": "https://theloadstar.com/shifting-trade-flows-bring-airfreight-opportunities-for-east-africa/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "EXCLUSIVE: CH Robinson Global Forwarding – top executive jumps ship",
-      "desc": "The successful early innings of AI deployment at Global Forwarding (GF) is the narrative often promoted by CH Robinson management these days – even th",
-      "date": "2026-12-01",
-      "link": "https://theloadstar.com/exclusive-ch-robinson-global-forwarding-top-executive-jumps-ship/"
     }
   ],
   "tpv": [
