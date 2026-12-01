@@ -1,7 +1,7 @@
 {
   "date": "2026-12-01",
   "week": "第37周",
-  "updatedAt": "2026-12-01T09:06:55+08:00",
+  "updatedAt": "2026-12-01T13:30:04+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -319,10 +319,17 @@
     },
     {
       "source": "BBC中文",
-      "title": "避孕藥為何不再是女性的首選",
-      "desc": "過去十年間，服用避孕藥的英國年輕女性比例有所下降。但專家表示，原因很複雜。",
+      "title": "金正恩訪華：專列預計下午抵達北京",
+      "desc": "這將是金正恩今年第二次與習近平會面，之前習近平曾於6月訪問平壤。",
       "date": "2026-12-01",
-      "link": "https://www.bbc.com/zhongwen/articles/cjkgk463wyw0o/trad?at_medium=RSS"
+      "link": "https://www.bbc.com/zhongwen/articles/ck4gnjx4xee0o/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "西班牙右翼上台對歐洲意味著什麼？",
+      "desc": "西班牙的選舉是一系列可能重塑歐洲大陸的選舉之一，如果其他地方的選民效法西班牙的做法，支持右翼政黨，那麼這些選舉將產生深遠的影響。",
+      "date": "2026-12-01",
+      "link": "https://www.bbc.com/zhongwen/articles/ckvg2wlpr7zvo/trad?at_medium=RSS"
     },
     {
       "source": "The Loadstar",
@@ -337,13 +344,6 @@
       "desc": "Criminals posing as drivers and dispatchers are exploiting legitimate hiring practices to access trucking company systems. CargoNet warns these scheme",
       "date": "2026-11-30",
       "link": "https://www.freightwaves.com/news/cargonet-warns-cargo-thieves-are-getting-hired-by-trucking-companies-to-steal-freight"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "EXCLUSIVE: DP World delays and rising charges ‘could put hauliers out of business’",
-      "desc": "Hauliers using London Gateway and Southampton are losing work thanks to port delays – and having to pay extra to salvage jobs when they cannot get the",
-      "date": "2026-11-30",
-      "link": "https://theloadstar.com/dp-world-delays-and-rising-charges-could-put-hauliers-out-of-business/"
     }
   ],
   "tpv": [
