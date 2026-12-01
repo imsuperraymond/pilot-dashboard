@@ -1,7 +1,7 @@
 {
   "date": "2026-12-01",
   "week": "第37周",
-  "updatedAt": "2026-12-01T05:51:37+08:00",
+  "updatedAt": "2026-12-01T09:06:55+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -305,6 +305,27 @@
   "intlNews": [
     {
       "source": "The Loadstar",
+      "title": "EXCLUSIVE: CH Robinson Global Forwarding – top executive jumps ship",
+      "desc": "The successful early innings of AI deployment at Global Forwarding (GF) is the narrative often promoted by CH Robinson management these days – even th",
+      "date": "2026-12-01",
+      "link": "https://theloadstar.com/exclusive-ch-robinson-global-forwarding-top-executive-jumps-ship/"
+    },
+    {
+      "source": "BBC中文",
+      "title": "朝鮮烤肉店熱潮：戰爭與網絡犯罪帶來大量資金推波助瀾",
+      "desc": "朝鮮（北韓）新開了許多高檔烤肉餐廳，顯示中產階級崛起與經濟改善。但資金主要來自支援俄烏戰爭及網路犯罪所得，但全國仍有逾四成人口營養不良。",
+      "date": "2026-12-01",
+      "link": "https://www.bbc.com/zhongwen/articles/c8vg24d63zw4o/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "避孕藥為何不再是女性的首選",
+      "desc": "過去十年間，服用避孕藥的英國年輕女性比例有所下降。但專家表示，原因很複雜。",
+      "date": "2026-12-01",
+      "link": "https://www.bbc.com/zhongwen/articles/cjkgk463wyw0o/trad?at_medium=RSS"
+    },
+    {
+      "source": "The Loadstar",
       "title": "OceanX: Net zero dead?; reliability sucks; forwarding M&A no ‘Kindergeburtstag’; Freightos",
       "desc": "Another round of tariffs, that’s the latest pre-Christmas present we got. Nothing takes effect before late January, but it seems time to punch all key",
       "date": "2026-11-30",
@@ -323,27 +344,6 @@
       "desc": "Hauliers using London Gateway and Southampton are losing work thanks to port delays – and having to pay extra to salvage jobs when they cannot get the",
       "date": "2026-11-30",
       "link": "https://theloadstar.com/dp-world-delays-and-rising-charges-could-put-hauliers-out-of-business/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Mumbai airfreight rates soar as freighters divert from airport bottlenecks",
-      "desc": "Indian air cargo industry stakeholders are reporting serious supply chain disruption to freight moving in and out of Mumbai as many committed freighte",
-      "date": "2026-11-30",
-      "link": "https://theloadstar.com/mumbai-airfreight-rates-soar-as-freighters-divert-from-airport-bottlenecks/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Three million teu of box ship capacity unavailable to shippers last month",
-      "desc": "Almost 3m teu of containership capacity was effectively unavailable to shippers in October, as deteriorating schedule reliability masked the true exte",
-      "date": "2026-11-30",
-      "link": "https://theloadstar.com/three-million-teu-of-box-ship-capacity-unavailable-to-shippers-last-month/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "DHL, K+N et al: your warehouse AI runs on chips Washington just embargoed",
-      "desc": "Make no mistake: US export controls are creating a two-tier compute world – and global logistics operators are about to discover they have a new infra",
-      "date": "2026-11-30",
-      "link": "https://theloadstar.com/dhl-kn-et-al-your-warehouse-ai-runs-on-chips-washington-just-embargoed/"
     }
   ],
   "tpv": [
