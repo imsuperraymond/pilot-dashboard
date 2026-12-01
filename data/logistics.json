@@ -1,7 +1,7 @@
 {
   "date": "2026-12-01",
   "week": "第37周",
-  "updatedAt": "2026-12-01T14:07:45+08:00",
+  "updatedAt": "2026-12-01T22:12:22+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -305,45 +305,45 @@
   "intlNews": [
     {
       "source": "The Loadstar",
+      "title": "Gemini partners to cut more port calls as congestion drags down reliability",
+      "desc": "Hapag-Lloyd and Maersk’s Gemini Cooperation is set to further reduce the number of port calls on some of its mainline services as persistent congestio",
+      "date": "2026-12-01",
+      "link": "https://theloadstar.com/gemini-partners-to-cut-more-port-calls-as-congestion-drags-down-reliability/"
+    },
+    {
+      "source": "The Loadstar",
+      "title": "Transpac rates still on the slide, despite prospect of more US tariffs",
+      "desc": "The new round of US tariffs is unlikely to arrest the decline in transpacific rates, even though another round of front-loading could occur. On 25 Nov",
+      "date": "2026-12-01",
+      "link": "https://theloadstar.com/transpac-rates-still-on-the-slide-despite-prospect-of-more-us-tariffs/"
+    },
+    {
+      "source": "The Loadstar",
+      "title": "FedEx’s InPost bet shows last-mile ‘delivery problem’ needs a solution",
+      "desc": "For decades, logistics companies have tried to outsource the cost and legal risks of residential delivery. Parcel lockers offer a different propositio",
+      "date": "2026-12-01",
+      "link": "https://theloadstar.com/fedexs-inpost-bet-shows-last-mile-delivery-problem-needs-a-solution/"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "Transportation capacity tightens, supply chain costs surge in November",
+      "desc": "According to a monthly survey of supply chain executives, the transportation market remained tight in November as available capacity continued to cont",
+      "date": "2026-12-01",
+      "link": "https://www.freightwaves.com/news/transportation-capacity-tightens-as-supply-chain-costs-surge-in-november"
+    },
+    {
+      "source": "The Loadstar",
+      "title": "Shifting trade flows bring airfreight opportunities for East Africa",
+      "desc": "Changing global trade patterns and manufacturers’ efforts to diversify their supply chains are creating new airfreight opportunities for East Africa, ",
+      "date": "2026-12-01",
+      "link": "https://theloadstar.com/shifting-trade-flows-bring-airfreight-opportunities-for-east-africa/"
+    },
+    {
+      "source": "The Loadstar",
       "title": "EXCLUSIVE: CH Robinson Global Forwarding – top executive jumps ship",
       "desc": "The successful early innings of AI deployment at Global Forwarding (GF) is the narrative often promoted by CH Robinson management these days – even th",
       "date": "2026-12-01",
       "link": "https://theloadstar.com/exclusive-ch-robinson-global-forwarding-top-executive-jumps-ship/"
-    },
-    {
-      "source": "BBC中文",
-      "title": "朝鮮烤肉店熱潮：戰爭與網絡犯罪帶來大量資金推波助瀾",
-      "desc": "朝鮮（北韓）新開了許多高檔烤肉餐廳，顯示中產階級崛起與經濟改善。但資金主要來自支援俄烏戰爭及網路犯罪所得，但全國仍有逾四成人口營養不良。",
-      "date": "2026-12-01",
-      "link": "https://www.bbc.com/zhongwen/articles/c8vg24d63zw4o/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "金正恩訪華：專列預計下午抵達北京",
-      "desc": "這將是金正恩今年第二次與習近平會面，之前習近平曾於6月訪問平壤。",
-      "date": "2026-12-01",
-      "link": "https://www.bbc.com/zhongwen/articles/ck4gnjx4xee0o/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "西班牙右翼上台對歐洲意味著什麼？",
-      "desc": "西班牙的選舉是一系列可能重塑歐洲大陸的選舉之一，如果其他地方的選民效法西班牙的做法，支持右翼政黨，那麼這些選舉將產生深遠的影響。",
-      "date": "2026-12-01",
-      "link": "https://www.bbc.com/zhongwen/articles/ckvg2wlpr7zvo/trad?at_medium=RSS"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "OceanX: Net zero dead?; reliability sucks; forwarding M&A no ‘Kindergeburtstag’; Freightos",
-      "desc": "Another round of tariffs, that’s the latest pre-Christmas present we got. Nothing takes effect before late January, but it seems time to punch all key",
-      "date": "2026-11-30",
-      "link": "https://theloadstar.com/oceanx-net-zero-dead-reliability-sucks-forwarding-m-freightos/"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "CargoNet warns cargo thieves are getting hired by trucking companies to steal freight",
-      "desc": "Criminals posing as drivers and dispatchers are exploiting legitimate hiring practices to access trucking company systems. CargoNet warns these scheme",
-      "date": "2026-11-30",
-      "link": "https://www.freightwaves.com/news/cargonet-warns-cargo-thieves-are-getting-hired-by-trucking-companies-to-steal-freight"
     }
   ],
   "tpv": [
