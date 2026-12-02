@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
   "week": "第37周",
-  "updatedAt": "2026-12-02T11:55:11+08:00",
+  "updatedAt": "2026-12-02T14:25:16+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,6 +304,13 @@
   ],
   "intlNews": [
     {
+      "source": "FreightWaves",
+      "title": "How Warren Buffett’s $26 billion bet reshaped BNSF as the largest Class I railroad",
+      "desc": "Warren Buffett, who bought BNSF Railway in his biggest-ever deal, has died at 96. The post How Warren Buffett’s $26 billion bet reshaped BNSF as the l",
+      "date": "2026-12-02",
+      "link": "https://www.freightwaves.com/news/how-warren-buffetts-26-billion-bet-reshaped-bnsf-as-the-largest-class-i-railroad"
+    },
+    {
       "source": "BBC中文",
       "title": "股神巴菲特逝世：「世界上最偉大的投資者」承諾捐出自己的財富",
       "desc": "這位被譽為「奧馬哈聖賢」的美國慈善家敦促其他億萬富翁捐出他們的大部分財富。",
@@ -319,6 +326,13 @@
     },
     {
       "source": "BBC中文",
+      "title": "輝達黃仁勳美國國會作證：不認為曾向黃樂洩漏感資訊",
+      "desc": "Nvidia黃仁勳在國會山莊接受委員質詢。他不認為自己向黃樂提供過敏感資訊，並承認在個人生活方面犯下的錯誤。特朗普（川普）稱其聲明誠實。",
+      "date": "2026-12-02",
+      "link": "https://www.bbc.com/zhongwen/articles/cqx2xe7x66n2o/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
       "title": "「心流」為何是幸福的關鍵？要如何進入狀態？",
       "desc": "那些能夠達到這種高度專注狀態的人，往往會擁有更強的幸福感，憂鬱程度也會降低。但要達到這種難以捉摸的心境，其實並不神祕。",
       "date": "2026-12-02",
@@ -330,20 +344,6 @@
       "desc": "More than a third of import containers at LA-Long Beach wait 9 or more days to move inland by rail. The post More than a third of Port of Long Beach i",
       "date": "2026-12-01",
       "link": "https://www.freightwaves.com/news/more-than-a-third-of-port-of-long-beach-import-containers-wait-9-days-or-more-for-rail"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Casper Ellerbaek: when supplier diversification creates the illusion of resilience",
-      "desc": "DHL’s global head of ocean freight Casper Ellerbaek writes: Most teams review unit price and factory capacity long before they test how cargo will mov",
-      "date": "2026-12-01",
-      "link": "https://theloadstar.com/casper-ellerbaek-when-supplier-diversification-creates-the-illusion-of-resilience/"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Augment raises $100 million to expand AI agents across freight and distribution",
-      "desc": "San Francisco-based Augment will use the funding to advance Augie, its AI agent platform for automating workflows across logistics and wholesale distr",
-      "date": "2026-12-01",
-      "link": "https://www.freightwaves.com/news/augment-raises-100-million-to-expand-ai-agents-across-freight-and-distribution"
     }
   ],
   "tpv": [
