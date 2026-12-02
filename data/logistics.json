@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
   "week": "第37周",
-  "updatedAt": "2026-12-02T14:25:16+08:00",
+  "updatedAt": "2026-12-02T18:09:30+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -311,6 +311,20 @@
       "link": "https://www.freightwaves.com/news/how-warren-buffetts-26-billion-bet-reshaped-bnsf-as-the-largest-class-i-railroad"
     },
     {
+      "source": "The Loadstar",
+      "title": "Berkshire Hathaway announces the passing of Warren Buffett",
+      "desc": "FOR IMMEDIATE RELEASE December 1, 2026 Omaha, NE (BRK.A; BRK.B) – Berkshire Hathaway Inc. announced that Warren E. Buffett, its Chairman Emeritus, pas",
+      "date": "2026-12-02",
+      "link": "https://theloadstar.com/berkshire-hathaway-announces-the-passing-of-warren-buffett/"
+    },
+    {
+      "source": "The Loadstar",
+      "title": "DSV’s €14bn Schenker bet just hit a Ford in the road",
+      "desc": "Ford’s Cologne exit is a symptom. The real question is whether DSV’s integration math still works when the automotive logistics base it acquired is st",
+      "date": "2026-12-02",
+      "link": "https://theloadstar.com/dsvs-e14bn-schenker-bet-just-hit-a-ford-in-the-road/"
+    },
+    {
       "source": "BBC中文",
       "title": "股神巴菲特逝世：「世界上最偉大的投資者」承諾捐出自己的財富",
       "desc": "這位被譽為「奧馬哈聖賢」的美國慈善家敦促其他億萬富翁捐出他們的大部分財富。",
@@ -319,31 +333,17 @@
     },
     {
       "source": "BBC中文",
+      "title": "台灣九合一選舉：國民黨丟六縣市，鄭麗文鞠躬道歉但未提辭職",
+      "desc": "面對黨內逼退聲浪，國民黨主席鄭麗文首度為地方選舉失利致歉，但未提辭職。",
+      "date": "2026-12-02",
+      "link": "https://www.bbc.com/zhongwen/articles/cqx2e55k1z8eo/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
       "title": "金正恩國事訪問中國並與習近平會談 目前我們都知道什麼",
       "desc": "據中國央視報道，朝鮮（北韓）領導人金正恩與中國國家主席習近平在北京舉行的雙邊會談已經結束。對於這次訪華，目前我們都知道什麼？",
       "date": "2026-12-02",
       "link": "https://www.bbc.com/zhongwen/articles/ck4gnjx4xee0o/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "輝達黃仁勳美國國會作證：不認為曾向黃樂洩漏感資訊",
-      "desc": "Nvidia黃仁勳在國會山莊接受委員質詢。他不認為自己向黃樂提供過敏感資訊，並承認在個人生活方面犯下的錯誤。特朗普（川普）稱其聲明誠實。",
-      "date": "2026-12-02",
-      "link": "https://www.bbc.com/zhongwen/articles/cqx2xe7x66n2o/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "「心流」為何是幸福的關鍵？要如何進入狀態？",
-      "desc": "那些能夠達到這種高度專注狀態的人，往往會擁有更強的幸福感，憂鬱程度也會降低。但要達到這種難以捉摸的心境，其實並不神祕。",
-      "date": "2026-12-02",
-      "link": "https://www.bbc.com/zhongwen/articles/cv1j69wz2ez6o/trad?at_medium=RSS"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "More than a third of Port of Long Beach import containers wait 9 days or more for rail",
-      "desc": "More than a third of import containers at LA-Long Beach wait 9 or more days to move inland by rail. The post More than a third of Port of Long Beach i",
-      "date": "2026-12-01",
-      "link": "https://www.freightwaves.com/news/more-than-a-third-of-port-of-long-beach-import-containers-wait-9-days-or-more-for-rail"
     }
   ],
   "tpv": [
