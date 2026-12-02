@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "week": "第37周",
-  "updatedAt": "2026-12-02T21:16:26+08:00",
+  "updatedAt": "2026-12-03T04:00:35+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -305,10 +305,24 @@
   "intlNews": [
     {
       "source": "FreightWaves",
-      "title": "How Warren Buffett’s $26 billion bet reshaped BNSF as the largest Class I railroad",
-      "desc": "Warren Buffett, who bought BNSF Railway in his biggest-ever deal, has died at 96. The post How Warren Buffett’s $26 billion bet reshaped BNSF as the l",
+      "title": "Cold chain logistics adds 120,000-square-foot refrigerated warehouse at Port of Wilmington, NC",
+      "desc": "NC Ports has introduced a 120,000-square-foot Cold Chain Center for temperature-sensitive cargo moving through Wilmington. The post Cold chain logisti",
       "date": "2026-12-02",
-      "link": "https://www.freightwaves.com/news/how-warren-buffetts-26-billion-bet-reshaped-bnsf-as-the-largest-class-i-railroad"
+      "link": "https://www.freightwaves.com/news/cold-chain-logistics-adds-120000-square-foot-refrigerated-warehouse-at-port-of-wilmington-nc"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "New U.S. tariffs on China goods sets up another trans-Pacific shipping rush",
+      "desc": "Proposed U.S. tariffs would largely restore emergency rates struck down by the Supreme Court, and could lift ocean freight rates on the busiest U.S. t",
+      "date": "2026-12-02",
+      "link": "https://www.freightwaves.com/news/new-u-s-tariffs-on-china-goods-sets-up-another-trans-pacific-shipping-rush"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "Waabi autonomous trucks haul cement for Crusoe’s AI data center buildout",
+      "desc": "Waabi and Crusoe said Wednesday that Waabi Driver trucks are hauling bulk cement to a Crusoe AI data center site in West Texas, with Detmar Logistics ",
+      "date": "2026-12-02",
+      "link": "https://www.freightwaves.com/news/waabi-crusoe-autonomous-cement-data-center"
     },
     {
       "source": "The Loadstar",
@@ -316,13 +330,6 @@
       "desc": "US maritime regulators are preparing for a sustained volume of complaints from shippers, following the removal of time limits on certain charge-relate",
       "date": "2026-12-02",
       "link": "https://theloadstar.com/fmc-braced-for-flood-of-shipper-complaints-after-time-limits-are-lifted/"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Electric trucks can compete on cost on select runs in California, Texas",
-      "desc": "ITS Logistics says electric trucks can now compete with diesel on cost for short, predictable runs in California and Texas, and it books them for ship",
-      "date": "2026-12-02",
-      "link": "https://www.freightwaves.com/news/its-logistics-electric-trucks-cost-parity"
     },
     {
       "source": "The Loadstar",
@@ -337,13 +344,6 @@
       "desc": "The Premier Alliance is preparing to send another two services back through Suez Canal and Red Sea routings as container shipping lines close in on a ",
       "date": "2026-12-02",
       "link": "https://theloadstar.com/premier-alliance-to-route-two-more-asia-europe-services-through-suez/"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Importers risk $5,000 per late ISF as customs enforcement tightens",
-      "desc": "CBP can assess a $5,000 claim for each late importer security filing. Gnosis Freight says customers report stricter enforcement, so it built software ",
-      "date": "2026-12-02",
-      "link": "https://www.freightwaves.com/news/gnosis-customs-alarms-isf-penalties"
     }
   ],
   "tpv": [
