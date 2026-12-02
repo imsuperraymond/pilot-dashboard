@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
   "week": "第37周",
-  "updatedAt": "2026-12-02T21:09:26+08:00",
+  "updatedAt": "2026-12-02T21:16:26+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -332,18 +332,18 @@
       "link": "https://theloadstar.com/the-ill-wind-that-blows-latam-perishables-shippers-no-good/"
     },
     {
+      "source": "The Loadstar",
+      "title": "Premier Alliance to route two more Asia-Europe services through Suez",
+      "desc": "The Premier Alliance is preparing to send another two services back through Suez Canal and Red Sea routings as container shipping lines close in on a ",
+      "date": "2026-12-02",
+      "link": "https://theloadstar.com/premier-alliance-to-route-two-more-asia-europe-services-through-suez/"
+    },
+    {
       "source": "FreightWaves",
       "title": "Importers risk $5,000 per late ISF as customs enforcement tightens",
       "desc": "CBP can assess a $5,000 claim for each late importer security filing. Gnosis Freight says customers report stricter enforcement, so it built software ",
       "date": "2026-12-02",
       "link": "https://www.freightwaves.com/news/gnosis-customs-alarms-isf-penalties"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Analysis: The Net Zero Framework – abandoned, or in abeyance?",
-      "desc": "The vote meant to settle shipping’s carbon price on 4 December will not happen. The IMO has extended MEPC 85 to run through Friday as a regular sessio",
-      "date": "2026-12-02",
-      "link": "https://theloadstar.com/analysis-the-net-zero-framework-abandoned-or-in-abeyance/"
     }
   ],
   "tpv": [
