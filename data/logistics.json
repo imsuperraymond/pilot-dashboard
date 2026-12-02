@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
   "week": "第37周",
-  "updatedAt": "2026-12-02T18:09:30+08:00",
+  "updatedAt": "2026-12-02T20:50:45+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -312,38 +312,38 @@
     },
     {
       "source": "The Loadstar",
-      "title": "Berkshire Hathaway announces the passing of Warren Buffett",
-      "desc": "FOR IMMEDIATE RELEASE December 1, 2026 Omaha, NE (BRK.A; BRK.B) – Berkshire Hathaway Inc. announced that Warren E. Buffett, its Chairman Emeritus, pas",
+      "title": "FMC braced for flood of shipper complaints after time limits are lifted",
+      "desc": "US maritime regulators are preparing for a sustained volume of complaints from shippers, following the removal of time limits on certain charge-relate",
       "date": "2026-12-02",
-      "link": "https://theloadstar.com/berkshire-hathaway-announces-the-passing-of-warren-buffett/"
+      "link": "https://theloadstar.com/fmc-braced-for-flood-of-shipper-complaints-after-time-limits-are-lifted/"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "Electric trucks can compete on cost on select runs in California, Texas",
+      "desc": "ITS Logistics says electric trucks can now compete with diesel on cost for short, predictable runs in California and Texas, and it books them for ship",
+      "date": "2026-12-02",
+      "link": "https://www.freightwaves.com/news/its-logistics-electric-trucks-cost-parity"
     },
     {
       "source": "The Loadstar",
-      "title": "DSV’s €14bn Schenker bet just hit a Ford in the road",
-      "desc": "Ford’s Cologne exit is a symptom. The real question is whether DSV’s integration math still works when the automotive logistics base it acquired is st",
+      "title": "Tradelanes: The ill wind that blows LatAm perishables shippers no good",
+      "desc": "Spare a thought for exporters from South America: while many perishables shippers face seriously depleted export sales – the impact of El Niño on thei",
       "date": "2026-12-02",
-      "link": "https://theloadstar.com/dsvs-e14bn-schenker-bet-just-hit-a-ford-in-the-road/"
+      "link": "https://theloadstar.com/the-ill-wind-that-blows-latam-perishables-shippers-no-good/"
     },
     {
-      "source": "BBC中文",
-      "title": "股神巴菲特逝世：「世界上最偉大的投資者」承諾捐出自己的財富",
-      "desc": "這位被譽為「奧馬哈聖賢」的美國慈善家敦促其他億萬富翁捐出他們的大部分財富。",
+      "source": "FreightWaves",
+      "title": "Importers risk $5,000 per late ISF as customs enforcement tightens",
+      "desc": "CBP can assess a $5,000 claim for each late importer security filing. Gnosis Freight says customers report stricter enforcement, so it built software ",
       "date": "2026-12-02",
-      "link": "https://www.bbc.com/zhongwen/articles/c6ewvjy28d4ro/trad?at_medium=RSS"
+      "link": "https://www.freightwaves.com/news/gnosis-customs-alarms-isf-penalties"
     },
     {
-      "source": "BBC中文",
-      "title": "台灣九合一選舉：國民黨丟六縣市，鄭麗文鞠躬道歉但未提辭職",
-      "desc": "面對黨內逼退聲浪，國民黨主席鄭麗文首度為地方選舉失利致歉，但未提辭職。",
+      "source": "The Loadstar",
+      "title": "Analysis: The Net Zero Framework – abandoned, or in abeyance?",
+      "desc": "The vote meant to settle shipping’s carbon price on 4 December will not happen. The IMO has extended MEPC 85 to run through Friday as a regular sessio",
       "date": "2026-12-02",
-      "link": "https://www.bbc.com/zhongwen/articles/cqx2e55k1z8eo/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "金正恩國事訪問中國並與習近平會談 目前我們都知道什麼",
-      "desc": "據中國央視報道，朝鮮（北韓）領導人金正恩與中國國家主席習近平在北京舉行的雙邊會談已經結束。對於這次訪華，目前我們都知道什麼？",
-      "date": "2026-12-02",
-      "link": "https://www.bbc.com/zhongwen/articles/ck4gnjx4xee0o/trad?at_medium=RSS"
+      "link": "https://theloadstar.com/analysis-the-net-zero-framework-abandoned-or-in-abeyance/"
     }
   ],
   "tpv": [
