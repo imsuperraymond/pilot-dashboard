@@ -1,7 +1,7 @@
 {
   "date": "2026-12-03",
   "week": "第37周",
-  "updatedAt": "2026-12-03T04:00:35+08:00",
+  "updatedAt": "2026-12-03T06:54:33+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -311,20 +311,6 @@
       "link": "https://www.freightwaves.com/news/cold-chain-logistics-adds-120000-square-foot-refrigerated-warehouse-at-port-of-wilmington-nc"
     },
     {
-      "source": "FreightWaves",
-      "title": "New U.S. tariffs on China goods sets up another trans-Pacific shipping rush",
-      "desc": "Proposed U.S. tariffs would largely restore emergency rates struck down by the Supreme Court, and could lift ocean freight rates on the busiest U.S. t",
-      "date": "2026-12-02",
-      "link": "https://www.freightwaves.com/news/new-u-s-tariffs-on-china-goods-sets-up-another-trans-pacific-shipping-rush"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Waabi autonomous trucks haul cement for Crusoe’s AI data center buildout",
-      "desc": "Waabi and Crusoe said Wednesday that Waabi Driver trucks are hauling bulk cement to a Crusoe AI data center site in West Texas, with Detmar Logistics ",
-      "date": "2026-12-02",
-      "link": "https://www.freightwaves.com/news/waabi-crusoe-autonomous-cement-data-center"
-    },
-    {
       "source": "The Loadstar",
       "title": "FMC braced for flood of shipper complaints after time limits are lifted",
       "desc": "US maritime regulators are preparing for a sustained volume of complaints from shippers, following the removal of time limits on certain charge-relate",
@@ -344,6 +330,20 @@
       "desc": "The Premier Alliance is preparing to send another two services back through Suez Canal and Red Sea routings as container shipping lines close in on a ",
       "date": "2026-12-02",
       "link": "https://theloadstar.com/premier-alliance-to-route-two-more-asia-europe-services-through-suez/"
+    },
+    {
+      "source": "The Loadstar",
+      "title": "A queen without heirs: why Moscow’s jumbos are lost to the world",
+      "desc": "A former air cargo insider runs the numbers, over coffee, on whether AirBridgeCargo’s grounded 747 freighters can ever rejoin the global fleet, and wh",
+      "date": "2026-12-02",
+      "link": "https://theloadstar.com/a-queen-without-heirs-why-moscows-jumbos-are-lost-to-the-world/"
+    },
+    {
+      "source": "The Loadstar",
+      "title": "Analysis: The Net Zero Framework – abandoned, or in abeyance?",
+      "desc": "The vote meant to settle shipping’s carbon price on 4 December will not happen. The IMO has extended MEPC 85 to run through Friday as a regular sessio",
+      "date": "2026-12-02",
+      "link": "https://theloadstar.com/analysis-the-net-zero-framework-abandoned-or-in-abeyance/"
     }
   ],
   "tpv": [
