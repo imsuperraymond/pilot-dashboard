@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "week": "第37周",
-  "updatedAt": "2026-12-03T22:29:58+08:00",
+  "updatedAt": "2026-12-04T00:59:54+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,6 +304,13 @@
   ],
   "intlNews": [
     {
+      "source": "FreightWaves",
+      "title": "Trucking, rail and intermodal groups back permitting reform bill awaiting Trump signature",
+      "desc": "Trucking, rail, intermodal and labor groups praised Congress for passing the Bipartisan American Affordability and Jobs Act. The post Trucking, rail a",
+      "date": "2026-12-03",
+      "link": "https://www.freightwaves.com/news/trucking-rail-and-intermodal-groups-back-permitting-reform-bill-awaiting-trump-signature"
+    },
+    {
       "source": "The Loadstar",
       "title": "Widebody freighters in demand as 777 monthly dry lease-rate tops $800,000 a month",
       "desc": "Strong demand for widebody freighters is bolstering aircraft values and lease rates, with converted Boeing 777monthly dry lease rates commanding well ",
@@ -311,18 +318,18 @@
       "link": "https://theloadstar.com/widebody-freighters-in-demand-as-777-leases-top-800000-a-month/"
     },
     {
-      "source": "FreightWaves",
-      "title": "Optym pairs AI agents with its optimization engine as it pushes into truckload",
-      "desc": "Optym used its Convergence 2026 conference to explain how AI agents will work alongside the optimization engine behind its LTL and truckload software.",
-      "date": "2026-12-03",
-      "link": "https://www.freightwaves.com/news/optym-ai-agents-truckload-optimization"
-    },
-    {
       "source": "The Loadstar",
       "title": "Analysis: Taking apart Amazon’s first convertible since the dot-com era",
       "desc": "Amazon has spread this year’s borrowing across bonds in five currencies; a bank loan; an equipment-backed credit line; and now a $13bn convertible, so",
       "date": "2026-12-03",
       "link": "https://theloadstar.com/analysis-taking-apart-amazons-first-convertible-since-the-dot-com-era/"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "US rail freight climbs 6.6% in latest week as intermodal surges 10%",
+      "desc": "Total U.S. rail traffic rose 6.6% year over year in the latest week’s data as intermodal volumes grew 10%. The post US rail freight climbs 6.6% in lat",
+      "date": "2026-12-03",
+      "link": "https://www.freightwaves.com/news/us-rail-freight-climbs-6-6-in-latest-week-as-intermodal-surges-10"
     },
     {
       "source": "FreightWaves",
@@ -337,13 +344,6 @@
       "desc": "Freightos has reversed its controversial decision on shareholder voting rights, as an increasingly bitter dispute with its founder threatens to oversh",
       "date": "2026-12-03",
       "link": "https://theloadstar.com/freightos-faces-shareholder-showdown-as-founder-turns-up-the-heat/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "The Loadstar bags a hat-trick at the Seahorse journalism awards",
-      "desc": "The Loadstar is delighted to announce that it has won three top gongs at the Seahorse Freight Association’s annual journalism awards. The Loadstar pub",
-      "date": "2026-12-03",
-      "link": "https://theloadstar.com/the-loadstar-bags-a-hat-trick-at-the-seahorse-journalism-awards/"
     }
   ],
   "tpv": [
