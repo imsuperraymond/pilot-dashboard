@@ -1,7 +1,7 @@
 {
   "date": "2026-12-03",
   "week": "第37周",
-  "updatedAt": "2026-12-03T07:34:29+08:00",
+  "updatedAt": "2026-12-03T11:28:07+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,11 +304,18 @@
   ],
   "intlNews": [
     {
-      "source": "FreightWaves",
-      "title": "Cold chain logistics adds 120,000-square-foot refrigerated warehouse at Port of Wilmington, NC",
-      "desc": "NC Ports has introduced a 120,000-square-foot Cold Chain Center for temperature-sensitive cargo moving through Wilmington. The post Cold chain logisti",
-      "date": "2026-12-02",
-      "link": "https://www.freightwaves.com/news/cold-chain-logistics-adds-120000-square-foot-refrigerated-warehouse-at-port-of-wilmington-nc"
+      "source": "The Loadstar",
+      "title": "Freightmate puts freight forwarding on autopilot with new AI-native platform",
+      "desc": "New AI-native platform built by industry veterans helps freight forwarders handle nearly twice as many shipments with the same team, with estimated fi",
+      "date": "2026-12-03",
+      "link": "https://theloadstar.com/freightmate-puts-freight-forwarding-on-autopilot-with-new-ai-native-platform/"
+    },
+    {
+      "source": "BBC中文",
+      "title": "朝鮮官媒：金正恩訪問中國天津",
+      "desc": "據朝中社，金正恩參觀了天津城市規劃展覽館，聽取有關城市布局及長遠發展項目的介紹，其後到訪天津古文化街。相關照片爆光。",
+      "date": "2026-12-03",
+      "link": "https://www.bbc.com/zhongwen/articles/c9ly4dym2p87o/trad?at_medium=RSS"
     },
     {
       "source": "The Loadstar",
@@ -337,13 +344,6 @@
       "desc": "A former air cargo insider runs the numbers, over coffee, on whether AirBridgeCargo’s grounded 747 freighters can ever rejoin the global fleet, and wh",
       "date": "2026-12-02",
       "link": "https://theloadstar.com/a-queen-without-heirs-why-moscows-jumbos-are-lost-to-the-world/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Analysis: The Net Zero Framework – abandoned, or in abeyance?",
-      "desc": "The vote meant to settle shipping’s carbon price on 4 December will not happen. The IMO has extended MEPC 85 to run through Friday as a regular sessio",
-      "date": "2026-12-02",
-      "link": "https://theloadstar.com/analysis-the-net-zero-framework-abandoned-or-in-abeyance/"
     }
   ],
   "tpv": [
