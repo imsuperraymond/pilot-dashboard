@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
   "week": "第37周",
-  "updatedAt": "2026-12-04T01:30:02+08:00",
+  "updatedAt": "2026-12-04T07:42:03+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,46 +304,46 @@
   ],
   "intlNews": [
     {
+      "source": "The Loadstar",
+      "title": "Liverpool wins ad hoc port calls as carriers seek alternatives to congestion-hit gateways",
+      "desc": "With congestion at the UK’s main container ports of Felixstowe, London Gateway and Southampton continuing to hit both quay and landside operations, th",
+      "date": "2026-12-03",
+      "link": "https://theloadstar.com/liverpool-wins-ad-hoc-port-calls-as-carriers-seek-alternatives-to-congestion-hit-gateways/"
+    },
+    {
+      "source": "The Loadstar",
+      "title": "Reuters: Senator Warren calls Trump ownership of Nvidia stock ‘huge corruption scandal’",
+      "desc": "REUTERS reports: Democratic Senator Elizabeth Warren said ​Thursday that President ‌Donald Trump’s and other administration officials’ ownership ​of s",
+      "date": "2026-12-03",
+      "link": "https://theloadstar.com/reuters-senator-warren-calls-trump-ownership-of-nvidia-stock-huge-corruption-scandal/"
+    },
+    {
       "source": "FreightWaves",
-      "title": "Trucking, rail and intermodal groups back permitting reform bill awaiting Trump signature",
-      "desc": "Trucking, rail, intermodal and labor groups praised Congress for passing the Bipartisan American Affordability and Jobs Act. The post Trucking, rail a",
+      "title": "Feds link alleged tractor-trailer drug network to record New England meth seizure",
+      "desc": "Federal agents also recovered approximately 148 pounds of suspected cocaine from an Ohio warehouse linked to the alleged operation. The post Feds link",
+      "date": "2026-12-03",
+      "link": "https://www.freightwaves.com/news/feds-link-alleged-tractor-trailer-drug-network-to-record-new-england-meth-seizure"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "Trump signs permitting reform bill backed by rail and intermodal groups",
+      "desc": "Trucking, rail, intermodal and labor groups praised Congress for passing the Bipartisan American Affordability and Jobs Act. The post Trump signs perm",
       "date": "2026-12-03",
       "link": "https://www.freightwaves.com/news/trucking-rail-and-intermodal-groups-back-permitting-reform-bill-awaiting-trump-signature"
     },
     {
-      "source": "The Loadstar",
-      "title": "Widebody freighters in demand as 777 monthly dry lease-rate tops $800,000 a month",
-      "desc": "Strong demand for widebody freighters is bolstering aircraft values and lease rates, with converted Boeing 777monthly dry lease rates commanding well ",
+      "source": "FreightWaves",
+      "title": "Uber Freight forecasts 12.5% jump in truckload contract rates in 2027",
+      "desc": "Uber Freight’s fourth-quarter market outlook forecasts higher truckload rates in 2027 as shippers could see shrinking capacity and rising operating co",
       "date": "2026-12-03",
-      "link": "https://theloadstar.com/widebody-freighters-in-demand-as-777-leases-top-800000-a-month/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Analysis: Taking apart Amazon’s first convertible since the dot-com era",
-      "desc": "Amazon has spread this year’s borrowing across bonds in five currencies; a bank loan; an equipment-backed credit line; and now a $13bn convertible, so",
-      "date": "2026-12-03",
-      "link": "https://theloadstar.com/analysis-taking-apart-amazons-first-convertible-since-the-dot-com-era/"
+      "link": "https://www.freightwaves.com/news/uber-freight-forecasts-12-5-jump-in-truckload-contract-rates-in-2027"
     },
     {
       "source": "FreightWaves",
-      "title": "US rail freight climbs 6.6% in latest week as intermodal surges 10%",
-      "desc": "Total U.S. rail traffic rose 6.6% year over year in the latest week’s data as intermodal volumes grew 10%. The post US rail freight climbs 6.6% in lat",
+      "title": "ATSG wins contract for air freight charter service to Latin America",
+      "desc": "Sunrise Air Cargo has hired Air Transport Services Group to provide outsourced air cargo service to Latin America. The post ATSG wins contract for air",
       "date": "2026-12-03",
-      "link": "https://www.freightwaves.com/news/us-rail-freight-climbs-6-6-in-latest-week-as-intermodal-surges-10"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "UPS worker admitted stealing $46K in Pokémon cards, affidavit says",
-      "desc": "A Stuart card shop bought three packs from the UPS employee for $900. The shop worker recognized the cards as part of a collector’s missing $46,065 or",
-      "date": "2026-12-03",
-      "link": "https://www.freightwaves.com/news/ups-worker-admitted-stealing-46k-in-pokemon-cards-affidavit-says"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Freightos faces shareholder showdown as founder turns up the heat",
-      "desc": "Freightos has reversed its controversial decision on shareholder voting rights, as an increasingly bitter dispute with its founder threatens to oversh",
-      "date": "2026-12-03",
-      "link": "https://theloadstar.com/freightos-faces-shareholder-showdown-as-founder-turns-up-the-heat/"
+      "link": "https://www.freightwaves.com/news/atsg-wins-contract-for-air-freight-charter-service-to-latin-america"
     }
   ],
   "tpv": [
