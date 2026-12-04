@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
   "week": "第37周",
-  "updatedAt": "2026-12-04T07:42:03+08:00",
+  "updatedAt": "2026-12-04T10:08:51+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,6 +304,27 @@
   ],
   "intlNews": [
     {
+      "source": "FreightWaves",
+      "title": "Samsara touts large customer wins; beats FQ3 expectations",
+      "desc": "Fleet telematics and safety technology company Samsara saw a record number of large account wins in its recent fiscal quarter. The post Samsara touts ",
+      "date": "2026-12-04",
+      "link": "https://www.freightwaves.com/news/samsara-touts-large-customer-wins-beats-fq3-expectations"
+    },
+    {
+      "source": "BBC中文",
+      "title": "在太空建造AI數據中心：更環保的方案還是高風險的實驗？",
+      "desc": "美國監管機構批准SpaceX推進部署多達100萬顆衛星的計劃，引發專家批評。",
+      "date": "2026-12-04",
+      "link": "https://www.bbc.com/zhongwen/articles/cwlylgz180ldo/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "黃仁勳在聽證會承認「晶片被走私到中國」",
+      "desc": "黃仁勳歷經了三小時激烈的答問。美國總統特朗普在聽證會期間受訪稱仍然支持黃仁勳，但未來幾天「很容易改變主意」。",
+      "date": "2026-12-04",
+      "link": "https://www.bbc.com/zhongwen/articles/ckr5g7z3dmljo/trad?at_medium=RSS"
+    },
+    {
       "source": "The Loadstar",
       "title": "Liverpool wins ad hoc port calls as carriers seek alternatives to congestion-hit gateways",
       "desc": "With congestion at the UK’s main container ports of Felixstowe, London Gateway and Southampton continuing to hit both quay and landside operations, th",
@@ -323,27 +344,6 @@
       "desc": "Federal agents also recovered approximately 148 pounds of suspected cocaine from an Ohio warehouse linked to the alleged operation. The post Feds link",
       "date": "2026-12-03",
       "link": "https://www.freightwaves.com/news/feds-link-alleged-tractor-trailer-drug-network-to-record-new-england-meth-seizure"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Trump signs permitting reform bill backed by rail and intermodal groups",
-      "desc": "Trucking, rail, intermodal and labor groups praised Congress for passing the Bipartisan American Affordability and Jobs Act. The post Trump signs perm",
-      "date": "2026-12-03",
-      "link": "https://www.freightwaves.com/news/trucking-rail-and-intermodal-groups-back-permitting-reform-bill-awaiting-trump-signature"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Uber Freight forecasts 12.5% jump in truckload contract rates in 2027",
-      "desc": "Uber Freight’s fourth-quarter market outlook forecasts higher truckload rates in 2027 as shippers could see shrinking capacity and rising operating co",
-      "date": "2026-12-03",
-      "link": "https://www.freightwaves.com/news/uber-freight-forecasts-12-5-jump-in-truckload-contract-rates-in-2027"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "ATSG wins contract for air freight charter service to Latin America",
-      "desc": "Sunrise Air Cargo has hired Air Transport Services Group to provide outsourced air cargo service to Latin America. The post ATSG wins contract for air",
-      "date": "2026-12-03",
-      "link": "https://www.freightwaves.com/news/atsg-wins-contract-for-air-freight-charter-service-to-latin-america"
     }
   ],
   "tpv": [
