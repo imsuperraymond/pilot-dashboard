@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
   "week": "第37周",
-  "updatedAt": "2026-12-04T20:54:48+08:00",
+  "updatedAt": "2026-12-04T23:38:40+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -305,10 +305,24 @@
   "intlNews": [
     {
       "source": "FreightWaves",
+      "title": "Shipduo is building shipping into business software and AI workflows to save users time and money",
+      "desc": "Shipduo on how AI and open connections are changing the way shippers quote, book and track parcel and LTL freight, and why the shipping platform of th",
+      "date": "2026-12-04",
+      "link": "https://www.freightwaves.com/news/shipduo-is-building-shipping-into-business-software-and-ai-workflows-to-save-users-time-and-money"
+    },
+    {
+      "source": "FreightWaves",
       "title": "Seaborne trade to flatline in 2026 on geopolitics, port congestion, UNCTAD warns",
       "desc": "UNCTAD projects zero growth in global maritime trade in 2026 after a 1.9% gain in 2025, and blames chokepoint disruptions, higher costs and trade unce",
       "date": "2026-12-04",
       "link": "https://www.freightwaves.com/news/seaborne-trade-to-flatline-in-2026-on-geopolitics-port-congestion-unctad-warns"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "Feds want to redefine freight brokers as cargo theft losses hit $725 million",
+      "desc": "A new federal report to Congress recommends changes to freight brokerage regulations, expanded criminal enforcement and nationwide identity verificati",
+      "date": "2026-12-04",
+      "link": "https://www.freightwaves.com/news/feds-want-to-redefine-freight-brokers-as-cargo-theft-losses-hit-725-million"
     },
     {
       "source": "The Loadstar",
@@ -319,31 +333,17 @@
     },
     {
       "source": "The Loadstar",
-      "title": "Ocean freight reliability on major east-west trades worsens",
-      "desc": "Ocean freight reliability is deteriorating across three major global tradelanes as Christmas approaches, with just 6% of shipments from Asia to Europe",
+      "title": "Shippers should brace for spot rate hikes and tighter space pre-Xmas",
+      "desc": "Container spot freight rates on the Asia-Europe trades saw a sharp upward spike this week after new 1 December FAK price hikes from carriers largely s",
       "date": "2026-12-04",
-      "link": "https://theloadstar.com/ocean-freight-reliability-on-major-east-west-trades-worsens/"
+      "link": "https://theloadstar.com/shippers-should-brace-for-spot-rate-hikes-and-tighter-space-pre-xmas/"
     },
     {
       "source": "FreightWaves",
-      "title": "Samsara touts large customer wins; beats FQ3 expectations",
-      "desc": "Fleet telematics and safety technology company Samsara saw a record number of large account wins in its recent fiscal quarter. The post Samsara touts ",
+      "title": "ASCM’s Eshkenazi says AI built on bad processes and data won’t work",
+      "desc": "As ASCM's maturity report finds most supply chains stalled at level 2, CEO Abe Eshkenazi says AI layered on unrefined processes and unharmonized data ",
       "date": "2026-12-04",
-      "link": "https://www.freightwaves.com/news/samsara-touts-large-customer-wins-beats-fq3-expectations"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Air freight’s new growth engine has a Washington problem",
-      "desc": "AI hardware has overtaken ecommerce as air cargo’s main source of growth. With Nvidia reportedly halting server shipments to four South-east Asian mar",
-      "date": "2026-12-04",
-      "link": "https://theloadstar.com/air-freights-new-engine-has-a-washington-problem/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "The flavour of the Chile-China cherry trade is changing",
-      "desc": "Chile’s President José Antonio Kast handed the first box of cherries of the season to a family in Shenzhen, fresh from a meeting with Xi Jinping and a",
-      "date": "2026-12-04",
-      "link": "https://theloadstar.com/the-flavour-of-the-chile-china-cherry-trade-is-changing/"
+      "link": "https://www.freightwaves.com/news/ascm-eshkenazi-ai-supply-chain-maturity"
     }
   ],
   "tpv": [
