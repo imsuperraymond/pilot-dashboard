@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
   "week": "第37周",
-  "updatedAt": "2026-12-04T10:41:25+08:00",
+  "updatedAt": "2026-12-04T12:59:19+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -312,10 +312,24 @@
     },
     {
       "source": "BBC中文",
+      "title": "香港蔡天鳳「烹屍命案」：前夫家三名被告謀殺罪成，依例將判囚終生",
+      "desc": "案件引起香港及海外社會廣泛關注，控辯雙方對於蔡天鳳如何被殺，在法庭上出現三個互相矛盾的版本。",
+      "date": "2026-12-04",
+      "link": "https://www.bbc.com/zhongwen/articles/crd61xx27y1wo/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
       "title": "在太空建造AI數據中心：更環保的方案還是高風險的實驗？",
       "desc": "美國監管機構批准SpaceX推進部署多達100萬顆衛星的計劃，引發專家批評。",
       "date": "2026-12-04",
       "link": "https://www.bbc.com/zhongwen/articles/cwlylgz180ldo/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "中國提新規 擬限制人類與機器人建立情感關係",
+      "desc": "擬議中的新規旨在防止人們愛上機器人，並限制「過度情感陪伴」。",
+      "date": "2026-12-04",
+      "link": "https://www.bbc.com/zhongwen/articles/cm1wrzz0lwrvo/trad?at_medium=RSS"
     },
     {
       "source": "BBC中文",
@@ -330,20 +344,6 @@
       "desc": "With congestion at the UK’s main container ports of Felixstowe, London Gateway and Southampton continuing to hit both quay and landside operations, th",
       "date": "2026-12-03",
       "link": "https://theloadstar.com/liverpool-wins-ad-hoc-port-calls-as-carriers-seek-alternatives-to-congestion-hit-gateways/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Reuters: Senator Warren calls Trump ownership of Nvidia stock ‘huge corruption scandal’",
-      "desc": "REUTERS reports: Democratic Senator Elizabeth Warren said ​Thursday that President ‌Donald Trump’s and other administration officials’ ownership ​of s",
-      "date": "2026-12-03",
-      "link": "https://theloadstar.com/reuters-senator-warren-calls-trump-ownership-of-nvidia-stock-huge-corruption-scandal/"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Feds link alleged tractor-trailer drug network to record New England meth seizure",
-      "desc": "Federal agents also recovered approximately 148 pounds of suspected cocaine from an Ohio warehouse linked to the alleged operation. The post Feds link",
-      "date": "2026-12-03",
-      "link": "https://www.freightwaves.com/news/feds-link-alleged-tractor-trailer-drug-network-to-record-new-england-meth-seizure"
     }
   ],
   "tpv": [
