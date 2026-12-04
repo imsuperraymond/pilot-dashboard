@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
   "week": "第37周",
-  "updatedAt": "2026-12-05T01:37:07+08:00",
+  "updatedAt": "2026-12-05T04:20:25+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -340,10 +340,10 @@
     },
     {
       "source": "FreightWaves",
-      "title": "Class 8 truck orders skyrocket 147% in November, hit four-year high",
-      "desc": "North American Class 8 truck orders surged 240% from October and 147% year over year in November. The post Class 8 truck orders skyrocket 147% in Nove",
+      "title": "ATA warns PRO Act threatens trucking’s independent contractor model",
+      "desc": "The American Trucking Associations is pushing back against proposed federal labor reforms that would tighten independent contractor classification sta",
       "date": "2026-12-04",
-      "link": "https://www.freightwaves.com/news/class-8-truck-orders-skyrocket-147-in-november-hit-four-year-high"
+      "link": "https://www.freightwaves.com/news/ata-warns-pro-act-threatens-truckings-independent-contractor-model"
     }
   ],
   "tpv": [
