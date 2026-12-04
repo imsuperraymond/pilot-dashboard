@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "week": "第37周",
-  "updatedAt": "2026-12-04T23:38:40+08:00",
+  "updatedAt": "2026-12-05T01:37:07+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -312,17 +312,17 @@
     },
     {
       "source": "FreightWaves",
-      "title": "Seaborne trade to flatline in 2026 on geopolitics, port congestion, UNCTAD warns",
-      "desc": "UNCTAD projects zero growth in global maritime trade in 2026 after a 1.9% gain in 2025, and blames chokepoint disruptions, higher costs and trade unce",
-      "date": "2026-12-04",
-      "link": "https://www.freightwaves.com/news/seaborne-trade-to-flatline-in-2026-on-geopolitics-port-congestion-unctad-warns"
-    },
-    {
-      "source": "FreightWaves",
       "title": "Feds want to redefine freight brokers as cargo theft losses hit $725 million",
       "desc": "A new federal report to Congress recommends changes to freight brokerage regulations, expanded criminal enforcement and nationwide identity verificati",
       "date": "2026-12-04",
       "link": "https://www.freightwaves.com/news/feds-want-to-redefine-freight-brokers-as-cargo-theft-losses-hit-725-million"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "Truck transportation jobs again more than year ago, may stick this time",
+      "desc": "Starting three years ago, the number of truck transportation jobs in the U.S. dropped every single month year-on-year when that comparison was made. I",
+      "date": "2026-12-04",
+      "link": "https://www.freightwaves.com/news/truck-transportation-jobs-again-more-than-year-ago-may-stick-this-time"
     },
     {
       "source": "The Loadstar",
@@ -340,10 +340,10 @@
     },
     {
       "source": "FreightWaves",
-      "title": "ASCM’s Eshkenazi says AI built on bad processes and data won’t work",
-      "desc": "As ASCM's maturity report finds most supply chains stalled at level 2, CEO Abe Eshkenazi says AI layered on unrefined processes and unharmonized data ",
+      "title": "Class 8 truck orders skyrocket 147% in November, hit four-year high",
+      "desc": "North American Class 8 truck orders surged 240% from October and 147% year over year in November. The post Class 8 truck orders skyrocket 147% in Nove",
       "date": "2026-12-04",
-      "link": "https://www.freightwaves.com/news/ascm-eshkenazi-ai-supply-chain-maturity"
+      "link": "https://www.freightwaves.com/news/class-8-truck-orders-skyrocket-147-in-november-hit-four-year-high"
     }
   ],
   "tpv": [
