@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
   "week": "第37周",
-  "updatedAt": "2026-12-04T14:34:47+08:00",
+  "updatedAt": "2026-12-04T20:54:48+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -305,45 +305,45 @@
   "intlNews": [
     {
       "source": "FreightWaves",
+      "title": "Seaborne trade to flatline in 2026 on geopolitics, port congestion, UNCTAD warns",
+      "desc": "UNCTAD projects zero growth in global maritime trade in 2026 after a 1.9% gain in 2025, and blames chokepoint disruptions, higher costs and trade unce",
+      "date": "2026-12-04",
+      "link": "https://www.freightwaves.com/news/seaborne-trade-to-flatline-in-2026-on-geopolitics-port-congestion-unctad-warns"
+    },
+    {
+      "source": "The Loadstar",
+      "title": "Congestion bites, but early lunar new year boosts intra-Asia box rates",
+      "desc": "Intra-Asia container rates have risen for a fourth consecutive week, as shippers stock up ahead of Chinese New Year on 6 February 2027. With vessel sp",
+      "date": "2026-12-04",
+      "link": "https://theloadstar.com/congestion-bites-but-early-lunar-new-year-boosts-intra-asia-box-rates/"
+    },
+    {
+      "source": "The Loadstar",
+      "title": "Ocean freight reliability on major east-west trades worsens",
+      "desc": "Ocean freight reliability is deteriorating across three major global tradelanes as Christmas approaches, with just 6% of shipments from Asia to Europe",
+      "date": "2026-12-04",
+      "link": "https://theloadstar.com/ocean-freight-reliability-on-major-east-west-trades-worsens/"
+    },
+    {
+      "source": "FreightWaves",
       "title": "Samsara touts large customer wins; beats FQ3 expectations",
       "desc": "Fleet telematics and safety technology company Samsara saw a record number of large account wins in its recent fiscal quarter. The post Samsara touts ",
       "date": "2026-12-04",
       "link": "https://www.freightwaves.com/news/samsara-touts-large-customer-wins-beats-fq3-expectations"
     },
     {
-      "source": "BBC中文",
-      "title": "香港蔡天鳳「烹屍命案」：前夫家三名被告謀殺罪成，判囚終生",
-      "desc": "案件引起香港及海外社會廣泛關注，控辯雙方對於蔡天鳳如何被殺，在法庭上出現三個互相矛盾的版本。",
+      "source": "The Loadstar",
+      "title": "Air freight’s new growth engine has a Washington problem",
+      "desc": "AI hardware has overtaken ecommerce as air cargo’s main source of growth. With Nvidia reportedly halting server shipments to four South-east Asian mar",
       "date": "2026-12-04",
-      "link": "https://www.bbc.com/zhongwen/articles/crd61xx27y1wo/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "在太空建造AI數據中心：更環保的方案還是高風險的實驗？",
-      "desc": "美國監管機構批准SpaceX推進部署多達100萬顆衛星的計劃，引發專家批評。",
-      "date": "2026-12-04",
-      "link": "https://www.bbc.com/zhongwen/articles/cwlylgz180ldo/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "中國提新規 擬限制人類與機器人建立情感關係",
-      "desc": "擬議中的新規旨在防止人們愛上機器人，並限制「過度情感陪伴」。",
-      "date": "2026-12-04",
-      "link": "https://www.bbc.com/zhongwen/articles/cm1wrzz0lwrvo/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "黃仁勳在聽證會承認「晶片被走私到中國」",
-      "desc": "黃仁勳歷經了三小時激烈的答問。美國總統特朗普在聽證會期間受訪稱仍然支持黃仁勳，但未來幾天「很容易改變主意」。",
-      "date": "2026-12-04",
-      "link": "https://www.bbc.com/zhongwen/articles/ckr5g7z3dmljo/trad?at_medium=RSS"
+      "link": "https://theloadstar.com/air-freights-new-engine-has-a-washington-problem/"
     },
     {
       "source": "The Loadstar",
-      "title": "Liverpool wins ad hoc port calls as carriers seek alternatives to congestion-hit gateways",
-      "desc": "With congestion at the UK’s main container ports of Felixstowe, London Gateway and Southampton continuing to hit both quay and landside operations, th",
-      "date": "2026-12-03",
-      "link": "https://theloadstar.com/liverpool-wins-ad-hoc-port-calls-as-carriers-seek-alternatives-to-congestion-hit-gateways/"
+      "title": "The flavour of the Chile-China cherry trade is changing",
+      "desc": "Chile’s President José Antonio Kast handed the first box of cherries of the season to a family in Shenzhen, fresh from a meeting with Xi Jinping and a",
+      "date": "2026-12-04",
+      "link": "https://theloadstar.com/the-flavour-of-the-chile-china-cherry-trade-is-changing/"
     }
   ],
   "tpv": [
