@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
   "week": "第37周",
-  "updatedAt": "2026-12-05T17:58:10+08:00",
+  "updatedAt": "2026-12-05T20:57:59+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -305,6 +305,13 @@
   "intlNews": [
     {
       "source": "FreightWaves",
+      "title": "Nebraska troopers find $119K in stolen copper inside semi with fake plates",
+      "desc": "Troopers arrested two men on suspicion of receiving stolen property. The Mississippi Department of Public Safety assisted the investigation. The post ",
+      "date": "2026-12-05",
+      "link": "https://www.freightwaves.com/news/nebraska-troopers-find-119k-in-stolen-copper-inside-semi-with-fake-plates"
+    },
+    {
+      "source": "FreightWaves",
       "title": "Broker transparency rule out of OMB review, heads toward release",
       "desc": "Whatever is in the final rule on broker transparency has cleared its last hurdle before being revealed to the industry that is awaiting a new and pote",
       "date": "2026-12-05",
@@ -323,13 +330,6 @@
       "desc": "Nvidia (NVDA) is unable to file its quarterly report on Form 10-Q for the quarterly period ended 25 October by the prescribed due date without unreaso",
       "date": "2026-12-04",
       "link": "https://theloadstar.com/nvidia-delays-quarterly-filing-identifies-material-weaknesses-in-internal-control-and-re-evaluates-certain-shipments-of-controlled-products/"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Feds want to redefine freight brokers as cargo theft losses hit $725 million",
-      "desc": "A new federal report to Congress recommends changes to freight brokerage regulations, expanded criminal enforcement and nationwide identity verificati",
-      "date": "2026-12-04",
-      "link": "https://www.freightwaves.com/news/feds-want-to-redefine-freight-brokers-as-cargo-theft-losses-hit-725-million"
     },
     {
       "source": "FreightWaves",
