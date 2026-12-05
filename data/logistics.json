@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
   "week": "第37周",
-  "updatedAt": "2026-12-05T20:57:59+08:00",
+  "updatedAt": "2026-12-05T22:54:06+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -318,6 +318,13 @@
       "link": "https://www.freightwaves.com/news/broker-transparency-rule-out-of-omb-review-heads-toward-release"
     },
     {
+      "source": "FreightWaves",
+      "title": "Samsara adds autonomous trucks to its safety and ELD tools",
+      "desc": "Samsara is extending its safety scoring and electronic logging tools to driverless trucks, starting with fleets running Aurora, Kodiak AI, and PlusAI ",
+      "date": "2026-12-05",
+      "link": "https://www.freightwaves.com/news/samsara-autonomous-trucks-eld"
+    },
+    {
       "source": "BBC中文",
       "title": "調查：越來越多非洲年輕人欲赴中國留學就業",
       "desc": "作為加強與非洲關係的一環，北京投入大量資源，推動教育交流和職業培訓，並為非洲學生提供獎學金。然而，中國處理對非洲關係的方式也受到批評。",
@@ -337,13 +344,6 @@
       "desc": "Starting three years ago, the number of truck transportation jobs in the U.S. dropped every single month year-on-year when that comparison was made. I",
       "date": "2026-12-04",
       "link": "https://www.freightwaves.com/news/truck-transportation-jobs-again-more-than-year-ago-may-stick-this-time"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Congestion bites, but early lunar new year boosts intra-Asia box rates",
-      "desc": "Intra-Asia container rates have risen for a fourth consecutive week, as shippers stock up ahead of Chinese New Year on 6 February 2027. With vessel sp",
-      "date": "2026-12-04",
-      "link": "https://theloadstar.com/congestion-bites-but-early-lunar-new-year-boosts-intra-asia-box-rates/"
     }
   ],
   "tpv": [
