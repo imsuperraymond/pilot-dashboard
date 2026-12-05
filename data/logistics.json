@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
   "week": "第37周",
-  "updatedAt": "2026-12-05T06:44:37+08:00",
+  "updatedAt": "2026-12-05T13:57:16+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -305,10 +305,24 @@
   "intlNews": [
     {
       "source": "FreightWaves",
-      "title": "Shipduo is building shipping into business software and AI workflows to save users time and money",
-      "desc": "Shipduo on how AI and open connections are changing the way shippers quote, book and track parcel and LTL freight, and why the shipping platform of th",
+      "title": "Broker transparency rule out of OMB review, heads toward release",
+      "desc": "Whatever is in the final rule on broker transparency has cleared its last hurdle before being revealed to the industry that is awaiting a new and pote",
+      "date": "2026-12-05",
+      "link": "https://www.freightwaves.com/news/broker-transparency-rule-out-of-omb-review-heads-toward-release"
+    },
+    {
+      "source": "BBC中文",
+      "title": "調查：越來越多非洲年輕人欲赴中國留學就業",
+      "desc": "作為加強與非洲關係的一環，北京投入大量資源，推動教育交流和職業培訓，並為非洲學生提供獎學金。然而，中國處理對非洲關係的方式也受到批評。",
+      "date": "2026-12-05",
+      "link": "https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/trad?at_medium=RSS"
+    },
+    {
+      "source": "The Loadstar",
+      "title": "Nvidia delays quarterly filing; identifies ‘material weaknesses in internal control’; re-evaluates ‘certain shipments of controlled products’",
+      "desc": "Nvidia (NVDA) is unable to file its quarterly report on Form 10-Q for the quarterly period ended 25 October by the prescribed due date without unreaso",
       "date": "2026-12-04",
-      "link": "https://www.freightwaves.com/news/shipduo-is-building-shipping-into-business-software-and-ai-workflows-to-save-users-time-and-money"
+      "link": "https://theloadstar.com/nvidia-delays-quarterly-filing-identifies-material-weaknesses-in-internal-control-and-re-evaluates-certain-shipments-of-controlled-products/"
     },
     {
       "source": "FreightWaves",
@@ -330,20 +344,6 @@
       "desc": "Intra-Asia container rates have risen for a fourth consecutive week, as shippers stock up ahead of Chinese New Year on 6 February 2027. With vessel sp",
       "date": "2026-12-04",
       "link": "https://theloadstar.com/congestion-bites-but-early-lunar-new-year-boosts-intra-asia-box-rates/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Shippers should brace for spot rate hikes and tighter space pre-Xmas",
-      "desc": "Container spot freight rates on the Asia-Europe trades saw a sharp upward spike this week after new 1 December FAK price hikes from carriers largely s",
-      "date": "2026-12-04",
-      "link": "https://theloadstar.com/shippers-should-brace-for-spot-rate-hikes-and-tighter-space-pre-xmas/"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "ATA warns PRO Act threatens trucking’s independent contractor model",
-      "desc": "The American Trucking Associations is pushing back against proposed federal labor reforms that would tighten independent contractor classification sta",
-      "date": "2026-12-04",
-      "link": "https://www.freightwaves.com/news/ata-warns-pro-act-threatens-truckings-independent-contractor-model"
     }
   ],
   "tpv": [
