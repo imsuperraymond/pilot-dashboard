@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
   "week": "第37周",
-  "updatedAt": "2026-12-06T17:40:11+08:00",
+  "updatedAt": "2026-12-06T20:54:52+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -305,6 +305,13 @@
   "intlNews": [
     {
       "source": "FreightWaves",
+      "title": "Borderlands Mexico: Breaking the border’s ‘digital wall’ could transform trucking gateways",
+      "desc": "Texas A&M researcher proposes binational customs agency to streamline truck inspections, share data and strengthen North American trade. The post Bord",
+      "date": "2026-12-06",
+      "link": "https://www.freightwaves.com/news/borderlands-mexico-breaking-the-borders-digital-wall-could-transform-trucking-gateways"
+    },
+    {
+      "source": "FreightWaves",
       "title": "Spot and rejection rate separation suggests shipper strategy shift",
       "desc": "Spot and tender rejection rate divergence may reveal several several structural and short-term transportation market shifts. The post Spot and rejecti",
       "date": "2026-12-06",
@@ -337,13 +344,6 @@
       "desc": "紐約數千人5日走上街頭，悼念遇襲身亡的華裔廚師梁傑財（Liang Jiecai；音譯），並要求當局為其伸張正義、遏制暴力行為。",
       "date": "2026-12-06",
       "link": "https://www.bbc.com/zhongwen/articles/c6j9m8d9gmk0o/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "日本獨自用餐的藝術 為何值得一個人細細品味？",
-      "desc": "日本獨自用餐的文化「一人樣」正流行：從一蘭拉麵隔間到壽司吧台，獨自用餐不再尷尬反而是種享受。此外，隨著單人家庭攀升，餐廳逐漸成擁抱獨處的樂園。",
-      "date": "2026-12-06",
-      "link": "https://www.bbc.com/zhongwen/articles/c6j9m8xl782yo/trad?at_medium=RSS"
     }
   ],
   "tpv": [
