@@ -1,7 +1,7 @@
 {
   "date": "2026-12-07",
   "week": "第37周",
-  "updatedAt": "2026-12-07T00:06:54+08:00",
+  "updatedAt": "2026-12-07T01:36:06+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -311,6 +311,13 @@
       "link": "https://www.freightwaves.com/news/borderlands-mexico-breaking-the-borders-digital-wall-could-transform-trucking-gateways"
     },
     {
+      "source": "The Loadstar",
+      "title": "News in Brief Podcast | Week 48 | MEPC 85, rising BAFs and airfreight predictions",
+      "desc": "https://youtu.be/nYn4ym2_uts In this episode of The Loadstar Podcast, we unpack the latest developments across ocean and air freight as the industry p",
+      "date": "2026-12-06",
+      "link": "https://theloadstar.com/news-in-brief-podcast-week-48-mepc-85-rising-bafs-and-airfreight-predictions/"
+    },
+    {
       "source": "FreightWaves",
       "title": "Spot and rejection rate separation suggests shipper strategy shift",
       "desc": "Spot and tender rejection rate divergence may reveal several several structural and short-term transportation market shifts. The post Spot and rejecti",
@@ -337,13 +344,6 @@
       "desc": "位於巴基斯坦俾路支省（Balochistan）的礦區遭到攻擊，死者包含外國人，另有數十人被劫持為人質。",
       "date": "2026-12-06",
       "link": "https://www.bbc.com/zhongwen/articles/c5n4e8rjner8o/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "華裔廚師在紐約地鐵遭毆打後身亡 數千民眾遊行悼念",
-      "desc": "紐約數千人5日走上街頭，悼念遇襲身亡的華裔廚師梁傑財（Liang Jiecai；音譯），並要求當局為其伸張正義、遏制暴力行為。",
-      "date": "2026-12-06",
-      "link": "https://www.bbc.com/zhongwen/articles/c6j9m8d9gmk0o/trad?at_medium=RSS"
     }
   ],
   "tpv": [
