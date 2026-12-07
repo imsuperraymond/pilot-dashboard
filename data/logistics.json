@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
   "week": "第37周",
-  "updatedAt": "2026-12-08T01:53:10+08:00",
+  "updatedAt": "2026-12-08T04:28:26+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -333,17 +333,17 @@
     },
     {
       "source": "FreightWaves",
+      "title": "Driver abandons box truck carrying nearly $168K in stolen Adidas shoes",
+      "desc": "The driver maintained normal highway speeds through Helendale before turning off-road. Deputies later found 168 boxes in the cargo area. The post Driv",
+      "date": "2026-12-07",
+      "link": "https://www.freightwaves.com/news/driver-abandons-box-truck-carrying-nearly-168k-in-stolen-adidas-shoes"
+    },
+    {
+      "source": "FreightWaves",
       "title": "Carrier vetting importance surges; one broker discloses its guidelines",
       "desc": "The brokerage industry in the wake of the Supreme Court’s Montgomery decision, and even more so after the gigantic Lipe vs. Lupus Superior nuclear ver",
       "date": "2026-12-07",
       "link": "https://www.freightwaves.com/news/carrier-vetting-importance-surges-one-broker-discloses-its-guidelines"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "AI could slash forwarder headcount 50% to 80%, says project44 founder",
-      "desc": "Jett McCandless says forwarders that adopt AI as effectively as technology companies could operate with far fewer staff within three years, assuming s",
-      "date": "2026-12-07",
-      "link": "https://theloadstar.com/ai-could-slash-forwarder-headcount-50-to-80-says-project44-founder/"
     }
   ],
   "tpv": [
