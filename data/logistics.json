@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
   "week": "第37周",
-  "updatedAt": "2026-12-08T04:28:26+08:00",
+  "updatedAt": "2026-12-08T06:22:15+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,6 +304,13 @@
   ],
   "intlNews": [
     {
+      "source": "FreightWaves",
+      "title": "Judge tosses $714K lawsuit against Uber Freight over Lululemon and Urban Outfitters thefts",
+      "desc": "Uber Freight alerted EFL Global after the first theft. What the forwarder agreed to before the next two pickups mattered in court. The post Judge toss",
+      "date": "2026-12-07",
+      "link": "https://www.freightwaves.com/news/judge-tosses-714k-lawsuit-against-uber-freight-over-lululemon-and-urban-outfitters-thefts"
+    },
+    {
       "source": "The Loadstar",
       "title": "Hi-tech still soaking up airfreight capacity ahead of supply-demand imbalance",
       "desc": "Global airfreight rates continued to climb in November, despite slowing volume growth and the absence of a significant seasonal peak, as demand for AI",
@@ -312,10 +319,10 @@
     },
     {
       "source": "FreightWaves",
-      "title": "US maritime regulator probes MSC–Zim capacity deal and blank-sailing reports",
-      "desc": "The Federal Maritime Commission wants Mediterranean Shipping Co. and Zim to explain why they shouldn't be fined for allegedly operating under an unfil",
+      "title": "Truckers cited for ELD tampering have 56% higher crash rate, study finds",
+      "desc": "A Commercial Vehicle Safety Alliance study found that motor carriers cited for electronic logging device tampering had a 55.7% higher estimated crash ",
       "date": "2026-12-07",
-      "link": "https://www.freightwaves.com/news/us-maritime-regulator-probes-msc-zim-capacity-deal-and-blank-sailing-reports"
+      "link": "https://www.freightwaves.com/news/truckers-cited-for-eld-tampering-have-56-higher-crash-rate-study-finds"
     },
     {
       "source": "FreightWaves",
@@ -332,18 +339,11 @@
       "link": "https://www.freightwaves.com/news/cathay-pacific-taps-subsidiary-to-operate-a330-cargo-jet-across-se-asia"
     },
     {
-      "source": "FreightWaves",
-      "title": "Driver abandons box truck carrying nearly $168K in stolen Adidas shoes",
-      "desc": "The driver maintained normal highway speeds through Helendale before turning off-road. Deputies later found 168 boxes in the cargo area. The post Driv",
+      "source": "The Loadstar",
+      "title": "Vincent Bolloré ‘slapped on entering court’ – corruption trial begins…",
+      "desc": "Reuters reports that French media billionaire Vincent Bolloré “was slapped by a bystander [video here] as he entered a ​Paris court on Monday to stand",
       "date": "2026-12-07",
-      "link": "https://www.freightwaves.com/news/driver-abandons-box-truck-carrying-nearly-168k-in-stolen-adidas-shoes"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Carrier vetting importance surges; one broker discloses its guidelines",
-      "desc": "The brokerage industry in the wake of the Supreme Court’s Montgomery decision, and even more so after the gigantic Lipe vs. Lupus Superior nuclear ver",
-      "date": "2026-12-07",
-      "link": "https://www.freightwaves.com/news/carrier-vetting-importance-surges-one-broker-discloses-its-guidelines"
+      "link": "https://theloadstar.com/vincent-bollore-slapped-on-entering-court-corruption-trial-begins/"
     }
   ],
   "tpv": [
