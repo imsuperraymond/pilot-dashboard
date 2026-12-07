@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "week": "第37周",
-  "updatedAt": "2026-12-07T22:43:40+08:00",
+  "updatedAt": "2026-12-08T01:53:10+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,13 +304,6 @@
   ],
   "intlNews": [
     {
-      "source": "FreightWaves",
-      "title": "DOJ delays comment on high-stakes Union Pacific-Norfolk Southern railroad merger until January 15",
-      "desc": "The Justice Department will hold its full opinion on Union Pacific's proposed takeover of Norfolk Southern until Jan. 15, 2027. The post DOJ delays co",
-      "date": "2026-12-07",
-      "link": "https://www.freightwaves.com/news/doj-delays-comment-on-high-stakes-union-pacific-norfolk-southern-railroad-merger-until-january-15"
-    },
-    {
       "source": "The Loadstar",
       "title": "Hi-tech still soaking up airfreight capacity ahead of supply-demand imbalance",
       "desc": "Global airfreight rates continued to climb in November, despite slowing volume growth and the absence of a significant seasonal peak, as demand for AI",
@@ -318,32 +311,39 @@
       "link": "https://theloadstar.com/hi-tech-still-soaking-up-airfreight-capacity-ahead-of-supply-demand-imbalance/"
     },
     {
+      "source": "FreightWaves",
+      "title": "US maritime regulator probes MSC–Zim capacity deal and blank-sailing reports",
+      "desc": "The Federal Maritime Commission wants Mediterranean Shipping Co. and Zim to explain why they shouldn't be fined for allegedly operating under an unfil",
+      "date": "2026-12-07",
+      "link": "https://www.freightwaves.com/news/us-maritime-regulator-probes-msc-zim-capacity-deal-and-blank-sailing-reports"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "Cheaper Ocean Freight Is Coming in 2027. Shippers Aren’t Counting on It",
+      "desc": "Xeneta's 2027 Outlook expects ocean spot rates to fall 30% in 2027, but senior industry advisor says shippers are still prioritizing service, risk and",
+      "date": "2026-12-07",
+      "link": "https://www.freightwaves.com/news/cheaper-ocean-freight-is-coming-in-2027-shippers-arent-counting-on-it"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "Cathay Pacific taps subsidiary to operate A330 cargo jet across SE Asia",
+      "desc": "Cathay Cargo is piggybacking on Air Hong Kong to open a new freighter connection to Wuhan, China. The post Cathay Pacific taps subsidiary to operate A",
+      "date": "2026-12-07",
+      "link": "https://www.freightwaves.com/news/cathay-pacific-taps-subsidiary-to-operate-a330-cargo-jet-across-se-asia"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "Carrier vetting importance surges; one broker discloses its guidelines",
+      "desc": "The brokerage industry in the wake of the Supreme Court’s Montgomery decision, and even more so after the gigantic Lipe vs. Lupus Superior nuclear ver",
+      "date": "2026-12-07",
+      "link": "https://www.freightwaves.com/news/carrier-vetting-importance-surges-one-broker-discloses-its-guidelines"
+    },
+    {
       "source": "The Loadstar",
       "title": "AI could slash forwarder headcount 50% to 80%, says project44 founder",
       "desc": "Jett McCandless says forwarders that adopt AI as effectively as technology companies could operate with far fewer staff within three years, assuming s",
       "date": "2026-12-07",
       "link": "https://theloadstar.com/ai-could-slash-forwarder-headcount-50-to-80-says-project44-founder/"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "UK e-commerce warehouse faces uncertain future after NIMBY pushback",
-      "desc": "A Whistl e-commerce logistics center in the United Kingdom could see truck traffic cut off in two months after a local official ruled against the oper",
-      "date": "2026-12-07",
-      "link": "https://www.freightwaves.com/news/uk-e-commerce-warehouse-faces-uncertain-future-after-nimby-pushback"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Parcel locker-in-a-box tested as construction site delivery option",
-      "desc": "DPD Germany is running a pilot program aimed at making it easier to deliver packages to workers at chaotic construction sites that involves putting pa",
-      "date": "2026-12-07",
-      "link": "https://www.freightwaves.com/news/parcel-locker-in-a-box-tested-as-construction-site-delivery-option"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Maersk and ESL team up for weekly India-Red Sea shuttle to Jeddah",
-      "desc": "Maersk has entered into a vessel-sharing agreement (VSA) with Dubai-based regional carrier Emirates Shipping Line (ESL) to open a dedicated India-Red ",
-      "date": "2026-12-07",
-      "link": "https://theloadstar.com/maersk-and-esl-team-up-for-weekly-india-red-sea-shuttle-to-jeddah/"
     }
   ],
   "tpv": [
