@@ -1,7 +1,7 @@
 {
   "date": "2026-12-07",
   "week": "第37周",
-  "updatedAt": "2026-12-07T14:08:03+08:00",
+  "updatedAt": "2026-12-07T18:02:06+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -305,6 +305,13 @@
   "intlNews": [
     {
       "source": "The Loadstar",
+      "title": "The bull case: Mærsk’s strong freight window set to stay open into 2027…",
+      "desc": "JUST OVER A MONTH after Maersk’s third profit upgrade disappointed the market, the evidence points to a stronger next two quarters than investors pric",
+      "date": "2026-12-07",
+      "link": "https://theloadstar.com/the-bull-case-maersks-strong-freight-window-set-to-stay-open-into-2027/"
+    },
+    {
+      "source": "The Loadstar",
       "title": "How importers are using stablecoins to pay suppliers on time",
       "desc": "The problem: the one part of the shipment you can’t schedule Everything about a shipment can be booked in advance except the payment. The vessel has a",
       "date": "2026-12-07",
@@ -326,24 +333,17 @@
     },
     {
       "source": "BBC中文",
-      "title": "馬航MH370搜索重啟，家屬表示「仍抱希望」",
-      "desc": "馬來西亞航空客機於2014年失蹤，機上239人失聯。馬來西亞交通部證實，今次搜尋行動在南印度洋指定海域進行，預計總搜尋時間合共60天。",
+      "title": "同一貼文、兩種留言：社群平台如何用AI製造兩套現實",
+      "desc": "同一則貼文，你看到支持的意見，他看到攻擊的聲音。社群平台用AI把留言「個人化」，讓兩人看見完全不同的現實，目的就是讓你更想留言或停留更久。",
       "date": "2026-12-07",
-      "link": "https://www.bbc.com/zhongwen/articles/cqp83dyz36mko/trad?at_medium=RSS"
+      "link": "https://www.bbc.com/zhongwen/articles/cwe9kmxy37x0o/trad?at_medium=RSS"
     },
     {
       "source": "BBC中文",
-      "title": "伊朗宣布女性可騎摩托車，但須戴頭巾",
-      "desc": "伊朗允許女性申請摩托車駕照——但需滿足警方規定的條件，包含披上頭巾才能上路。",
+      "title": "印度的晶片製造雄心正在起飛 能追上台灣或韓國嗎？",
+      "desc": "印度砸千億及高端人才拚晶片自主，工廠動工、補貼加碼，卻仍難追上台積電與三星的技術領先，專家表示。",
       "date": "2026-12-07",
-      "link": "https://www.bbc.com/zhongwen/articles/cwp9dv2p132jo/trad?at_medium=RSS"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Borderlands Mexico: Breaking the border’s ‘digital wall’ could transform trucking gateways",
-      "desc": "Texas A&M researcher proposes binational customs agency to streamline truck inspections, share data and strengthen North American trade. The post Bord",
-      "date": "2026-12-06",
-      "link": "https://www.freightwaves.com/news/borderlands-mexico-breaking-the-borders-digital-wall-could-transform-trucking-gateways"
+      "link": "https://www.bbc.com/zhongwen/articles/cj20q3nvp01xo/trad?at_medium=RSS"
     }
   ],
   "tpv": [
