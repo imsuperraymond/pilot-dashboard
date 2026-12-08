@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
   "week": "第37周",
-  "updatedAt": "2026-12-08T20:36:15+08:00",
+  "updatedAt": "2026-12-08T23:12:27+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,11 +304,32 @@
   ],
   "intlNews": [
     {
+      "source": "FreightWaves",
+      "title": "Seasonal Freight Capacity: Produce, Imports, and Peak Shipping Months",
+      "desc": "What ships when, where it ships from, and what it does to truck capacity A month-by-month guide for shippers built on three years of SONAR tender data",
+      "date": "2026-12-08",
+      "link": "https://www.freightwaves.com/news/seasonal-freight-capacity-produce-imports-and-peak-shipping-months"
+    },
+    {
       "source": "The Loadstar",
       "title": "‘Synchronised capacity step-up’ on east-west box trades on the way",
       "desc": "An unprecedented level of container shipping capacity is scheduled to enter the major east-west trades over the coming weeks, with the Transpacific ac",
       "date": "2026-12-08",
       "link": "https://theloadstar.com/synchronised-capacity-step-up-on-east-west-box-trades-on-the-way/"
+    },
+    {
+      "source": "The Loadstar",
+      "title": "Airport congestion forces air cargo detours – from Brazil to Asia",
+      "desc": "São Paulo’s Guarulhos Airport has suspended international dry cargo arrivals until Friday night. A Brazilian forwarder told The Loadstar that freight ",
+      "date": "2026-12-08",
+      "link": "https://theloadstar.com/airport-congestion-forces-air-cargo-detours-from-brazil-to-asia/"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "Postal services rely more on parcel business even as growth slows",
+      "desc": "E-commerce parcel delivery has overtaken mail as the core money-maker at most global postal services, but in 2025 growth slowed down for parcel revenu",
+      "date": "2026-12-08",
+      "link": "https://www.freightwaves.com/news/postal-services-rely-more-on-parcel-business-even-as-growth-slows"
     },
     {
       "source": "The Loadstar",
@@ -319,31 +340,10 @@
     },
     {
       "source": "The Loadstar",
-      "title": "CNBC: HSBC’s Parash Jain – ‘Chaos is the norm now’ (VIDEO)",
-      "desc": "Today on CNBC: HSBC’s Parash Jain says chaos is now the norm in shipping, where it just keeps shifting. He says the market is fixated on ship capacity",
+      "title": "A family business now in danger, thanks to the Hormuz closure",
+      "desc": "The closure of the Hormuz Straits, now in its 10th month, has left importers scrambling for cargo and facing huge bills and massively extended lead ti",
       "date": "2026-12-08",
-      "link": "https://theloadstar.com/cnbc-hsbcs-parash-jain-chaos-is-the-norm-now-video/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Analysis: XPO winning share one lighter shipment at a time",
-      "desc": "As disclosed last week, XPO’s November tonnage grew more than twice as fast as Old Dominion’s, and the difference came from more shipments rather than",
-      "date": "2026-12-08",
-      "link": "https://theloadstar.com/analysis-xpo-winning-share-one-lighter-shipment-at-a-time/"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "AI agents move warehouse inventory without human sign-off",
-      "desc": "The MIT and Mecalux survey of 1,967 warehouse executives shows how much authority AI agents already hold over stock, data, and task order, most less t",
-      "date": "2026-12-08",
-      "link": "https://www.freightwaves.com/news/mit-mecalux-ai-agents-warehouse-inventory"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "What Uber Freight’s cargo-theft win does not settle",
-      "desc": "A federal judge rejected a forwarder’s $713,769 claim. The ruling shows why a notice after a theft, a promise to verify the next pickup, and an agreem",
-      "date": "2026-12-08",
-      "link": "https://theloadstar.com/what-uber-freights-cargo-theft-win-does-not-settle/"
+      "link": "https://theloadstar.com/a-family-business-now-in-danger-thanks-to-the-hormuz-closure/"
     }
   ],
   "tpv": [
