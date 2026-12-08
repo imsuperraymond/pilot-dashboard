@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
   "week": "第37周",
-  "updatedAt": "2026-12-08T11:58:24+08:00",
+  "updatedAt": "2026-12-08T12:31:04+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -325,6 +325,13 @@
       "link": "https://www.bbc.com/zhongwen/articles/cmwy8xzq5vwdo/trad?at_medium=RSS"
     },
     {
+      "source": "BBC中文",
+      "title": "英國將向烏克蘭提供更多「風暴暗影」導彈",
+      "desc": "這是烏克蘭總統澤連斯基首次正式會晤英國威爾斯親王。",
+      "date": "2026-12-08",
+      "link": "https://www.bbc.com/zhongwen/articles/c35y18nqly8zo/trad?at_medium=RSS"
+    },
+    {
       "source": "FreightWaves",
       "title": "Judge tosses $714K lawsuit against Uber Freight over Lululemon and Urban Outfitters thefts",
       "desc": "Uber Freight alerted EFL Global after the first theft. What the forwarder agreed to before the next two pickups mattered in court. The post Judge toss",
@@ -337,13 +344,6 @@
       "desc": "Bluecore Energy says its Nautilus floating nuclear plant has reached new regulatory, classification and testing milestones. The post Bluecore floating",
       "date": "2026-12-07",
       "link": "https://www.freightwaves.com/news/bluecore-floating-nuclear-plant-for-port-power-nears-testing-and-nrc-regulatory-review"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Hi-tech still soaking up airfreight capacity ahead of supply-demand imbalance",
-      "desc": "Global airfreight rates continued to climb in November, despite slowing volume growth and the absence of a significant seasonal peak, as demand for AI",
-      "date": "2026-12-07",
-      "link": "https://theloadstar.com/hi-tech-still-soaking-up-airfreight-capacity-ahead-of-supply-demand-imbalance/"
     }
   ],
   "tpv": [
