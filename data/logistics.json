@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
   "week": "第37周",
-  "updatedAt": "2026-12-08T19:57:57+08:00",
+  "updatedAt": "2026-12-08T20:36:15+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -305,6 +305,13 @@
   "intlNews": [
     {
       "source": "The Loadstar",
+      "title": "‘Synchronised capacity step-up’ on east-west box trades on the way",
+      "desc": "An unprecedented level of container shipping capacity is scheduled to enter the major east-west trades over the coming weeks, with the Transpacific ac",
+      "date": "2026-12-08",
+      "link": "https://theloadstar.com/synchronised-capacity-step-up-on-east-west-box-trades-on-the-way/"
+    },
+    {
+      "source": "The Loadstar",
       "title": "Industry hits back at US CBP dash to tighten rules for importers",
       "desc": "With the White House breathing down its neck, US Customs & Border Protection (CBP) is pursuing an aggressive schedule to tighten rules for importers o",
       "date": "2026-12-08",
@@ -325,25 +332,18 @@
       "link": "https://theloadstar.com/analysis-xpo-winning-share-one-lighter-shipment-at-a-time/"
     },
     {
+      "source": "FreightWaves",
+      "title": "AI agents move warehouse inventory without human sign-off",
+      "desc": "The MIT and Mecalux survey of 1,967 warehouse executives shows how much authority AI agents already hold over stock, data, and task order, most less t",
+      "date": "2026-12-08",
+      "link": "https://www.freightwaves.com/news/mit-mecalux-ai-agents-warehouse-inventory"
+    },
+    {
       "source": "The Loadstar",
       "title": "What Uber Freight’s cargo-theft win does not settle",
       "desc": "A federal judge rejected a forwarder’s $713,769 claim. The ruling shows why a notice after a theft, a promise to verify the next pickup, and an agreem",
       "date": "2026-12-08",
       "link": "https://theloadstar.com/what-uber-freights-cargo-theft-win-does-not-settle/"
-    },
-    {
-      "source": "BBC中文",
-      "title": "「扶貧中」引爆中國輿論：VOGUE 編輯失言與青年就業焦慮",
-      "desc": "《VOGUE》中國版編輯「辣堡」因公開大學生求職信引發爭議，輿論焦點迅速從個人失言，延伸至青年就業與社會階層問題。",
-      "date": "2026-12-08",
-      "link": "https://www.bbc.com/zhongwen/articles/c620524p924no/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "當中國真人短劇遇冷，觀眾自費赴橫店拍戲：「都喜歡演壞人」",
-      "desc": "真人短劇遇冷之際，橫店推出遊客自費拍攝短劇體驗。從《甄嬛傳》到「龍王歸來」，普通人花388元圓主角夢，在鏡頭前宣洩現實生活中無法釋放的情緒。",
-      "date": "2026-12-08",
-      "link": "https://www.bbc.com/zhongwen/articles/cr742vlyq389o/trad?at_medium=RSS"
     }
   ],
   "tpv": [
