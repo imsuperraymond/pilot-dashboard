@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
   "week": "第37周",
-  "updatedAt": "2026-12-09T01:26:48+08:00",
+  "updatedAt": "2026-12-09T03:16:18+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -305,6 +305,13 @@
   "intlNews": [
     {
       "source": "FreightWaves",
+      "title": "Asia-West Coast container rates higher on capacity squeeze ahead of Lunar New Year rush",
+      "desc": "Trans-Pacific container prices retreat but remain high for the year ahead of expected early Lunar New Year demand. The post Asia-West Coast container ",
+      "date": "2026-12-08",
+      "link": "https://www.freightwaves.com/news/asia-west-coast-container-rates-higher-on-capacity-squeeze-ahead-of-lunar-new-year-rush"
+    },
+    {
+      "source": "FreightWaves",
       "title": "Trucker faces up to 10 years after Border Patrol finds 31 migrants aboard",
       "desc": "At an I-25 checkpoint in New Mexico, Estrada told an agent he was traveling alone. When he opened the sleeper curtain, the agent could see people insi",
       "date": "2026-12-08",
@@ -312,17 +319,17 @@
     },
     {
       "source": "FreightWaves",
-      "title": "Seasonal Freight Capacity: Produce, Imports, and Peak Shipping Months",
-      "desc": "What ships when, where it ships from, and what it does to truck capacity A month-by-month guide for shippers built on three years of SONAR tender data",
-      "date": "2026-12-08",
-      "link": "https://www.freightwaves.com/news/seasonal-freight-capacity-produce-imports-and-peak-shipping-months"
-    },
-    {
-      "source": "FreightWaves",
       "title": "Trucking leaders save 11.8 hours weekly with AI, Motive survey finds",
       "desc": "Motive's 2027 outlook found transportation leaders save 11.8 hours a week with AI, the most of any industry, while trailing on field uses like driver ",
       "date": "2026-12-08",
       "link": "https://www.freightwaves.com/news/motive-2027-fleet-outlook-ai-survey"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "Port Watchmen, Driverless Trucks, and the Economics of Labor Supply",
+      "desc": "In late October 2026, roughly 250 security guards — “watchmen,” in the union’s own term — at six marine terminals across the Ports of Los Angeles and ",
+      "date": "2026-12-08",
+      "link": "https://www.freightwaves.com/news/port-watchmen-driverless-trucks-and-the-economics-of-labor-supply"
     },
     {
       "source": "FreightWaves",
@@ -337,13 +344,6 @@
       "desc": "An unprecedented level of container shipping capacity is scheduled to enter the major east-west trades over the coming weeks, with the Transpacific ac",
       "date": "2026-12-08",
       "link": "https://theloadstar.com/synchronised-capacity-step-up-on-east-west-box-trades-on-the-way/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Airport congestion forces air cargo detours – from Brazil to Asia",
-      "desc": "São Paulo’s Guarulhos Airport has suspended international dry cargo arrivals until Friday night. A Brazilian forwarder told The Loadstar that freight ",
-      "date": "2026-12-08",
-      "link": "https://theloadstar.com/airport-congestion-forces-air-cargo-detours-from-brazil-to-asia/"
     }
   ],
   "tpv": [
