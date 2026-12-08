@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
   "week": "第37周",
-  "updatedAt": "2026-12-08T06:22:15+08:00",
+  "updatedAt": "2026-12-08T09:18:37+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,11 +304,25 @@
   ],
   "intlNews": [
     {
+      "source": "BBC中文",
+      "title": "當中國真人短劇遇冷，觀眾自費赴橫店拍戲：「都喜歡演壞人」",
+      "desc": "真人短劇遇冷之際，橫店推出遊客自費拍攝短劇體驗。從《甄嬛傳》到「龍王歸來」，普通人花388元圓主角夢，在鏡頭前宣洩現實生活中無法釋放的情緒。",
+      "date": "2026-12-08",
+      "link": "https://www.bbc.com/zhongwen/articles/cr742vlyq389o/trad?at_medium=RSS"
+    },
+    {
       "source": "FreightWaves",
       "title": "Judge tosses $714K lawsuit against Uber Freight over Lululemon and Urban Outfitters thefts",
       "desc": "Uber Freight alerted EFL Global after the first theft. What the forwarder agreed to before the next two pickups mattered in court. The post Judge toss",
       "date": "2026-12-07",
       "link": "https://www.freightwaves.com/news/judge-tosses-714k-lawsuit-against-uber-freight-over-lululemon-and-urban-outfitters-thefts"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "Bluecore floating nuclear plant for port power nears testing and NRC regulatory review",
+      "desc": "Bluecore Energy says its Nautilus floating nuclear plant has reached new regulatory, classification and testing milestones. The post Bluecore floating",
+      "date": "2026-12-07",
+      "link": "https://www.freightwaves.com/news/bluecore-floating-nuclear-plant-for-port-power-nears-testing-and-nrc-regulatory-review"
     },
     {
       "source": "The Loadstar",
@@ -330,20 +344,6 @@
       "desc": "Xeneta's 2027 Outlook expects ocean spot rates to fall 30% in 2027, but senior industry advisor says shippers are still prioritizing service, risk and",
       "date": "2026-12-07",
       "link": "https://www.freightwaves.com/news/cheaper-ocean-freight-is-coming-in-2027-shippers-arent-counting-on-it"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Cathay Pacific taps subsidiary to operate A330 cargo jet across SE Asia",
-      "desc": "Cathay Cargo is piggybacking on Air Hong Kong to open a new freighter connection to Wuhan, China. The post Cathay Pacific taps subsidiary to operate A",
-      "date": "2026-12-07",
-      "link": "https://www.freightwaves.com/news/cathay-pacific-taps-subsidiary-to-operate-a330-cargo-jet-across-se-asia"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Vincent Bolloré ‘slapped on entering court’ – corruption trial begins…",
-      "desc": "Reuters reports that French media billionaire Vincent Bolloré “was slapped by a bystander [video here] as he entered a ​Paris court on Monday to stand",
-      "date": "2026-12-07",
-      "link": "https://theloadstar.com/vincent-bollore-slapped-on-entering-court-corruption-trial-begins/"
     }
   ],
   "tpv": [
