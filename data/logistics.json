@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
   "week": "第37周",
-  "updatedAt": "2026-12-08T09:18:37+08:00",
+  "updatedAt": "2026-12-08T11:58:24+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -311,6 +311,20 @@
       "link": "https://www.bbc.com/zhongwen/articles/cr742vlyq389o/trad?at_medium=RSS"
     },
     {
+      "source": "BBC中文",
+      "title": "澳洲逮捕疑似中國間諜 涉主動搜集香港活動人士情報",
+      "desc": "澳洲警察擬起訴一名40歲的澳洲華人會計師「蓄意外國干預」等控罪，他涉嫌僱用私家偵探，搜集一名香港民主活動人士的個人資料。",
+      "date": "2026-12-08",
+      "link": "https://www.bbc.com/zhongwen/articles/cwe8545v8r16o/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "紐約中國移民廚師梁傑財遇害案，目前已知的案情",
+      "desc": "梁傑財下班乘搭地鐵回家途中遭三名青少年襲擊，當中包括一名12歲男童。他們分別被控謀殺、企圖謀殺及襲擊等罪名。",
+      "date": "2026-12-08",
+      "link": "https://www.bbc.com/zhongwen/articles/cmwy8xzq5vwdo/trad?at_medium=RSS"
+    },
+    {
       "source": "FreightWaves",
       "title": "Judge tosses $714K lawsuit against Uber Freight over Lululemon and Urban Outfitters thefts",
       "desc": "Uber Freight alerted EFL Global after the first theft. What the forwarder agreed to before the next two pickups mattered in court. The post Judge toss",
@@ -330,20 +344,6 @@
       "desc": "Global airfreight rates continued to climb in November, despite slowing volume growth and the absence of a significant seasonal peak, as demand for AI",
       "date": "2026-12-07",
       "link": "https://theloadstar.com/hi-tech-still-soaking-up-airfreight-capacity-ahead-of-supply-demand-imbalance/"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Truckers cited for ELD tampering have 56% higher crash rate, study finds",
-      "desc": "A Commercial Vehicle Safety Alliance study found that motor carriers cited for electronic logging device tampering had a 55.7% higher estimated crash ",
-      "date": "2026-12-07",
-      "link": "https://www.freightwaves.com/news/truckers-cited-for-eld-tampering-have-56-higher-crash-rate-study-finds"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Cheaper Ocean Freight Is Coming in 2027. Shippers Aren’t Counting on It",
-      "desc": "Xeneta's 2027 Outlook expects ocean spot rates to fall 30% in 2027, but senior industry advisor says shippers are still prioritizing service, risk and",
-      "date": "2026-12-07",
-      "link": "https://www.freightwaves.com/news/cheaper-ocean-freight-is-coming-in-2027-shippers-arent-counting-on-it"
     }
   ],
   "tpv": [
