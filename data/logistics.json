@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
   "week": "第37周",
-  "updatedAt": "2026-12-08T12:37:59+08:00",
+  "updatedAt": "2026-12-08T17:45:54+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,6 +304,13 @@
   ],
   "intlNews": [
     {
+      "source": "The Loadstar",
+      "title": "What Uber Freight’s cargo-theft win does not settle",
+      "desc": "A federal judge rejected a forwarder’s $713,769 claim. The ruling shows why a notice after a theft, a promise to verify the next pickup, and an agreem",
+      "date": "2026-12-08",
+      "link": "https://theloadstar.com/what-uber-freights-cargo-theft-win-does-not-settle/"
+    },
+    {
       "source": "BBC中文",
       "title": "當中國真人短劇遇冷，觀眾自費赴橫店拍戲：「都喜歡演壞人」",
       "desc": "真人短劇遇冷之際，橫店推出遊客自費拍攝短劇體驗。從《甄嬛傳》到「龍王歸來」，普通人花388元圓主角夢，在鏡頭前宣洩現實生活中無法釋放的情緒。",
@@ -312,10 +319,10 @@
     },
     {
       "source": "BBC中文",
-      "title": "澳洲逮捕疑似中國間諜 涉主動搜集香港活動人士情報",
-      "desc": "澳洲警察擬起訴一名40歲的澳洲華人會計師「蓄意外國干預」等控罪，他涉嫌僱用私家偵探，搜集一名香港民主活動人士的個人資料。",
+      "title": "「很不好」——Nvidia律師詳述得悉黃仁勳婚外情經過",
+      "desc": "Nvidia 總法律顧問蒂姆·泰特（Tim Teter）在美國國會接受質詢時披露了一系列內情。",
       "date": "2026-12-08",
-      "link": "https://www.bbc.com/zhongwen/articles/cwe8545v8r16o/trad?at_medium=RSS"
+      "link": "https://www.bbc.com/zhongwen/articles/c3dx1pr5vqjxo/trad?at_medium=RSS"
     },
     {
       "source": "BBC中文",
@@ -333,17 +340,10 @@
     },
     {
       "source": "BBC中文",
-      "title": "英國將向烏克蘭提供更多「風暴暗影」導彈",
-      "desc": "這是烏克蘭總統澤連斯基首次正式會晤英國威爾斯親王。",
+      "title": "家長陪孩子閱讀，為何能提升下一代的人生機遇？",
+      "desc": "兒童發展專家說，年輕父母與孩子一起閱讀，不但能培養自己的技能和信心，也能為孩子的人生建立良好的起點。",
       "date": "2026-12-08",
-      "link": "https://www.bbc.com/zhongwen/articles/c35y18nqly8zo/trad?at_medium=RSS"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Judge tosses $714K lawsuit against Uber Freight over Lululemon and Urban Outfitters thefts",
-      "desc": "Uber Freight alerted EFL Global after the first theft. What the forwarder agreed to before the next two pickups mattered in court. The post Judge toss",
-      "date": "2026-12-07",
-      "link": "https://www.freightwaves.com/news/judge-tosses-714k-lawsuit-against-uber-freight-over-lululemon-and-urban-outfitters-thefts"
+      "link": "https://www.bbc.com/zhongwen/articles/cm4gnxgnew04o/trad?at_medium=RSS"
     }
   ],
   "tpv": [
