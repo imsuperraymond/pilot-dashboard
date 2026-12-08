@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
   "week": "第37周",
-  "updatedAt": "2026-12-08T12:31:04+08:00",
+  "updatedAt": "2026-12-08T12:37:59+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -319,6 +319,13 @@
     },
     {
       "source": "BBC中文",
+      "title": "「洋流」掀「造神」爭議：台灣選民和學者怎麼看？",
+      "desc": "沈伯洋落敗，但「洋流」引發的「造神」爭議未止。BBC中文訪問了選民與學者，探討台灣政治為何反覆出現對政治人物的熱烈擁戴與失望，「造神、失望、毀神」三部曲的循環是否正在加速。",
+      "date": "2026-12-08",
+      "link": "https://www.bbc.com/zhongwen/articles/c98r747662jgo/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
       "title": "紐約中國移民廚師梁傑財遇害案，目前已知的案情",
       "desc": "梁傑財下班乘搭地鐵回家途中遭三名青少年襲擊，當中包括一名12歲男童。他們分別被控謀殺、企圖謀殺及襲擊等罪名。",
       "date": "2026-12-08",
@@ -337,13 +344,6 @@
       "desc": "Uber Freight alerted EFL Global after the first theft. What the forwarder agreed to before the next two pickups mattered in court. The post Judge toss",
       "date": "2026-12-07",
       "link": "https://www.freightwaves.com/news/judge-tosses-714k-lawsuit-against-uber-freight-over-lululemon-and-urban-outfitters-thefts"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Bluecore floating nuclear plant for port power nears testing and NRC regulatory review",
-      "desc": "Bluecore Energy says its Nautilus floating nuclear plant has reached new regulatory, classification and testing milestones. The post Bluecore floating",
-      "date": "2026-12-07",
-      "link": "https://www.freightwaves.com/news/bluecore-floating-nuclear-plant-for-port-power-nears-testing-and-nrc-regulatory-review"
     }
   ],
   "tpv": [
