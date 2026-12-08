@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
   "week": "第37周",
-  "updatedAt": "2026-12-09T03:16:18+08:00",
+  "updatedAt": "2026-12-09T05:03:07+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -312,10 +312,10 @@
     },
     {
       "source": "FreightWaves",
-      "title": "Trucker faces up to 10 years after Border Patrol finds 31 migrants aboard",
-      "desc": "At an I-25 checkpoint in New Mexico, Estrada told an agent he was traveling alone. When he opened the sleeper curtain, the agent could see people insi",
+      "title": "Record November as Port of Savannah container throughput jumps 13.6%",
+      "desc": "The Port of Savannah handled record container volume in November as Georgia Ports advances major terminal and infrastructure projects. The post Record",
       "date": "2026-12-08",
-      "link": "https://www.freightwaves.com/news/trucker-faces-up-to-10-years-after-border-patrol-finds-31-migrants-aboard"
+      "link": "https://www.freightwaves.com/news/record-november-as-port-of-savannah-container-throughput-jumps-13-6"
     },
     {
       "source": "FreightWaves",
@@ -332,18 +332,18 @@
       "link": "https://www.freightwaves.com/news/port-watchmen-driverless-trucks-and-the-economics-of-labor-supply"
     },
     {
-      "source": "FreightWaves",
-      "title": "Diesel prices continue to fall, Chevron’s Wirth doubts ‘new normal’",
-      "desc": "The price of ultra low sulfur diesel in commodity markets has fallen 12 of the last 16 trading days, the price of global crude benchmark Brent dropped",
-      "date": "2026-12-08",
-      "link": "https://www.freightwaves.com/news/diesel-prices-continue-to-fall-chevrons-wirth-doubts-new-normal"
-    },
-    {
       "source": "The Loadstar",
       "title": "‘Synchronised capacity step-up’ on east-west box trades on the way",
       "desc": "An unprecedented level of container shipping capacity is scheduled to enter the major east-west trades over the coming weeks, with the Transpacific ac",
       "date": "2026-12-08",
       "link": "https://theloadstar.com/synchronised-capacity-step-up-on-east-west-box-trades-on-the-way/"
+    },
+    {
+      "source": "The Loadstar",
+      "title": "Airport congestion forces air cargo detours – from Brazil to Asia",
+      "desc": "São Paulo’s Guarulhos Airport has suspended international dry cargo arrivals until Friday night. A Brazilian forwarder told The Loadstar that freight ",
+      "date": "2026-12-08",
+      "link": "https://theloadstar.com/airport-congestion-forces-air-cargo-detours-from-brazil-to-asia/"
     }
   ],
   "tpv": [
