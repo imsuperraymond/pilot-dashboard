@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "week": "第37周",
-  "updatedAt": "2026-12-08T23:12:27+08:00",
+  "updatedAt": "2026-12-09T01:26:48+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -305,10 +305,31 @@
   "intlNews": [
     {
       "source": "FreightWaves",
+      "title": "Trucker faces up to 10 years after Border Patrol finds 31 migrants aboard",
+      "desc": "At an I-25 checkpoint in New Mexico, Estrada told an agent he was traveling alone. When he opened the sleeper curtain, the agent could see people insi",
+      "date": "2026-12-08",
+      "link": "https://www.freightwaves.com/news/trucker-faces-up-to-10-years-after-border-patrol-finds-31-migrants-aboard"
+    },
+    {
+      "source": "FreightWaves",
       "title": "Seasonal Freight Capacity: Produce, Imports, and Peak Shipping Months",
       "desc": "What ships when, where it ships from, and what it does to truck capacity A month-by-month guide for shippers built on three years of SONAR tender data",
       "date": "2026-12-08",
       "link": "https://www.freightwaves.com/news/seasonal-freight-capacity-produce-imports-and-peak-shipping-months"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "Trucking leaders save 11.8 hours weekly with AI, Motive survey finds",
+      "desc": "Motive's 2027 outlook found transportation leaders save 11.8 hours a week with AI, the most of any industry, while trailing on field uses like driver ",
+      "date": "2026-12-08",
+      "link": "https://www.freightwaves.com/news/motive-2027-fleet-outlook-ai-survey"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "Diesel prices continue to fall, Chevron’s Wirth doubts ‘new normal’",
+      "desc": "The price of ultra low sulfur diesel in commodity markets has fallen 12 of the last 16 trading days, the price of global crude benchmark Brent dropped",
+      "date": "2026-12-08",
+      "link": "https://www.freightwaves.com/news/diesel-prices-continue-to-fall-chevrons-wirth-doubts-new-normal"
     },
     {
       "source": "The Loadstar",
@@ -323,27 +344,6 @@
       "desc": "São Paulo’s Guarulhos Airport has suspended international dry cargo arrivals until Friday night. A Brazilian forwarder told The Loadstar that freight ",
       "date": "2026-12-08",
       "link": "https://theloadstar.com/airport-congestion-forces-air-cargo-detours-from-brazil-to-asia/"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Postal services rely more on parcel business even as growth slows",
-      "desc": "E-commerce parcel delivery has overtaken mail as the core money-maker at most global postal services, but in 2025 growth slowed down for parcel revenu",
-      "date": "2026-12-08",
-      "link": "https://www.freightwaves.com/news/postal-services-rely-more-on-parcel-business-even-as-growth-slows"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Industry hits back at US CBP dash to tighten rules for importers",
-      "desc": "With the White House breathing down its neck, US Customs & Border Protection (CBP) is pursuing an aggressive schedule to tighten rules for importers o",
-      "date": "2026-12-08",
-      "link": "https://theloadstar.com/industry-hits-back-at-us-cbp-dash-to-tighten-rules-for-importers/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "A family business now in danger, thanks to the Hormuz closure",
-      "desc": "The closure of the Hormuz Straits, now in its 10th month, has left importers scrambling for cargo and facing huge bills and massively extended lead ti",
-      "date": "2026-12-08",
-      "link": "https://theloadstar.com/a-family-business-now-in-danger-thanks-to-the-hormuz-closure/"
     }
   ],
   "tpv": [
