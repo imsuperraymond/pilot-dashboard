@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "week": "第37周",
-  "updatedAt": "2026-12-09T21:56:14+08:00",
+  "updatedAt": "2026-12-10T01:39:56+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,18 +304,18 @@
   ],
   "intlNews": [
     {
+      "source": "FreightWaves",
+      "title": "STB slates January environmental review meetings for Union Pacific-Norfolk Southern rail merger",
+      "desc": "The Surface Transportation Board has started an environmental review of the proposed Union Pacific–Norfolk Southern merger, scheduling 14 public meeti",
+      "date": "2026-12-09",
+      "link": "https://www.freightwaves.com/news/stb-slates-january-environmental-review-meetings-for-union-pacific-norfolk-southern-rail-merger"
+    },
+    {
       "source": "The Loadstar",
       "title": "‘Factories standing still’ after cyber hit at Transnet brings cargo chaos to ports",
       "desc": "Public and private sector executives from South Africa’s freight sector today expressed concern about the state of throughput at the country’s ports. ",
       "date": "2026-12-09",
       "link": "https://theloadstar.com/factories-standing-still-after-cyber-hit-at-transnet-brings-cargo-chaos-to-ports/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Until the wheels come off: record fleet size prioritises capital allocation",
-      "desc": "High freight rates and asset values have pushed the shipping industry to a record orderbook, and the coming supply wave is not evenly spread: containe",
-      "date": "2026-12-09",
-      "link": "https://theloadstar.com/until-the-wheels-come-off-record-fleet-size-prioritises-capital-allocation/"
     },
     {
       "source": "The Loadstar",
@@ -326,24 +326,24 @@
     },
     {
       "source": "The Loadstar",
-      "title": "Early Lunar New Year could flatter rates just as you sign 2027 contracts",
-      "desc": "Every year starts the same way. Factories in Asia prepare to shut for Lunar New Year, shippers scramble to get cargo out the door, and space gets tigh",
+      "title": "Guarulhos cargo curbs swamp Viracopos as Brazil air freight rates surge",
+      "desc": "Brazilian exports have taken a hit while airfreight costs are surging amid disruption at São Paulo’s Guarulhos Airport, as the diversion of shipments ",
       "date": "2026-12-09",
-      "link": "https://theloadstar.com/early-lunar-new-year-could-flatter-rates-just-as-you-sign-2027-contracts/"
+      "link": "https://theloadstar.com/guarulhos-cargo-curbs-swamp-viracopos-as-brazil-air-freight-rates-surge/"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "Carrier1’s Driive: Better Days for Drivers. Better Outcomes for Fleets.",
+      "desc": "Carrier1 Founder and CEO Travis Rhyan explains how Driive puts the driver’s day, not the load, at the center of fleet technology, delivering value to ",
+      "date": "2026-12-09",
+      "link": "https://www.freightwaves.com/news/carrier1s-driive-better-days-for-drivers-better-outcomes-for-fleets"
     },
     {
       "source": "The Loadstar",
-      "title": "Liners lose out as Indian logistics hub project goes to local group",
-      "desc": "India’s much-hyped tender for the award of a “multimodal logistics hub” development contract – a first of its kind in the country – has ended with dis",
+      "title": "Busy US project sector has little room to absorb legislation windfall",
+      "desc": "Permitting legislation signed into law by President Trump on 3 December charts a faster route for large infrastructure development projects, like data",
       "date": "2026-12-09",
-      "link": "https://theloadstar.com/liners-lose-out-as-indian-logistics-hub-project-goes-to-local-group/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Carriers pour in capacity as Asia-Europe container trade increases",
-      "desc": "During a year of surprisingly strong volume growth, capacity deployed on the Asia-Europe ocean trades – comprising Asia-North Europe and Asia-Mediterr",
-      "date": "2026-12-09",
-      "link": "https://theloadstar.com/carriers-pour-in-capacity-as-asia-europe-container-trade-increases/"
+      "link": "https://theloadstar.com/busy-project-sector-has-little-room-to-absorb-legislation-windfall/"
     }
   ],
   "tpv": [
