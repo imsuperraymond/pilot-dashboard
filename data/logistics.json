@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
   "week": "第37周",
-  "updatedAt": "2026-12-09T07:07:44+08:00",
+  "updatedAt": "2026-12-09T09:08:52+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,6 +304,27 @@
   ],
   "intlNews": [
     {
+      "source": "The Loadstar",
+      "title": "Early Lunar New Year could flatter rates just as you sign 2027 contracts",
+      "desc": "Every year starts the same way. Factories in Asia prepare to shut for Lunar New Year, shippers scramble to get cargo out the door, and space gets tigh",
+      "date": "2026-12-09",
+      "link": "https://theloadstar.com/early-lunar-new-year-could-flatter-rates-just-as-you-sign-2027-contracts/"
+    },
+    {
+      "source": "BBC中文",
+      "title": "美國 NASA 新太空望遠鏡首批圖像曝光",
+      "desc": "來看NASA超強大的南希·格雷斯·羅曼太空望遠鏡拍攝的首批宇宙影像。",
+      "date": "2026-12-09",
+      "link": "https://www.bbc.com/zhongwen/articles/cwp80p18g210o/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "AI告訴BBC如何製造並引爆炸彈",
+      "desc": "BBC 的一項調查發現，利用人工智慧（AI）可以取得製作及引爆管狀炸彈的詳細步驟說明。",
+      "date": "2026-12-09",
+      "link": "https://www.bbc.com/zhongwen/articles/c5rmgpnrd11jo/trad?at_medium=RSS"
+    },
+    {
       "source": "FreightWaves",
       "title": "Asia-West Coast container rates higher on capacity squeeze ahead of Lunar New Year rush",
       "desc": "Trans-Pacific container prices retreat but remain high for the year ahead of expected early Lunar New Year demand. The post Asia-West Coast container ",
@@ -323,27 +344,6 @@
       "desc": "In late October 2026, roughly 250 security guards — “watchmen,” in the union’s own term — at six marine terminals across the Ports of Los Angeles and ",
       "date": "2026-12-08",
       "link": "https://www.freightwaves.com/news/port-watchmen-driverless-trucks-and-the-economics-of-labor-supply"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "‘Synchronised capacity step-up’ on east-west box trades on the way",
-      "desc": "An unprecedented level of container shipping capacity is scheduled to enter the major east-west trades over the coming weeks, with the Transpacific ac",
-      "date": "2026-12-08",
-      "link": "https://theloadstar.com/synchronised-capacity-step-up-on-east-west-box-trades-on-the-way/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Airport congestion forces air cargo detours – from Brazil to Asia",
-      "desc": "São Paulo’s Guarulhos Airport has suspended international dry cargo arrivals until Friday night. A Brazilian forwarder told The Loadstar that freight ",
-      "date": "2026-12-08",
-      "link": "https://theloadstar.com/airport-congestion-forces-air-cargo-detours-from-brazil-to-asia/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Industry hits back at US CBP dash to tighten rules for importers",
-      "desc": "With the White House breathing down its neck, US Customs & Border Protection (CBP) is pursuing an aggressive schedule to tighten rules for importers o",
-      "date": "2026-12-08",
-      "link": "https://theloadstar.com/industry-hits-back-at-us-cbp-dash-to-tighten-rules-for-importers/"
     }
   ],
   "tpv": [
