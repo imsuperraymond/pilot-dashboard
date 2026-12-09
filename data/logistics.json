@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
   "week": "第37周",
-  "updatedAt": "2026-12-09T21:01:07+08:00",
+  "updatedAt": "2026-12-09T21:56:14+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -305,6 +305,13 @@
   "intlNews": [
     {
       "source": "The Loadstar",
+      "title": "‘Factories standing still’ after cyber hit at Transnet brings cargo chaos to ports",
+      "desc": "Public and private sector executives from South Africa’s freight sector today expressed concern about the state of throughput at the country’s ports. ",
+      "date": "2026-12-09",
+      "link": "https://theloadstar.com/factories-standing-still-after-cyber-hit-at-transnet-brings-cargo-chaos-to-ports/"
+    },
+    {
+      "source": "The Loadstar",
       "title": "Until the wheels come off: record fleet size prioritises capital allocation",
       "desc": "High freight rates and asset values have pushed the shipping industry to a record orderbook, and the coming supply wave is not evenly spread: containe",
       "date": "2026-12-09",
@@ -333,17 +340,10 @@
     },
     {
       "source": "The Loadstar",
-      "title": "Europe-LatAm trades remain stable, with a note of caution on costs",
-      "desc": "October offered mixed blessing on the tradelane between Europe and Latin America, with flows to South America surging 10% year on year, but shipments ",
+      "title": "Carriers pour in capacity as Asia-Europe container trade increases",
+      "desc": "During a year of surprisingly strong volume growth, capacity deployed on the Asia-Europe ocean trades – comprising Asia-North Europe and Asia-Mediterr",
       "date": "2026-12-09",
-      "link": "https://theloadstar.com/europe-latam-trades-remain-stable-with-a-note-of-caution-on-costs/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "AI takes on freight forwarding’s ‘shadow TMS’ – the inbox",
-      "desc": "A request for an LCL quote lands in a forwarder’s inbox; about three minutes later, the price is on its way back. In a workflow described by freight t",
-      "date": "2026-12-09",
-      "link": "https://theloadstar.com/ai-takes-on-freight-forwardings-shadow-tms-the-inbox/"
+      "link": "https://theloadstar.com/carriers-pour-in-capacity-as-asia-europe-container-trade-increases/"
     }
   ],
   "tpv": [
