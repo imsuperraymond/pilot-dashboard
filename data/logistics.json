@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
   "week": "第37周",
-  "updatedAt": "2026-12-10T01:39:56+08:00",
+  "updatedAt": "2026-12-10T03:40:44+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,18 +304,25 @@
   ],
   "intlNews": [
     {
-      "source": "FreightWaves",
-      "title": "STB slates January environmental review meetings for Union Pacific-Norfolk Southern rail merger",
-      "desc": "The Surface Transportation Board has started an environmental review of the proposed Union Pacific–Norfolk Southern merger, scheduling 14 public meeti",
-      "date": "2026-12-09",
-      "link": "https://www.freightwaves.com/news/stb-slates-january-environmental-review-meetings-for-union-pacific-norfolk-southern-rail-merger"
-    },
-    {
       "source": "The Loadstar",
       "title": "‘Factories standing still’ after cyber hit at Transnet brings cargo chaos to ports",
       "desc": "Public and private sector executives from South Africa’s freight sector today expressed concern about the state of throughput at the country’s ports. ",
       "date": "2026-12-09",
       "link": "https://theloadstar.com/factories-standing-still-after-cyber-hit-at-transnet-brings-cargo-chaos-to-ports/"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "Port of Los Angeles container dwell hits 29.7% at 9+ days as rail backlog builds",
+      "desc": "Nearly three in 10 import containers at the Port of Los Angeles have sat nine days or longer, with rail-bound cargo at both LA and Long Beach showing ",
+      "date": "2026-12-09",
+      "link": "https://www.freightwaves.com/news/port-of-los-angeles-container-dwell-hits-29-7-at-9-days-as-rail-backlog-builds"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "FMCSA Proposes New Broker Transparency Rules Focused on Cargo Theft and Fraud",
+      "desc": "(The views expressed here are solely those of the author and do not necessarily represent the views of FreightWaves or its affiliates.) The Federal Mo",
+      "date": "2026-12-09",
+      "link": "https://www.freightwaves.com/news/fmcsa-proposes-new-broker-transparency-rules-focused-on-cargo-theft-and-fraud"
     },
     {
       "source": "The Loadstar",
@@ -337,13 +344,6 @@
       "desc": "Carrier1 Founder and CEO Travis Rhyan explains how Driive puts the driver’s day, not the load, at the center of fleet technology, delivering value to ",
       "date": "2026-12-09",
       "link": "https://www.freightwaves.com/news/carrier1s-driive-better-days-for-drivers-better-outcomes-for-fleets"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Busy US project sector has little room to absorb legislation windfall",
-      "desc": "Permitting legislation signed into law by President Trump on 3 December charts a faster route for large infrastructure development projects, like data",
-      "date": "2026-12-09",
-      "link": "https://theloadstar.com/busy-project-sector-has-little-room-to-absorb-legislation-windfall/"
     }
   ],
   "tpv": [
