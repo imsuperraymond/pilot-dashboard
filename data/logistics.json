@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
   "week": "第37周",
-  "updatedAt": "2026-12-10T03:40:44+08:00",
+  "updatedAt": "2026-12-10T05:59:39+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,6 +304,13 @@
   ],
   "intlNews": [
     {
+      "source": "FreightWaves",
+      "title": "LA-Long Beach port security workers vote Thursday on union contract that averted strike",
+      "desc": "About 250 ILWU Local 26 security watchmen vote Dec. 10 on a tentative contract with port employers. The post LA-Long Beach port security workers vote ",
+      "date": "2026-12-09",
+      "link": "https://www.freightwaves.com/news/la-long-beach-port-security-workers-vote-thursday-on-union-contract-that-averted-strike"
+    },
+    {
       "source": "The Loadstar",
       "title": "‘Factories standing still’ after cyber hit at Transnet brings cargo chaos to ports",
       "desc": "Public and private sector executives from South Africa’s freight sector today expressed concern about the state of throughput at the country’s ports. ",
@@ -337,13 +344,6 @@
       "desc": "Brazilian exports have taken a hit while airfreight costs are surging amid disruption at São Paulo’s Guarulhos Airport, as the diversion of shipments ",
       "date": "2026-12-09",
       "link": "https://theloadstar.com/guarulhos-cargo-curbs-swamp-viracopos-as-brazil-air-freight-rates-surge/"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Carrier1’s Driive: Better Days for Drivers. Better Outcomes for Fleets.",
-      "desc": "Carrier1 Founder and CEO Travis Rhyan explains how Driive puts the driver’s day, not the load, at the center of fleet technology, delivering value to ",
-      "date": "2026-12-09",
-      "link": "https://www.freightwaves.com/news/carrier1s-driive-better-days-for-drivers-better-outcomes-for-fleets"
     }
   ],
   "tpv": [
