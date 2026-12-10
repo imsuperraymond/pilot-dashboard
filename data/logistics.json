@@ -1,7 +1,7 @@
 {
   "date": "2026-12-11",
   "week": "第37周",
-  "updatedAt": "2026-12-11T00:08:55+08:00",
+  "updatedAt": "2026-12-11T03:16:09+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,6 +304,20 @@
   ],
   "intlNews": [
     {
+      "source": "FreightWaves",
+      "title": "East Coast Warehouse & Distribution grows to 14 locations, adds 5M SF after acquiring trucker P. Judge, port warehouser",
+      "desc": "Temperature-controlled 3PL East Coast Warehouse & Distribution has acquired regional trucking and warehouse assets. The post East Coast Warehouse & Di",
+      "date": "2026-12-10",
+      "link": "https://www.freightwaves.com/news/east-coast-warehouse-distribution-grows-to-14-locations-adds-5m-sf-after-acquiring-trucker-p-judge-port-warehouser"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "NYC delivery bill allows 3rd-party operators, raises independent contractor status question",
+      "desc": "The revised Delivery Protection Act in New York City is likely to open up an entire new front of litigation regarding the age-old question in transpor",
+      "date": "2026-12-10",
+      "link": "https://www.freightwaves.com/news/nyc-delivery-bill-allows-3rd-party-operators-raises-independent-contractor-status-question"
+    },
+    {
       "source": "The Loadstar",
       "title": "Transnet cyberattack – when ports invoke force majeure, who’s left holding the cargo?",
       "desc": "In a nutshell: South Africa’s twin port disruptions expose a risk 3PLs struggle to price, control, and increasingly cannot ignore. Transnet Port Termi",
@@ -319,13 +333,6 @@
     },
     {
       "source": "FreightWaves",
-      "title": "Final Mile Grows Up: Why Big-and-Bulky Delivery Is Now a Test of Process and Speed",
-      "desc": "Werner Final Mile's Nate Browne explains why big-and-bulky delivery now hinges on predictability, damage-free execution, and total landed cost, accomp",
-      "date": "2026-12-10",
-      "link": "https://www.freightwaves.com/news/final-mile-grows-up-why-big-and-bulky-delivery-is-now-a-test-of-process-and-speed"
-    },
-    {
-      "source": "FreightWaves",
       "title": "Indiana trooper finds $1.5M in suspected cocaine during truck inspection",
       "desc": "A commercial vehicle inspection along Interstate 70 uncovered 110 pounds of suspected cocaine. The discovery marks another multimillion-dollar narcoti",
       "date": "2026-12-10",
@@ -337,13 +344,6 @@
       "desc": "The National Retail Federation has raised its import forecast and now expects record volumes for November and December and a stronger start to 2027. T",
       "date": "2026-12-10",
       "link": "https://www.freightwaves.com/news/retailers-raise-cargo-import-forecast-december-to-be-busiest-on-record"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Funding squeeze could see forwarders and carriers snap up AI start-ups",
-      "desc": "“100% growth for an AI company is not fast enough to get investors’ attention.” Jett McCandless has a case in point. The project44 founder and CEO say",
-      "date": "2026-12-10",
-      "link": "https://theloadstar.com/funding-squeeze-could-see-forwarders-and-carriers-snap-up-ai-start-ups/"
     }
   ],
   "tpv": [
