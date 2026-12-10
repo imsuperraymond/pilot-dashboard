@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
   "week": "第37周",
-  "updatedAt": "2026-12-10T10:25:53+08:00",
+  "updatedAt": "2026-12-10T13:26:55+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -319,6 +319,13 @@
     },
     {
       "source": "BBC中文",
+      "title": "Nvidia將黃仁勳年薪降至1美元 涉中國間諜醜聞恐面臨巨額罰款",
+      "desc": "黃仁勳的行為已引發多項針對 Nvidia 業務運作的調查。",
+      "date": "2026-12-10",
+      "link": "https://www.bbc.com/zhongwen/articles/c63rgyl7w73eo/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
       "title": "我才14歲，被控強姦我的男人怎能成功辯稱我是自願的？",
       "desc": "薩蒂表示，當法庭允許一名30多歲的男子辯稱她同意進行性接觸時，法律辜負了她。而政府如今表示，相關法律即將改變。",
       "date": "2026-12-10",
@@ -337,13 +344,6 @@
       "desc": "Public and private sector executives from South Africa’s freight sector today expressed concern about the state of throughput at the country’s ports. ",
       "date": "2026-12-09",
       "link": "https://theloadstar.com/factories-standing-still-after-cyber-hit-at-transnet-brings-cargo-chaos-to-ports/"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Port of Los Angeles container dwell hits 29.7% at 9+ days as rail backlog builds",
-      "desc": "Nearly three in 10 import containers at the Port of Los Angeles have sat nine days or longer, with rail-bound cargo at both LA and Long Beach showing ",
-      "date": "2026-12-09",
-      "link": "https://www.freightwaves.com/news/port-of-los-angeles-container-dwell-hits-29-7-at-9-days-as-rail-backlog-builds"
     }
   ],
   "tpv": [
