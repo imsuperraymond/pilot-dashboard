@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
   "week": "第37周",
-  "updatedAt": "2026-12-10T07:49:06+08:00",
+  "updatedAt": "2026-12-10T10:25:53+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,6 +304,27 @@
   ],
   "intlNews": [
     {
+      "source": "The Loadstar",
+      "title": "Why smaller freight forwarders have a head start on AI, and how they could waste it",
+      "desc": "After hundreds of conversations with freight forwarders around the world this year, one thing has frustrated me: seeing forwarders fed up with their l",
+      "date": "2026-12-10",
+      "link": "https://theloadstar.com/why-smaller-freight-forwarders-have-a-head-start-on-ai-and-how-they-could-waste-it/"
+    },
+    {
+      "source": "BBC中文",
+      "title": "花23萬元能買一份國企工作？BBC調查中國「鐵飯碗」背後的招聘陷阱",
+      "desc": "BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。",
+      "date": "2026-12-10",
+      "link": "https://www.bbc.com/zhongwen/articles/cw808928xgxjo/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "我才14歲，被控強姦我的男人怎能成功辯稱我是自願的？",
+      "desc": "薩蒂表示，當法庭允許一名30多歲的男子辯稱她同意進行性接觸時，法律辜負了她。而政府如今表示，相關法律即將改變。",
+      "date": "2026-12-10",
+      "link": "https://www.bbc.com/zhongwen/articles/c8qlqp9wv0yro/trad?at_medium=RSS"
+    },
+    {
       "source": "FreightWaves",
       "title": "LA-Long Beach port security workers vote Thursday on union contract that averted strike",
       "desc": "About 250 ILWU Local 26 security watchmen vote Dec. 10 on a tentative contract with port employers. The post LA-Long Beach port security workers vote ",
@@ -323,27 +344,6 @@
       "desc": "Nearly three in 10 import containers at the Port of Los Angeles have sat nine days or longer, with rail-bound cargo at both LA and Long Beach showing ",
       "date": "2026-12-09",
       "link": "https://www.freightwaves.com/news/port-of-los-angeles-container-dwell-hits-29-7-at-9-days-as-rail-backlog-builds"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "FMCSA Proposes New Broker Transparency Rules Focused on Cargo Theft and Fraud",
-      "desc": "(The views expressed here are solely those of the author and do not necessarily represent the views of FreightWaves or its affiliates.) The Federal Mo",
-      "date": "2026-12-09",
-      "link": "https://www.freightwaves.com/news/fmcsa-proposes-new-broker-transparency-rules-focused-on-cargo-theft-and-fraud"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Warning to importers: build exit clause into contracts as new tariffs loom",
-      "desc": "US importers have been urged to build exit clauses into procurement contracts, amid warnings that a fresh wave of tariffs could hit shipments as early",
-      "date": "2026-12-09",
-      "link": "https://theloadstar.com/warning-to-importers-build-exit-clause-into-contracts-as-new-tariffs-loom/"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Surprise surcharges hit 77% of small international shippers, Ship4wd finds",
-      "desc": "Unexpected shipping fees reached 77.4% of 500 U.S. small and midsize businesses surveyed by Ship4wd, and 92.6% said disruptions affected them in the p",
-      "date": "2026-12-09",
-      "link": "https://www.freightwaves.com/news/ship4wd-survey-surprise-shipping-surcharges"
     }
   ],
   "tpv": [
