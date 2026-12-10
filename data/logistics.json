@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "week": "第37周",
-  "updatedAt": "2026-12-10T23:31:57+08:00",
+  "updatedAt": "2026-12-11T00:08:55+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -326,6 +326,13 @@
     },
     {
       "source": "FreightWaves",
+      "title": "Indiana trooper finds $1.5M in suspected cocaine during truck inspection",
+      "desc": "A commercial vehicle inspection along Interstate 70 uncovered 110 pounds of suspected cocaine. The discovery marks another multimillion-dollar narcoti",
+      "date": "2026-12-10",
+      "link": "https://www.freightwaves.com/news/indiana-trooper-finds-1-5m-in-suspected-cocaine-during-truck-inspection"
+    },
+    {
+      "source": "FreightWaves",
       "title": "Retailers raise cargo import forecast, December to be busiest on record",
       "desc": "The National Retail Federation has raised its import forecast and now expects record volumes for November and December and a stronger start to 2027. T",
       "date": "2026-12-10",
@@ -337,13 +344,6 @@
       "desc": "“100% growth for an AI company is not fast enough to get investors’ attention.” Jett McCandless has a case in point. The project44 founder and CEO say",
       "date": "2026-12-10",
       "link": "https://theloadstar.com/funding-squeeze-could-see-forwarders-and-carriers-snap-up-ai-start-ups/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Kandla switch puts India-Africa shipping carrier partnership in doubt",
-      "desc": "A vessel-sharing agreement (VSA) dispute seems to be brewing between two shipping lines on the India-Africa trade, industry insider sources have revea",
-      "date": "2026-12-10",
-      "link": "https://theloadstar.com/kandla-switch-puts-india-africa-shipping-carrier-partnership-in-doubt/"
     }
   ],
   "tpv": [
