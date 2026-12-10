@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
   "week": "第37周",
-  "updatedAt": "2026-12-10T13:56:54+08:00",
+  "updatedAt": "2026-12-10T20:56:04+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -305,45 +305,45 @@
   "intlNews": [
     {
       "source": "The Loadstar",
+      "title": "Transnet cyberattack – when ports invoke force majeure, who’s left holding the cargo?",
+      "desc": "In a nutshell: South Africa’s twin port disruptions expose a risk 3PLs struggle to price, control, and increasingly cannot ignore. Transnet Port Termi",
+      "date": "2026-12-10",
+      "link": "https://theloadstar.com/transnet-cyberattack-when-ports-invoke-force-majeure-whos-left-holding-the-cargo/"
+    },
+    {
+      "source": "The Loadstar",
       "title": "Why smaller freight forwarders have a head start on AI, and how they could waste it",
       "desc": "After hundreds of conversations with freight forwarders around the world this year, one thing has frustrated me: seeing forwarders fed up with their l",
       "date": "2026-12-10",
       "link": "https://theloadstar.com/why-smaller-freight-forwarders-have-a-head-start-on-ai-and-how-they-could-waste-it/"
     },
     {
-      "source": "BBC中文",
-      "title": "花23萬元能買一份國企工作？BBC調查中國「鐵飯碗」背後的招聘陷阱",
-      "desc": "BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。",
+      "source": "The Loadstar",
+      "title": "Funding squeeze could see forwarders and carriers snap up AI start-ups",
+      "desc": "“100% growth for an AI company is not fast enough to get investors’ attention.” Jett McCandless has a case in point. The project44 founder and CEO say",
       "date": "2026-12-10",
-      "link": "https://www.bbc.com/zhongwen/articles/cw808928xgxjo/trad?at_medium=RSS"
+      "link": "https://theloadstar.com/funding-squeeze-could-see-forwarders-and-carriers-snap-up-ai-start-ups/"
     },
     {
-      "source": "BBC中文",
-      "title": "Nvidia將黃仁勳年薪降至1美元 涉中國間諜醜聞恐面臨巨額罰款",
-      "desc": "黃仁勳的行為已引發多項針對 Nvidia 業務運作的調查。",
+      "source": "The Loadstar",
+      "title": "Kandla switch puts India-Africa shipping carrier partnership in doubt",
+      "desc": "A vessel-sharing agreement (VSA) dispute seems to be brewing between two shipping lines on the India-Africa trade, industry insider sources have revea",
       "date": "2026-12-10",
-      "link": "https://www.bbc.com/zhongwen/articles/c63rgyl7w73eo/trad?at_medium=RSS"
+      "link": "https://theloadstar.com/kandla-switch-puts-india-africa-shipping-carrier-partnership-in-doubt/"
     },
     {
-      "source": "BBC中文",
-      "title": "我才14歲，被控強姦我的男人怎能成功辯稱我是自願的？",
-      "desc": "薩蒂表示，當法庭允許一名30多歲的男子辯稱她同意進行性接觸時，法律辜負了她。而政府如今表示，相關法律即將改變。",
+      "source": "The Loadstar",
+      "title": "Prepare for air cargo volatility, as black swans become grey swans",
+      "desc": "Airfreight rates could fall 5% to 10% next year as capacity growth outstrips demand, but shippers have been warned against budgeting for lower transpo",
       "date": "2026-12-10",
-      "link": "https://www.bbc.com/zhongwen/articles/c8qlqp9wv0yro/trad?at_medium=RSS"
+      "link": "https://theloadstar.com/prepare-for-air-cargo-volatility-as-black-swans-become-grey-swans/"
     },
     {
-      "source": "BBC中文",
-      "title": "美聯儲升息，特朗普要求降息：這意味著什麼？",
-      "desc": "美國聯邦儲備局的利率決策影響廣泛，從房屋貸款到汽車貸款都會受到影響。",
+      "source": "The Loadstar",
+      "title": "Arctic box ship transits soar as Asia-Europe sailings expand",
+      "desc": "Container trade through the Northern Sea Route (NSR) saw significant growth during the summer-autumn navigation season, with 53% more box ships using ",
       "date": "2026-12-10",
-      "link": "https://www.bbc.com/zhongwen/articles/cwz0kj427yvzo/trad?at_medium=RSS"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "LA-Long Beach port security workers vote Thursday on union contract that averted strike",
-      "desc": "About 250 ILWU Local 26 security watchmen vote Dec. 10 on a tentative contract with port employers. The post LA-Long Beach port security workers vote ",
-      "date": "2026-12-09",
-      "link": "https://www.freightwaves.com/news/la-long-beach-port-security-workers-vote-thursday-on-union-contract-that-averted-strike"
+      "link": "https://theloadstar.com/arctic-box-ship-transits-soar-as-asia-europe-sailings-expand/"
     }
   ],
   "tpv": [
