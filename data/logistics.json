@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
   "week": "第37周",
-  "updatedAt": "2026-12-10T20:56:04+08:00",
+  "updatedAt": "2026-12-10T23:31:57+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -318,6 +318,20 @@
       "link": "https://theloadstar.com/why-smaller-freight-forwarders-have-a-head-start-on-ai-and-how-they-could-waste-it/"
     },
     {
+      "source": "FreightWaves",
+      "title": "Final Mile Grows Up: Why Big-and-Bulky Delivery Is Now a Test of Process and Speed",
+      "desc": "Werner Final Mile's Nate Browne explains why big-and-bulky delivery now hinges on predictability, damage-free execution, and total landed cost, accomp",
+      "date": "2026-12-10",
+      "link": "https://www.freightwaves.com/news/final-mile-grows-up-why-big-and-bulky-delivery-is-now-a-test-of-process-and-speed"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "Retailers raise cargo import forecast, December to be busiest on record",
+      "desc": "The National Retail Federation has raised its import forecast and now expects record volumes for November and December and a stronger start to 2027. T",
+      "date": "2026-12-10",
+      "link": "https://www.freightwaves.com/news/retailers-raise-cargo-import-forecast-december-to-be-busiest-on-record"
+    },
+    {
       "source": "The Loadstar",
       "title": "Funding squeeze could see forwarders and carriers snap up AI start-ups",
       "desc": "“100% growth for an AI company is not fast enough to get investors’ attention.” Jett McCandless has a case in point. The project44 founder and CEO say",
@@ -330,20 +344,6 @@
       "desc": "A vessel-sharing agreement (VSA) dispute seems to be brewing between two shipping lines on the India-Africa trade, industry insider sources have revea",
       "date": "2026-12-10",
       "link": "https://theloadstar.com/kandla-switch-puts-india-africa-shipping-carrier-partnership-in-doubt/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Prepare for air cargo volatility, as black swans become grey swans",
-      "desc": "Airfreight rates could fall 5% to 10% next year as capacity growth outstrips demand, but shippers have been warned against budgeting for lower transpo",
-      "date": "2026-12-10",
-      "link": "https://theloadstar.com/prepare-for-air-cargo-volatility-as-black-swans-become-grey-swans/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Arctic box ship transits soar as Asia-Europe sailings expand",
-      "desc": "Container trade through the Northern Sea Route (NSR) saw significant growth during the summer-autumn navigation season, with 53% more box ships using ",
-      "date": "2026-12-10",
-      "link": "https://theloadstar.com/arctic-box-ship-transits-soar-as-asia-europe-sailings-expand/"
     }
   ],
   "tpv": [
