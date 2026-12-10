@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
   "week": "第37周",
-  "updatedAt": "2026-12-10T13:26:55+08:00",
+  "updatedAt": "2026-12-10T13:50:14+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -332,18 +332,18 @@
       "link": "https://www.bbc.com/zhongwen/articles/c8qlqp9wv0yro/trad?at_medium=RSS"
     },
     {
+      "source": "BBC中文",
+      "title": "美聯儲升息，特朗普要求降息：這意味著什麼？",
+      "desc": "美國聯邦儲備局的利率決策影響廣泛，從房屋貸款到汽車貸款都會受到影響。",
+      "date": "2026-12-10",
+      "link": "https://www.bbc.com/zhongwen/articles/cwz0kj427yvzo/trad?at_medium=RSS"
+    },
+    {
       "source": "FreightWaves",
       "title": "LA-Long Beach port security workers vote Thursday on union contract that averted strike",
       "desc": "About 250 ILWU Local 26 security watchmen vote Dec. 10 on a tentative contract with port employers. The post LA-Long Beach port security workers vote ",
       "date": "2026-12-09",
       "link": "https://www.freightwaves.com/news/la-long-beach-port-security-workers-vote-thursday-on-union-contract-that-averted-strike"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "‘Factories standing still’ after cyber hit at Transnet brings cargo chaos to ports",
-      "desc": "Public and private sector executives from South Africa’s freight sector today expressed concern about the state of throughput at the country’s ports. ",
-      "date": "2026-12-09",
-      "link": "https://theloadstar.com/factories-standing-still-after-cyber-hit-at-transnet-brings-cargo-chaos-to-ports/"
     }
   ],
   "tpv": [
