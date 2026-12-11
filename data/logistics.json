@@ -1,7 +1,7 @@
 {
   "date": "2026-12-11",
   "week": "第37周",
-  "updatedAt": "2026-12-11T10:13:29+08:00",
+  "updatedAt": "2026-12-11T13:19:44+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -318,6 +318,13 @@
       "link": "https://www.bbc.com/zhongwen/articles/c5evrl2wlmm8o/trad?at_medium=RSS"
     },
     {
+      "source": "BBC中文",
+      "title": "紐約地鐵有多少罪案？",
+      "desc": "中國移民梁傑財在紐約地鐵遇襲身亡，讓外界再次關注當地公共交通系統的治安問題。",
+      "date": "2026-12-11",
+      "link": "https://www.bbc.com/zhongwen/articles/cmdx1dggpe92o/trad?at_medium=RSS"
+    },
+    {
       "source": "The Loadstar",
       "title": "Transnet cyberattack – when ports invoke force majeure, who’s left holding the cargo?",
       "desc": "In a nutshell: South Africa’s twin port disruptions expose a risk 3PLs struggle to price, control, and increasingly cannot ignore. Transnet Port Termi",
@@ -337,13 +344,6 @@
       "desc": "Minimal, the London maker of Royal Mail’s Pedal 4 cargo bikes, unveiled Bot, an electric vehicle that drives itself on city streets and carries 440 po",
       "date": "2026-12-10",
       "link": "https://www.freightwaves.com/news/minimal-bot-autonomous-delivery-vehicle"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Funding squeeze could see forwarders and carriers snap up AI start-ups",
-      "desc": "“100% growth for an AI company is not fast enough to get investors’ attention.” Jett McCandless has a case in point. The co-founder & CEO of project44",
-      "date": "2026-12-10",
-      "link": "https://theloadstar.com/funding-squeeze-could-see-forwarders-and-carriers-snap-up-ai-start-ups/"
     }
   ],
   "tpv": [
