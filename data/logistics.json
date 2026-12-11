@@ -1,7 +1,7 @@
 {
   "date": "2026-12-11",
   "week": "第37周",
-  "updatedAt": "2026-12-11T07:43:36+08:00",
+  "updatedAt": "2026-12-11T10:13:29+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,6 +304,20 @@
   ],
   "intlNews": [
     {
+      "source": "BBC中文",
+      "title": "從所羅門群島條約到針對港人間諜案 當前中澳關係的六大看點",
+      "desc": "所羅門群島與澳洲簽署歷史性條約，排除外國軍事基地並將澳洲定為首選安全夥伴，專家認為此舉限制北京安全存在，但中國經濟影響力仍在。",
+      "date": "2026-12-11",
+      "link": "https://www.bbc.com/zhongwen/articles/cm8682p0xw7vo/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "你常吃的解酒食品可能讓宿醉更糟糕 不妨試試這四種替代品",
+      "desc": "國際科學家團體「酒精宿醉研究小組」成員安德魯·斯科利博士就一夜豪飲後的早晨應該吃甚麼提供建議。",
+      "date": "2026-12-11",
+      "link": "https://www.bbc.com/zhongwen/articles/c5evrl2wlmm8o/trad?at_medium=RSS"
+    },
+    {
       "source": "The Loadstar",
       "title": "Transnet cyberattack – when ports invoke force majeure, who’s left holding the cargo?",
       "desc": "In a nutshell: South Africa’s twin port disruptions expose a risk 3PLs struggle to price, control, and increasingly cannot ignore. Transnet Port Termi",
@@ -330,20 +344,6 @@
       "desc": "“100% growth for an AI company is not fast enough to get investors’ attention.” Jett McCandless has a case in point. The co-founder & CEO of project44",
       "date": "2026-12-10",
       "link": "https://theloadstar.com/funding-squeeze-could-see-forwarders-and-carriers-snap-up-ai-start-ups/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Kandla switch puts India-Africa shipping carrier partnership in doubt",
-      "desc": "A vessel-sharing agreement (VSA) dispute seems to be brewing between two shipping lines on the India-Africa trade, industry insider sources have revea",
-      "date": "2026-12-10",
-      "link": "https://theloadstar.com/kandla-switch-puts-india-africa-shipping-carrier-partnership-in-doubt/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "CMA CGM wins 25-year concession to operate Brazil’s Fortaleza port",
-      "desc": "CMA CGM is set to expand its Brazilian port network after its port operating subsidiary CMA Terminals yesterday won the first terminal auction in the ",
-      "date": "2026-12-10",
-      "link": "https://theloadstar.com/cma-cgm-wins-25-year-concession-to-operate-brazils-fortaleza-port/"
     }
   ],
   "tpv": [
