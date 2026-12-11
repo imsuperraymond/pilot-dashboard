@@ -1,7 +1,7 @@
 {
   "date": "2026-12-12",
   "week": "第37周",
-  "updatedAt": "2026-12-12T04:29:47+08:00",
+  "updatedAt": "2026-12-12T06:39:43+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -312,10 +312,24 @@
     },
     {
       "source": "FreightWaves",
+      "title": "Union Pacific–Norfolk Southern merger: Regulator sets timeline for 54 condition requests",
+      "desc": "The Surface Transportation Board accepted dozens of responsive applications seeking conditions on the proposed Union Pacific–Norfolk Southern rail mer",
+      "date": "2026-12-11",
+      "link": "https://www.freightwaves.com/news/union-pacific-norfolk-southern-merger-regulator-sets-timeline-for-54-condition-requests"
+    },
+    {
+      "source": "FreightWaves",
       "title": "Global container volumes hit record 17.89M TEUs in October, up 5.5% for the year",
       "desc": "Global container liftings reached 17.89 million TEUs in October, a new monthly record, while ocean rates remain highly elevated. The post Global conta",
       "date": "2026-12-11",
       "link": "https://www.freightwaves.com/news/global-container-volumes-hit-record-17-89m-teus-in-october-up-5-5-for-the-year"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "FMCSA loses again on withholding federal funding over non-domiciled dispute",
+      "desc": "The Federal Motor Carrier Safety Administration (FMCSA), for the second time in four weeks, has seen one knock-on effect of its tighter regulations fo",
+      "date": "2026-12-11",
+      "link": "https://www.freightwaves.com/news/fmcsa-loses-again-on-withholding-over-non-domiciled-dispute"
     },
     {
       "source": "The Loadstar",
@@ -330,20 +344,6 @@
       "desc": "Elevated retail predictions, tariffs, and a shorter window for pre-Chinese New Year shipping all point to continuing pressure on a strained US intermo",
       "date": "2026-12-11",
       "link": "https://theloadstar.com/peak-season-that-just-wont-stop-piles-pressure-on-us-intermodal-system/"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Passport Global to acquire UK e-commerce shipper with parent company help",
-      "desc": "Cross-border B2C logistics companies are combining to gain better economics and expand their geographic footprint in a competitive market, as Global-e",
-      "date": "2026-12-11",
-      "link": "https://www.freightwaves.com/news/passport-global-to-acquire-uk-e-commerce-shipper-with-parent-company-help"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Rail volumes climb 7.7% in Week 48, led by double-digit intermodal growth",
-      "desc": "U.S. rail traffic rose 7.7% year over year for the latest week, powered by higher intermodal units and carloads. The post Rail volumes climb 7.7% in W",
-      "date": "2026-12-11",
-      "link": "https://www.freightwaves.com/news/rail-volumes-climb-7-7-in-week-48-led-by-double-digit-intermodal-growth"
     }
   ],
   "tpv": [
