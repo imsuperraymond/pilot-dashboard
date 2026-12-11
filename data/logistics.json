@@ -1,7 +1,7 @@
 {
   "date": "2026-12-11",
   "week": "第37周",
-  "updatedAt": "2026-12-11T15:26:23+08:00",
+  "updatedAt": "2026-12-11T15:42:18+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -319,10 +319,24 @@
     },
     {
       "source": "BBC中文",
-      "title": "艾森科特成為以色列新總理，將如何改變這個國家？",
+      "title": "中央經濟工作會議定調2027：就業躍升為最大關切",
+      "desc": "亞洲協會在發給BBC中文的分析中預計，2027年中國增長目標將定在4.5%左右；北京將維持大體支持性的財政和貨幣立場，但財政赤字不會大幅擴張。",
+      "date": "2026-12-11",
+      "link": "https://www.bbc.com/zhongwen/articles/ckdd1lq9953ro/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "艾森科特成為以色列新總理 將如何改變這個國家？",
       "desc": "這位前軍方首長率領以色列史上最多元化的執政聯盟，將內塔尼亞胡趕下台。",
       "date": "2026-12-11",
       "link": "https://www.bbc.com/zhongwen/articles/cwp83ldeym1xo/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "奧斯威辛倖存者吉內特·科林卡逝世 終年101歲",
+      "desc": "她將人生後半段投入向年輕一代講述大屠殺歷史。",
+      "date": "2026-12-11",
+      "link": "https://www.bbc.com/zhongwen/articles/c51k9yyzg7yjo/trad?at_medium=RSS"
     },
     {
       "source": "BBC中文",
@@ -330,20 +344,6 @@
       "desc": "中國移民梁傑財在紐約地鐵遇襲身亡，讓外界再次關注當地公共交通系統的治安問題。資料顯示，當地公共交通系統內的謀殺案同比增加了一倍多，今年截止目前共有10宗。",
       "date": "2026-12-11",
       "link": "https://www.bbc.com/zhongwen/articles/cmdx1dggpe92o/trad?at_medium=RSS"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Transnet cyberattack – when ports invoke force majeure, who’s left holding the cargo?",
-      "desc": "In a nutshell: South Africa’s twin port disruptions expose a risk 3PLs struggle to price, control, and increasingly cannot ignore. Transnet Port Termi",
-      "date": "2026-12-10",
-      "link": "https://theloadstar.com/transnet-cyberattack-when-ports-invoke-force-majeure-whos-left-holding-the-cargo/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Why smaller freight forwarders have a head start on AI, and how they could waste it",
-      "desc": "After hundreds of conversations with freight forwarders around the world this year, one thing has frustrated me: seeing forwarders fed up with their l",
-      "date": "2026-12-10",
-      "link": "https://theloadstar.com/why-smaller-freight-forwarders-have-a-head-start-on-ai-and-how-they-could-waste-it/"
     }
   ],
   "tpv": [
