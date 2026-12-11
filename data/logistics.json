@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "week": "第37周",
-  "updatedAt": "2026-12-11T21:37:33+08:00",
+  "updatedAt": "2026-12-12T00:40:02+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,11 +304,25 @@
   ],
   "intlNews": [
     {
+      "source": "FreightWaves",
+      "title": "ILWU Local 26 watchmen ratify new contract at LA-Long Beach ports with reported $198K average pay",
+      "desc": "ILWU Local 26 members ratify a new contract with the Pacific Maritime Association, which closes a dispute that threatened cargo at the nation's busies",
+      "date": "2026-12-11",
+      "link": "https://www.freightwaves.com/news/ilwu-local-26-watchmen-ratify-new-contract-at-la-long-beach-ports-with-reported-198k-average-pay"
+    },
+    {
       "source": "The Loadstar",
       "title": "Alison Cusack: Clean-up in aisle cyber – what the Woolworths hack means for freight contracts",
       "desc": "The Shipping Lawyer‘s Alison Cusack writes: (Reposted article – first posted via DCN – Daily Cargo News… here) A CYBER incident at Woolworths has most",
       "date": "2026-12-11",
       "link": "https://theloadstar.com/alison-cusack-clean-up-in-aisle-cyber-what-the-woolworths-hack-means-for-freight-contracts/"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "Global container volumes hit record 17.89M TEUs in October, up 5.5% for the year",
+      "desc": "Global container liftings reached 17.89 million TEUs in October, a new monthly record, while ocean rates remain highly elevated. The post Global conta",
+      "date": "2026-12-11",
+      "link": "https://www.freightwaves.com/news/global-container-volumes-hit-record-17-89m-teus-in-october-up-5-5-for-the-year"
     },
     {
       "source": "The Loadstar",
@@ -319,31 +333,17 @@
     },
     {
       "source": "The Loadstar",
-      "title": "NYK Line top brass ‘not bracing for a slump’ – industry discipline rules",
-      "desc": "NYK’s windfall year is largely banked, and so the debate now is how much of it carries into 2027, and how the Japanese group spends it. Look As you kn",
+      "title": "‘Peak season that just won’t stop’ piles pressure on US intermodal system",
+      "desc": "Elevated retail predictions, tariffs, and a shorter window for pre-Chinese New Year shipping all point to continuing pressure on a strained US intermo",
       "date": "2026-12-11",
-      "link": "https://theloadstar.com/nyk-line-top-brass-not-bracing-for-a-slump-industry-discipline-rules/"
+      "link": "https://theloadstar.com/peak-season-that-just-wont-stop-piles-pressure-on-us-intermodal-system/"
     },
     {
-      "source": "The Loadstar",
-      "title": "Transnet eyes CapeTown port back online Monday, as trucker anger grows",
-      "desc": "Harbour carriers at the port of Cape Town are waiting up to three days to access cargo in the stack, following last weekend’s cyber-attack on Transnet",
+      "source": "FreightWaves",
+      "title": "Passport Global to acquire UK e-commerce shipper with parent company help",
+      "desc": "Cross-border B2C logistics companies are combining to gain better economics and expand their geographic footprint in a competitive market, as Global-e",
       "date": "2026-12-11",
-      "link": "https://theloadstar.com/transnet-eyes-capetown-port-back-online-monday-as-trucker-anger-grows/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Carriers in line to develop new Panama Canal transhipment terminals",
-      "desc": "All three of the world’s largest container lines have qualified to compete for concessions to develop two new transhipment terminals on either side of",
-      "date": "2026-12-11",
-      "link": "https://theloadstar.com/carriers-in-line-to-develop-new-panama-canal-transhipment-terminals/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Demand the greatest threat to airlines serving Asia-Europe in 2027",
-      "desc": "General cargo shippers hoping to benefit from the collapse in Chinese ecommerce volumes into Europe have been disappointed, with airfreight rates risi",
-      "date": "2026-12-11",
-      "link": "https://theloadstar.com/demand-the-greatest-threat-to-airlines-serving-asia-europe-in-2027/"
+      "link": "https://www.freightwaves.com/news/passport-global-to-acquire-uk-e-commerce-shipper-with-parent-company-help"
     }
   ],
   "tpv": [
