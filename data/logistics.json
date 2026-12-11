@@ -1,7 +1,7 @@
 {
   "date": "2026-12-11",
   "week": "第37周",
-  "updatedAt": "2026-12-11T13:19:44+08:00",
+  "updatedAt": "2026-12-11T15:26:23+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -305,6 +305,13 @@
   "intlNews": [
     {
       "source": "BBC中文",
+      "title": "特朗普稱曾就梁傑財案致電習近平 市長曼達尼就回應遲緩致歉",
+      "desc": "據與會人士表示，紐約市長曼達尼承認自己對中國籍廚師梁傑財遭毆打致死一案的回應過慢。",
+      "date": "2026-12-11",
+      "link": "https://www.bbc.com/zhongwen/articles/cmz7458q9z0qo/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
       "title": "從所羅門群島條約到針對港人間諜案 當前中澳關係的六大看點",
       "desc": "所羅門群島與澳洲簽署歷史性條約，排除外國軍事基地並將澳洲定為首選安全夥伴，專家認為此舉限制北京安全存在，但中國經濟影響力仍在。",
       "date": "2026-12-11",
@@ -312,15 +319,15 @@
     },
     {
       "source": "BBC中文",
-      "title": "你常吃的解酒食品可能讓宿醉更糟糕 不妨試試這四種替代品",
-      "desc": "國際科學家團體「酒精宿醉研究小組」成員安德魯·斯科利博士就一夜豪飲後的早晨應該吃甚麼提供建議。",
+      "title": "艾森科特成為以色列新總理，將如何改變這個國家？",
+      "desc": "這位前軍方首長率領以色列史上最多元化的執政聯盟，將內塔尼亞胡趕下台。",
       "date": "2026-12-11",
-      "link": "https://www.bbc.com/zhongwen/articles/c5evrl2wlmm8o/trad?at_medium=RSS"
+      "link": "https://www.bbc.com/zhongwen/articles/cwp83ldeym1xo/trad?at_medium=RSS"
     },
     {
       "source": "BBC中文",
       "title": "紐約地鐵有多少罪案？",
-      "desc": "中國移民梁傑財在紐約地鐵遇襲身亡，讓外界再次關注當地公共交通系統的治安問題。",
+      "desc": "中國移民梁傑財在紐約地鐵遇襲身亡，讓外界再次關注當地公共交通系統的治安問題。資料顯示，當地公共交通系統內的謀殺案同比增加了一倍多，今年截止目前共有10宗。",
       "date": "2026-12-11",
       "link": "https://www.bbc.com/zhongwen/articles/cmdx1dggpe92o/trad?at_medium=RSS"
     },
@@ -337,13 +344,6 @@
       "desc": "After hundreds of conversations with freight forwarders around the world this year, one thing has frustrated me: seeing forwarders fed up with their l",
       "date": "2026-12-10",
       "link": "https://theloadstar.com/why-smaller-freight-forwarders-have-a-head-start-on-ai-and-how-they-could-waste-it/"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Minimal joins growing field of startups building road-going delivery bots",
-      "desc": "Minimal, the London maker of Royal Mail’s Pedal 4 cargo bikes, unveiled Bot, an electric vehicle that drives itself on city streets and carries 440 po",
-      "date": "2026-12-10",
-      "link": "https://www.freightwaves.com/news/minimal-bot-autonomous-delivery-vehicle"
     }
   ],
   "tpv": [
