@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "week": "第37周",
-  "updatedAt": "2026-12-13T23:14:18+08:00",
+  "updatedAt": "2026-12-14T02:51:50+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -311,6 +311,13 @@
       "link": "https://www.freightwaves.com/news/borderlands-mexico-texas-bridge-pilot-expansion-hinges-on-cross-border-freight-growth"
     },
     {
+      "source": "The Loadstar",
+      "title": "News in Brief Podcast | Week 49 | AI advantages and air cargo factors",
+      "desc": "https://youtu.be/gNY2Uaao88E In this week’s episode of The Loadstar’s News in Brief Podcast, we explore how AI could level the playing field for small",
+      "date": "2026-12-13",
+      "link": "https://theloadstar.com/news-in-brief-podcast-week-49-ai-advantages-and-air-cargo-factors/"
+    },
+    {
       "source": "FreightWaves",
       "title": "Warehousing prices hit COVID-era highs as capacity shrinks",
       "desc": "Warehousing capacity is in decline, which will have a lasting impact on transportation and supply chains into 2027. The post Warehousing prices hit CO",
@@ -337,13 +344,6 @@
       "desc": "中國車的全球化，看似在重複四十多年前日本車的劇本，但面對的已是另一個時代。12月9日，美國眾議院通過法案，擬禁止中國汽車在美國進口、銷售甚至生產，禁令至少持續至2042年。一邊是市場份額的歷史性易位，一邊是愈加密集的政策壁壘。中國車企會複製日本的成功路徑嗎？",
       "date": "2026-12-13",
       "link": "https://www.bbc.com/zhongwen/articles/cvn0d7n64djwo/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "美國多地舉行悼念集會，遇害廚師梁傑財的家人呼籲團結",
-      "desc": "至少84個城市在週六（12月12日）舉行了集會，共超過100場，示威者要求追究殺害梁傑財的責任，並改善公共安全。",
-      "date": "2026-12-13",
-      "link": "https://www.bbc.com/zhongwen/articles/c60md77jgkwlo/trad?at_medium=RSS"
     }
   ],
   "tpv": [
