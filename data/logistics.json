@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
   "week": "第37周",
-  "updatedAt": "2026-12-13T11:56:31+08:00",
+  "updatedAt": "2026-12-13T13:48:24+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -319,6 +319,13 @@
     },
     {
       "source": "BBC中文",
+      "title": "中國汽車正在全球取代日本車嗎？相似的劇本，迥異的時代",
+      "desc": "中國車的全球化，看似在重複四十多年前日本車的劇本，但面對的已是另一個時代。12月9日，美國眾議院通過法案，擬禁止中國汽車在美國進口、銷售甚至生產，禁令至少持續至2042年。一邊是市場份額的歷史性易位，一邊是愈加密集的政策壁壘。中國車企會複製日本的成功路徑嗎？",
+      "date": "2026-12-13",
+      "link": "https://www.bbc.com/zhongwen/articles/cvn0d7n64djwo/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
       "title": "美國多地舉行悼念集會，遇害廚師梁傑財的家人呼籲團結",
       "desc": "至少84個城市在週六（12月12日）舉行了集會，共超過100場，示威者要求追究殺害梁傑財的責任，並改善公共安全。",
       "date": "2026-12-13",
@@ -337,13 +344,6 @@
       "desc": "The Surface Transportation Board accepted dozens of responsive applications seeking conditions on the proposed Union Pacific–Norfolk Southern rail mer",
       "date": "2026-12-11",
       "link": "https://www.freightwaves.com/news/union-pacific-norfolk-southern-merger-regulator-sets-timeline-for-54-condition-requests"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Global container volumes hit record 17.89M TEUs in October, up 5.5% for the year",
-      "desc": "Global container liftings reached 17.89 million TEUs in October, a new monthly record, while ocean rates remain highly elevated. The post Global conta",
-      "date": "2026-12-11",
-      "link": "https://www.freightwaves.com/news/global-container-volumes-hit-record-17-89m-teus-in-october-up-5-5-for-the-year"
     }
   ],
   "tpv": [
