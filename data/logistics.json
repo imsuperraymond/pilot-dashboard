@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
   "week": "第37周",
-  "updatedAt": "2026-12-13T14:05:42+08:00",
+  "updatedAt": "2026-12-13T19:37:31+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -319,6 +319,13 @@
     },
     {
       "source": "BBC中文",
+      "title": "投了500份求職申請仍沒回音：中國頂尖大學優異生的求職之戰",
+      "desc": "隨着中國經濟增長放緩，對大學畢業生來說，學歷能帶來更好生活的信念正逐漸瓦解。",
+      "date": "2026-12-13",
+      "link": "https://www.bbc.com/zhongwen/articles/cmz6q44729exo/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
       "title": "中國汽車正在全球取代日本車嗎？相似的劇本，迥異的時代",
       "desc": "中國車的全球化，看似在重複四十多年前日本車的劇本，但面對的已是另一個時代。12月9日，美國眾議院通過法案，擬禁止中國汽車在美國進口、銷售甚至生產，禁令至少持續至2042年。一邊是市場份額的歷史性易位，一邊是愈加密集的政策壁壘。中國車企會複製日本的成功路徑嗎？",
       "date": "2026-12-13",
@@ -332,18 +339,11 @@
       "link": "https://www.bbc.com/zhongwen/articles/c60md77jgkwlo/trad?at_medium=RSS"
     },
     {
-      "source": "The Loadstar",
-      "title": "Alison Cusack: Clean-up in aisle cyber – what the Woolworths hack means for freight contracts",
-      "desc": "The Shipping Lawyer‘s Alison Cusack writes: (Reposted article – first posted via DCN – Daily Cargo News… here) A CYBER incident at Woolworths has most",
-      "date": "2026-12-11",
-      "link": "https://theloadstar.com/alison-cusack-clean-up-in-aisle-cyber-what-the-woolworths-hack-means-for-freight-contracts/"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Union Pacific–Norfolk Southern merger: Regulator sets timeline for 54 condition requests",
-      "desc": "The Surface Transportation Board accepted dozens of responsive applications seeking conditions on the proposed Union Pacific–Norfolk Southern rail mer",
-      "date": "2026-12-11",
-      "link": "https://www.freightwaves.com/news/union-pacific-norfolk-southern-merger-regulator-sets-timeline-for-54-condition-requests"
+      "source": "BBC中文",
+      "title": "為何擁抱獨處有助改善心理健康",
+      "desc": "「孤獨網紅」推崇獨處時與思緒相伴的時光。科學顯示，他們的觀點或許有其道理——前提是你抱持著正確的心態。",
+      "date": "2026-12-13",
+      "link": "https://www.bbc.com/zhongwen/articles/c920xj07mp13o/trad?at_medium=RSS"
     }
   ],
   "tpv": [
