@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
   "week": "第37周",
-  "updatedAt": "2026-12-13T19:37:31+08:00",
+  "updatedAt": "2026-12-13T22:37:33+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -305,6 +305,13 @@
   "intlNews": [
     {
       "source": "FreightWaves",
+      "title": "Borderlands Mexico: Texas bridge pilot expansion hinges on cross-border freight growth",
+      "desc": "The World Trade Bridge in Laredo, Texas, has extended Saturday commercial operating hours for another 90 days. The post Borderlands Mexico: Texas brid",
+      "date": "2026-12-13",
+      "link": "https://www.freightwaves.com/news/borderlands-mexico-texas-bridge-pilot-expansion-hinges-on-cross-border-freight-growth"
+    },
+    {
+      "source": "FreightWaves",
       "title": "Warehousing prices hit COVID-era highs as capacity shrinks",
       "desc": "Warehousing capacity is in decline, which will have a lasting impact on transportation and supply chains into 2027. The post Warehousing prices hit CO",
       "date": "2026-12-13",
@@ -337,13 +344,6 @@
       "desc": "至少84個城市在週六（12月12日）舉行了集會，共超過100場，示威者要求追究殺害梁傑財的責任，並改善公共安全。",
       "date": "2026-12-13",
       "link": "https://www.bbc.com/zhongwen/articles/c60md77jgkwlo/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "為何擁抱獨處有助改善心理健康",
-      "desc": "「孤獨網紅」推崇獨處時與思緒相伴的時光。科學顯示，他們的觀點或許有其道理——前提是你抱持著正確的心態。",
-      "date": "2026-12-13",
-      "link": "https://www.bbc.com/zhongwen/articles/c920xj07mp13o/trad?at_medium=RSS"
     }
   ],
   "tpv": [
