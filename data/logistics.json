@@ -1,7 +1,7 @@
 {
   "date": "2026-12-14",
   "week": "第37周",
-  "updatedAt": "2026-12-14T20:23:18+08:00",
+  "updatedAt": "2026-12-14T23:55:25+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -312,38 +312,38 @@
     },
     {
       "source": "The Loadstar",
+      "title": "Box capacity injection next year will likely lead to more blanked sailings",
+      "desc": "With the containership orderbook at record highs and a slew of new deliveries set to enter service next year, shippers should expect 2027 to be pockma",
+      "date": "2026-12-14",
+      "link": "https://theloadstar.com/box-capacity-injection-next-year-will-likely-lead-to-more-blanked-sailings/"
+    },
+    {
+      "source": "The Loadstar",
       "title": "Freighters do the heavy lifting, but narrowbodies gain on transatlantic",
       "desc": "In air cargo, the transatlantic has always been, frankly, quite a dull lane. Low, steady rates, a lot of belly capacity (especially in summer), and fe",
       "date": "2026-12-14",
       "link": "https://theloadstar.com/freighters-do-the-heavy-lifting-but-narrowbodies-gain-on-transatlantic/"
     },
     {
-      "source": "The Loadstar",
-      "title": "Yang Ming eyes hike in transpacific and Asia-Europe contract rates",
-      "desc": "Yang Ming is going into 2027 contract talks expecting to win higher prices on both Asia-Europe and Transpacific trades. On Friday after the Taiwanese ",
+      "source": "FreightWaves",
+      "title": "Airline cargo agent AGI to pay $1.8M for wage theft, OSHA violations",
+      "desc": "Cargo handling company Alliance Ground International has been ordered by the state of New Jersey and OSHA to pay more than $1.8 million for wage and s",
       "date": "2026-12-14",
-      "link": "https://theloadstar.com/yang-ming-eyes-hike-in-transpacific-and-asia-europe-contract-rates/"
+      "link": "https://www.freightwaves.com/news/airline-cargo-agent-agi-to-pay-1-8m-for-wage-theft-osha-violations"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "Lawmakers move to end Postal Service prohibition on shipping alcohol",
+      "desc": "Proposed legislation in Congress would give the U.S. Postal Service the ability to ship alcohol for the first time in a century. The post Lawmakers mo",
+      "date": "2026-12-14",
+      "link": "https://www.freightwaves.com/news/lawmakers-move-to-end-postal-service-prohibition-on-shipping-alcohol"
     },
     {
       "source": "The Loadstar",
-      "title": "Global air cargo demand softens, but rates hold firm",
-      "desc": "Global air cargo demand growth has slowed to just 1%, year on year, with even the buoyant transpacific market showing signs of losing momentum – but t",
+      "title": "Won’t get fooled again – why 2027’s rate slide isn’t what you think",
+      "desc": "For the third December running, the forecasters agree that next year will be easier for shippers. Xeneta expects global average spot rates to fall 30%",
       "date": "2026-12-14",
-      "link": "https://theloadstar.com/global-air-cargo-demand-softens-but-rates-hold-firm/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "AI-driven air freight: from boom to bust? So what…",
-      "desc": "Not a day (hour?) goes by that… multi-billion AI projects are revealed or big data centre M&A is disclosed. With regard to the latter, well, take Sams",
-      "date": "2026-12-14",
-      "link": "https://theloadstar.com/ai-driven-air-freight-from-boom-to-bust-so-what/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "What to do when a buyer asks to pay in stablecoins",
-      "desc": "Why your buyer is asking More buyers in global markets now hold their dollars as stablecoins such as USDT, and they want to pay their suppliers the sa",
-      "date": "2026-12-14",
-      "link": "https://theloadstar.com/what-to-do-when-a-buyer-asks-to-pay-in-stablecoins/"
+      "link": "https://theloadstar.com/wont-get-fooled-again-why-2027s-rate-slide-isnt-what-you-think/"
     }
   ],
   "tpv": [
