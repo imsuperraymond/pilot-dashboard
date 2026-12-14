@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
   "week": "第37周",
-  "updatedAt": "2026-12-15T04:27:33+08:00",
+  "updatedAt": "2026-12-15T07:54:00+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -305,10 +305,17 @@
   "intlNews": [
     {
       "source": "FreightWaves",
-      "title": "Second-biggest Chinese liner orders 27 containerships, 240,600 TEUs, in fleet expansion",
-      "desc": "Orient Overseas Container Line has signed for 12 11,900-TEU container ships at a combined price of $1.686 billion. The post Second-biggest Chinese lin",
+      "title": "Deputies recover $4.2M in stolen rail cargo, sheriff links four arrested to Sinaloa Cartel",
+      "desc": "A San Bernardino storage facility search uncovered millions in stolen merchandise, including Nike footwear, electronics and Lululemon clothing. Invest",
       "date": "2026-12-14",
-      "link": "https://www.freightwaves.com/news/second-biggest-chinese-liner-orders-27-containerships-240600-teus-in-fleet-expansion"
+      "link": "https://www.freightwaves.com/news/deputies-recover-4-2m-in-stolen-rail-cargo-sheriff-links-four-arrested-to-sinaloa-cartel"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "New England Critical Freight Index: Expedited activity falls 13.5% in November",
+      "desc": "28Freight's November index shows overall critical freight down 13.5%, airport freight down 11.3% The post New England Critical Freight Index: Expedite",
+      "date": "2026-12-14",
+      "link": "https://www.freightwaves.com/news/new-england-critical-freight-index-expedited-activity-falls-13-5-in-november"
     },
     {
       "source": "The Loadstar",
@@ -337,13 +344,6 @@
       "desc": "In air cargo, the transatlantic has always been, frankly, quite a dull lane. Low, steady rates, a lot of belly capacity (especially in summer), and fe",
       "date": "2026-12-14",
       "link": "https://theloadstar.com/freighters-do-the-heavy-lifting-but-narrowbodies-gain-on-transatlantic/"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Customs brokers ask court to pause US crackdown on foreign importers",
-      "desc": "Dozens of trade associations are asking U.S. Customs to slow down plans to tighten enforcement on imports, saying domestic shippers haven’t had suffic",
-      "date": "2026-12-14",
-      "link": "https://www.freightwaves.com/news/customs-brokers-ask-court-to-pause-us-crackdown-on-foreign-importers"
     }
   ],
   "tpv": [
