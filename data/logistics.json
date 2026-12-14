@@ -1,7 +1,7 @@
 {
   "date": "2026-12-14",
   "week": "第37周",
-  "updatedAt": "2026-12-14T11:17:49+08:00",
+  "updatedAt": "2026-12-14T13:25:44+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -326,10 +326,17 @@
     },
     {
       "source": "BBC中文",
-      "title": "中國官方媒體：甘肅發生地震 39人死亡",
-      "desc": "中國西北部甘肅省發生5.8級地震，另有數十人受傷。",
+      "title": "中國甘肅地震致61人死亡 應急人員在嚴寒下搜救",
+      "desc": "中國西北部甘肅省發生5.8級地震，另有上百人受傷。",
       "date": "2026-12-14",
       "link": "https://www.bbc.com/zhongwen/articles/cmx2rzpqvzq3o/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "G20峰會：特朗普如何將邁阿密變成全球政治中心",
+      "desc": "特朗普（川普）重返白宮後，持續把邁阿密變成世界政治中心：G20將在他的私人度假村舉行，但利益衝突爭議再起。",
+      "date": "2026-12-14",
+      "link": "https://www.bbc.com/zhongwen/articles/cmly7rj5k085o/trad?at_medium=RSS"
     },
     {
       "source": "FreightWaves",
@@ -337,13 +344,6 @@
       "desc": "The World Trade Bridge in Laredo, Texas, has extended Saturday commercial operating hours for another 90 days. The post Borderlands Mexico: Texas brid",
       "date": "2026-12-13",
       "link": "https://www.freightwaves.com/news/borderlands-mexico-texas-bridge-pilot-expansion-hinges-on-cross-border-freight-growth"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "News in Brief Podcast | Week 49 | AI advantages and air cargo factors",
-      "desc": "https://youtu.be/gNY2Uaao88E In this week’s episode of The Loadstar’s News in Brief Podcast, we explore how AI could level the playing field for small",
-      "date": "2026-12-13",
-      "link": "https://theloadstar.com/news-in-brief-podcast-week-49-ai-advantages-and-air-cargo-factors/"
     }
   ],
   "tpv": [
