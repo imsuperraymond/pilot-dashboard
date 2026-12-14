@@ -1,7 +1,7 @@
 {
   "date": "2026-12-14",
   "week": "第37周",
-  "updatedAt": "2026-12-14T06:33:17+08:00",
+  "updatedAt": "2026-12-14T08:24:05+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,6 +304,13 @@
   ],
   "intlNews": [
     {
+      "source": "The Loadstar",
+      "title": "What to do when a buyer asks to pay in stablecoins",
+      "desc": "Why your buyer is asking More buyers in global markets now hold their dollars as stablecoins such as USDT, and they want to pay their suppliers the sa",
+      "date": "2026-12-14",
+      "link": "https://theloadstar.com/what-to-do-when-a-buyer-asks-to-pay-in-stablecoins/"
+    },
+    {
       "source": "FreightWaves",
       "title": "Borderlands Mexico: Texas bridge pilot expansion hinges on cross-border freight growth",
       "desc": "The World Trade Bridge in Laredo, Texas, has extended Saturday commercial operating hours for another 90 days. The post Borderlands Mexico: Texas brid",
@@ -337,13 +344,6 @@
       "desc": "隨着中國經濟增長放緩，對大學畢業生來說，學歷能帶來更好生活的信念正逐漸瓦解。",
       "date": "2026-12-13",
       "link": "https://www.bbc.com/zhongwen/articles/cmz6q44729exo/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "中國汽車正在全球取代日本車嗎？相似的劇本，迥異的時代",
-      "desc": "中國車的全球化，看似在重複四十多年前日本車的劇本，但面對的已是另一個時代。12月9日，美國眾議院通過法案，擬禁止中國汽車在美國進口、銷售甚至生產，禁令至少持續至2042年。一邊是市場份額的歷史性易位，一邊是愈加密集的政策壁壘。中國車企會複製日本的成功路徑嗎？",
-      "date": "2026-12-13",
-      "link": "https://www.bbc.com/zhongwen/articles/cvn0d7n64djwo/trad?at_medium=RSS"
     }
   ],
   "tpv": [
