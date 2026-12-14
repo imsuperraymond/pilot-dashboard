@@ -1,7 +1,7 @@
 {
   "date": "2026-12-14",
   "week": "第37周",
-  "updatedAt": "2026-12-14T08:24:05+08:00",
+  "updatedAt": "2026-12-14T11:17:49+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -311,6 +311,27 @@
       "link": "https://theloadstar.com/what-to-do-when-a-buyer-asks-to-pay-in-stablecoins/"
     },
     {
+      "source": "BBC中文",
+      "title": "貝安德稱若普京透過影片參加G20峰會 他將提出公開譴責",
+      "desc": "英國首相貝安德告訴記者，他不會離場抗議，而是繼續與會，並譴責俄羅斯入侵烏克蘭。",
+      "date": "2026-12-14",
+      "link": "https://www.bbc.com/zhongwen/articles/cvde10d11lppo/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "失蹤馬航MH370搜尋重啟，但找到它就能解開謎團嗎？",
+      "desc": "馬航的客機於2014年失蹤，12月6日重啟搜尋行動。即便今天能夠找到殘骸，它能告訴我們當時究竟發生了什麼事嗎？",
+      "date": "2026-12-14",
+      "link": "https://www.bbc.com/zhongwen/articles/cjvg2770xrxro/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "中國官方媒體：甘肅發生地震 39人死亡",
+      "desc": "中國西北部甘肅省發生5.8級地震，另有數十人受傷。",
+      "date": "2026-12-14",
+      "link": "https://www.bbc.com/zhongwen/articles/cmx2rzpqvzq3o/trad?at_medium=RSS"
+    },
+    {
       "source": "FreightWaves",
       "title": "Borderlands Mexico: Texas bridge pilot expansion hinges on cross-border freight growth",
       "desc": "The World Trade Bridge in Laredo, Texas, has extended Saturday commercial operating hours for another 90 days. The post Borderlands Mexico: Texas brid",
@@ -323,27 +344,6 @@
       "desc": "https://youtu.be/gNY2Uaao88E In this week’s episode of The Loadstar’s News in Brief Podcast, we explore how AI could level the playing field for small",
       "date": "2026-12-13",
       "link": "https://theloadstar.com/news-in-brief-podcast-week-49-ai-advantages-and-air-cargo-factors/"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Warehousing prices hit COVID-era highs as capacity shrinks",
-      "desc": "Warehousing capacity is in decline, which will have a lasting impact on transportation and supply chains into 2027. The post Warehousing prices hit CO",
-      "date": "2026-12-13",
-      "link": "https://www.freightwaves.com/news/warehousing-prices-hit-covid-era-highs-as-capacity-shrinks"
-    },
-    {
-      "source": "BBC中文",
-      "title": "習近平赴美出席G20峰會：接機規格、貿易、AI、能源等四大看點",
-      "desc": "中國國家主席習近平週日（12月13日）上午乘專機離開北京，赴美國邁阿密出席二十國集團（G20）領導人第二十一次峰會。這是習近平今年第二次訪美，也是中美元首今年的第四次會晤。",
-      "date": "2026-12-13",
-      "link": "https://www.bbc.com/zhongwen/articles/cqevrm89mlyro/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "投了500份求職申請仍沒回音：中國頂尖大學優異生的求職之戰",
-      "desc": "隨着中國經濟增長放緩，對大學畢業生來說，學歷能帶來更好生活的信念正逐漸瓦解。",
-      "date": "2026-12-13",
-      "link": "https://www.bbc.com/zhongwen/articles/cmz6q44729exo/trad?at_medium=RSS"
     }
   ],
   "tpv": [
