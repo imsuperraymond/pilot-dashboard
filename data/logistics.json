@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "week": "第37周",
-  "updatedAt": "2026-12-15T20:12:36+08:00",
+  "updatedAt": "2026-12-16T02:15:25+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -311,6 +311,20 @@
       "link": "https://theloadstar.com/rohlig-logistics-brings-together-digital-and-technology-teams-under-cargonerds/"
     },
     {
+      "source": "FreightWaves",
+      "title": "Global container ship schedule reliability falls to 22%, lowest since June 2022",
+      "desc": "Xeneta scorecard shows November on-time arrivals at 22%; the trans-Atlantic lost 15 points in a month. The post Global container ship schedule reliabi",
+      "date": "2026-12-15",
+      "link": "https://www.freightwaves.com/news/global-container-ship-schedule-reliability-falls-to-22-lowest-since-june-2022"
+    },
+    {
+      "source": "The Loadstar",
+      "title": "Call for rules on charges as Australian stevedores rake in record profits",
+      "desc": "Shipping lines and cargo owners are at odds over how container terminal access charges should be levied in Australia. It follows the country’s competi",
+      "date": "2026-12-15",
+      "link": "https://theloadstar.com/call-for-rules-on-charges-as-australian-stevedores-rake-in-record-profits/"
+    },
+    {
       "source": "The Loadstar",
       "title": "Contracts 2027: shippers need to weigh the price of unreliable shipping",
       "desc": "Shippers could enter 2027 with more room to negotiate ocean rates – but little assurance that their cargo will arrive when promised. Xeneta forecasts ",
@@ -318,32 +332,18 @@
       "link": "https://theloadstar.com/contracts-2027-shippers-need-to-weigh-the-price-of-unreliable-shipping/"
     },
     {
-      "source": "The Loadstar",
-      "title": "EXCLUSIVE: The Ceva Logistics reorg – here’s the latest update",
-      "desc": "Rewind to the pre-Christmas days of 2025. And you may recall the headline story concerning a Ceva Logistics family that back then, with hindsight, had",
+      "source": "FreightWaves",
+      "title": "OTR Solutions’ new majority owner is TJC, which also owns Echo Global",
+      "desc": "OTR Solutions, one of the trucking industry’s largest factoring companies as well as providing other financial services, is getting a significant new ",
       "date": "2026-12-15",
-      "link": "https://theloadstar.com/exclusive-the-ceva-logistics-reorg-heres-the-latest-update/"
+      "link": "https://www.freightwaves.com/news/otr-solutions-new-majority-owner-is-tjc-which-also-owns-echo-global"
     },
     {
-      "source": "BBC中文",
-      "title": "G20峰會：普京稱烏克蘭戰爭「並非入侵」 貝安德敦促他「立即停止殺戮」",
-      "desc": "普京透過視訊連線向與會的世界領袖發言，稱烏克蘭戰爭「並非入侵」；他還抨擊西方對俄羅斯的制裁。",
+      "source": "FreightWaves",
+      "title": "Hapag-Lloyd improves $4.2B Zim bid with German government guarantee",
+      "desc": "A Zim takeover by Hapag-Lloyd offers a bigger Israeli fleet, more equity and German state guarantees. The post Hapag-Lloyd improves $4.2B Zim bid with",
       "date": "2026-12-15",
-      "link": "https://www.bbc.com/zhongwen/articles/c6702l0g178qo/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "普京在G20發表演說後 特朗普稱結束烏克蘭戰爭「一個巴掌拍不響」",
-      "desc": "這位美國總統在邁阿密舉行的二十國集團（G20）峰會上，反駁了歐洲領導人對俄羅斯總統弗拉基米爾·普京的批評。",
-      "date": "2026-12-15",
-      "link": "https://www.bbc.com/zhongwen/articles/cmd913xnqpjqo/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "英中關係：從北京到蘇格蘭王室行宮，英國是否正開啟對華關係新篇章？",
-      "desc": "英國首相與中國領導人的首次會面似乎表明，英國已準備好與北京建立更加可預測的關係。",
-      "date": "2026-12-15",
-      "link": "https://www.bbc.com/zhongwen/articles/crz9d8gxkdnpo/trad?at_medium=RSS"
+      "link": "https://www.freightwaves.com/news/hapag-lloyd-improves-4-2b-zim-bid-with-german-government-guarantee"
     }
   ],
   "tpv": [
