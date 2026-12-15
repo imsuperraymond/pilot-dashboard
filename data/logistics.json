@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
   "week": "第37周",
-  "updatedAt": "2026-12-15T13:58:04+08:00",
+  "updatedAt": "2026-12-15T17:31:00+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,11 +304,32 @@
   ],
   "intlNews": [
     {
+      "source": "The Loadstar",
+      "title": "Röhlig Logistics brings together ‘digital and technology teams under cargonerds’",
+      "desc": "PRESS RELEASE Röhlig Logistics strengthens technology and AI capabilities by bringing together digital and technology teams under cargonerds cargonerd",
+      "date": "2026-12-15",
+      "link": "https://theloadstar.com/rohlig-logistics-brings-together-digital-and-technology-teams-under-cargonerds/"
+    },
+    {
       "source": "BBC中文",
       "title": "G20峰會：普京稱烏克蘭戰爭「並非入侵」 貝安德敦促他「立即停止殺戮」",
       "desc": "普京透過視訊連線向與會的世界領袖發言，稱烏克蘭戰爭「並非入侵」；他還抨擊西方對俄羅斯的制裁。",
       "date": "2026-12-15",
       "link": "https://www.bbc.com/zhongwen/articles/c6702l0g178qo/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "普京在G20發表演說後 特朗普稱結束烏克蘭戰爭「一個巴掌拍不響」",
+      "desc": "這位美國總統在邁阿密舉行的二十國集團（G20）峰會上，反駁了歐洲領導人對俄羅斯總統弗拉基米爾·普京的批評。",
+      "date": "2026-12-15",
+      "link": "https://www.bbc.com/zhongwen/articles/cmd913xnqpjqo/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "英中關係：從北京到蘇格蘭王室行宮，英國是否正開啟對華關係新篇章？",
+      "desc": "英國首相與中國領導人的首次會面似乎表明，英國已準備好與北京建立更加可預測的關係。",
+      "date": "2026-12-15",
+      "link": "https://www.bbc.com/zhongwen/articles/crz9d8gxkdnpo/trad?at_medium=RSS"
     },
     {
       "source": "BBC中文",
@@ -323,27 +344,6 @@
       "desc": "女兒在校園遇害後，黃麗萍如今向涉案男生及其父母、校方人員和馬來西亞政府提出民事訴訟。",
       "date": "2026-12-15",
       "link": "https://www.bbc.com/zhongwen/articles/cwrkg3r1ly7go/trad?at_medium=RSS"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Deputies recover $4.2M in stolen rail cargo, sheriff links four arrested to Sinaloa Cartel",
-      "desc": "A San Bernardino storage facility search uncovered millions in stolen merchandise, including Nike footwear, electronics and Lululemon clothing. Invest",
-      "date": "2026-12-14",
-      "link": "https://www.freightwaves.com/news/deputies-recover-4-2m-in-stolen-rail-cargo-sheriff-links-four-arrested-to-sinaloa-cartel"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "New England Critical Freight Index: Expedited activity falls 13.5% in November",
-      "desc": "28Freight's November index shows overall critical freight down 13.5%, airport freight down 11.3% The post New England Critical Freight Index: Expedite",
-      "date": "2026-12-14",
-      "link": "https://www.freightwaves.com/news/new-england-critical-freight-index-expedited-activity-falls-13-5-in-november"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "OceanX: Watch PIF’s Global Ports & Logistics; Florida truce; SaaS is cooked",
-      "desc": "Greetings from Germany! I am on a little road trip in the south of the country, catching up with some industry people and others. At first glance, it ",
-      "date": "2026-12-14",
-      "link": "https://theloadstar.com/oceanx-watch-pifs-global-ports-florida-truce-saas-is-cooked/"
     }
   ],
   "tpv": [
