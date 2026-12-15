@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
   "week": "第37周",
-  "updatedAt": "2026-12-16T02:15:25+08:00",
+  "updatedAt": "2026-12-16T04:30:20+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,13 +304,6 @@
   ],
   "intlNews": [
     {
-      "source": "The Loadstar",
-      "title": "Röhlig Logistics brings together ‘digital and technology teams under cargonerds’",
-      "desc": "PRESS RELEASE Röhlig Logistics strengthens technology and AI capabilities by bringing together digital and technology teams under cargonerds cargonerd",
-      "date": "2026-12-15",
-      "link": "https://theloadstar.com/rohlig-logistics-brings-together-digital-and-technology-teams-under-cargonerds/"
-    },
-    {
       "source": "FreightWaves",
       "title": "Global container ship schedule reliability falls to 22%, lowest since June 2022",
       "desc": "Xeneta scorecard shows November on-time arrivals at 22%; the trans-Atlantic lost 15 points in a month. The post Global container ship schedule reliabi",
@@ -332,18 +325,25 @@
       "link": "https://theloadstar.com/contracts-2027-shippers-need-to-weigh-the-price-of-unreliable-shipping/"
     },
     {
-      "source": "FreightWaves",
-      "title": "OTR Solutions’ new majority owner is TJC, which also owns Echo Global",
-      "desc": "OTR Solutions, one of the trucking industry’s largest factoring companies as well as providing other financial services, is getting a significant new ",
+      "source": "The Loadstar",
+      "title": "Premier Alliance unveils 2027 network, while Gemini teases changes",
+      "desc": "The Premier Alliance was the first global east-west vessel sharing agreement (VSA) to outline its 2027 network plans today, with new pro forma schedul",
       "date": "2026-12-15",
-      "link": "https://www.freightwaves.com/news/otr-solutions-new-majority-owner-is-tjc-which-also-owns-echo-global"
+      "link": "https://theloadstar.com/premier-alliance-unveils-2027-network-while-gemini-teases-changes/"
     },
     {
-      "source": "FreightWaves",
-      "title": "Hapag-Lloyd improves $4.2B Zim bid with German government guarantee",
-      "desc": "A Zim takeover by Hapag-Lloyd offers a bigger Israeli fleet, more equity and German state guarantees. The post Hapag-Lloyd improves $4.2B Zim bid with",
+      "source": "The Loadstar",
+      "title": "One year with Kuehne + Nagel – looking forward to (AI-driven) 2027",
+      "desc": "It is easy to get carried away judging Kuehne + Nagel (K+N) by its eye-catching performance on the stock market this year. M&A… In a town hall* at the",
       "date": "2026-12-15",
-      "link": "https://www.freightwaves.com/news/hapag-lloyd-improves-4-2b-zim-bid-with-german-government-guarantee"
+      "link": "https://theloadstar.com/one-year-with-kuehne-nagel-looking-forward-to-ai-driven-2027/"
+    },
+    {
+      "source": "The Loadstar",
+      "title": "India’s export push sees new trade deals with Canada and the US",
+      "desc": "India is rapidly strengthening its goods export appeal through bilateral trade deals with major economies. Indian government leaders – led by Prime Mi",
+      "date": "2026-12-15",
+      "link": "https://theloadstar.com/indias-export-push-sees-new-trade-deals-with-canada-and-the-us/"
     }
   ],
   "tpv": [
