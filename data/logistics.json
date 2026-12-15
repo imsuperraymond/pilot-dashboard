@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
   "week": "第37周",
-  "updatedAt": "2026-12-15T07:54:00+08:00",
+  "updatedAt": "2026-12-15T11:08:31+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,6 +304,20 @@
   ],
   "intlNews": [
     {
+      "source": "BBC中文",
+      "title": "少年校內殺學姐因「精神失常」判無罪，死者母親追尋公道",
+      "desc": "女兒在校園遇害後，黃麗萍如今向涉案男生及其父母、校方人員和馬來西亞政府提出民事訴訟。",
+      "date": "2026-12-15",
+      "link": "https://www.bbc.com/zhongwen/articles/cwrkg3r1ly7go/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "「開口談錢不丟臉」：如何分攤聖誕大餐費用，又不傷感情",
+      "desc": "分攤費用雖能減輕經濟負擔，但請賓客共同分攤可能會讓人感到有些尷尬。",
+      "date": "2026-12-15",
+      "link": "https://www.bbc.com/zhongwen/articles/c5gm3rnjkv7no/trad?at_medium=RSS"
+    },
+    {
       "source": "FreightWaves",
       "title": "Deputies recover $4.2M in stolen rail cargo, sheriff links four arrested to Sinaloa Cartel",
       "desc": "A San Bernardino storage facility search uncovered millions in stolen merchandise, including Nike footwear, electronics and Lululemon clothing. Invest",
@@ -330,20 +344,6 @@
       "desc": "With the containership orderbook at record highs and a slew of new deliveries set to enter service next year, shippers should expect 2027 to be pockma",
       "date": "2026-12-14",
       "link": "https://theloadstar.com/box-capacity-injection-next-year-will-likely-lead-to-more-blanked-sailings/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Germany to provide state guarantee to New Zim under Hapag’s revised offer",
-      "desc": "Hapag-Lloyd and Israeli private equity fund FIMI have resubmitted their joint Zim takeover proposal to the Israeli government, promising a much-enlarg",
-      "date": "2026-12-14",
-      "link": "https://theloadstar.com/germany-to-provide-state-guarantee-to-new-zim-under-hapags-revised-offer/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Freighters do the heavy lifting, but narrowbodies gain on transatlantic",
-      "desc": "In air cargo, the transatlantic has always been, frankly, quite a dull lane. Low, steady rates, a lot of belly capacity (especially in summer), and fe",
-      "date": "2026-12-14",
-      "link": "https://theloadstar.com/freighters-do-the-heavy-lifting-but-narrowbodies-gain-on-transatlantic/"
     }
   ],
   "tpv": [
