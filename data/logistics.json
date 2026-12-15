@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
   "week": "第37周",
-  "updatedAt": "2026-12-15T11:08:31+08:00",
+  "updatedAt": "2026-12-15T13:58:04+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -305,17 +305,24 @@
   "intlNews": [
     {
       "source": "BBC中文",
+      "title": "G20峰會：普京稱烏克蘭戰爭「並非入侵」 貝安德敦促他「立即停止殺戮」",
+      "desc": "普京透過視訊連線向與會的世界領袖發言，稱烏克蘭戰爭「並非入侵」；他還抨擊西方對俄羅斯的制裁。",
+      "date": "2026-12-15",
+      "link": "https://www.bbc.com/zhongwen/articles/c6702l0g178qo/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "特朗普與習近平今年第四度會晤，哪些關鍵議題攸關雙方利益？",
+      "desc": "就在美中領導人進行今年第四次、也是最後一次會晤之際，雙邊關係面臨著幾項阻礙。",
+      "date": "2026-12-15",
+      "link": "https://www.bbc.com/zhongwen/articles/cr9d7w7devq4o/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
       "title": "少年校內殺學姐因「精神失常」判無罪，死者母親追尋公道",
       "desc": "女兒在校園遇害後，黃麗萍如今向涉案男生及其父母、校方人員和馬來西亞政府提出民事訴訟。",
       "date": "2026-12-15",
       "link": "https://www.bbc.com/zhongwen/articles/cwrkg3r1ly7go/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "「開口談錢不丟臉」：如何分攤聖誕大餐費用，又不傷感情",
-      "desc": "分攤費用雖能減輕經濟負擔，但請賓客共同分攤可能會讓人感到有些尷尬。",
-      "date": "2026-12-15",
-      "link": "https://www.bbc.com/zhongwen/articles/c5gm3rnjkv7no/trad?at_medium=RSS"
     },
     {
       "source": "FreightWaves",
@@ -337,13 +344,6 @@
       "desc": "Greetings from Germany! I am on a little road trip in the south of the country, catching up with some industry people and others. At first glance, it ",
       "date": "2026-12-14",
       "link": "https://theloadstar.com/oceanx-watch-pifs-global-ports-florida-truce-saas-is-cooked/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Box capacity injection next year will likely lead to more blanked sailings",
-      "desc": "With the containership orderbook at record highs and a slew of new deliveries set to enter service next year, shippers should expect 2027 to be pockma",
-      "date": "2026-12-14",
-      "link": "https://theloadstar.com/box-capacity-injection-next-year-will-likely-lead-to-more-blanked-sailings/"
     }
   ],
   "tpv": [
