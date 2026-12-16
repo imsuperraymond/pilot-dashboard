@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
   "week": "第37周",
-  "updatedAt": "2026-12-16T15:28:51+08:00",
+  "updatedAt": "2026-12-16T18:57:54+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -311,6 +311,13 @@
       "link": "https://www.freightwaves.com/news/california-police-recover-more-than-200m-in-stolen-nvidia-chips-arrest-two"
     },
     {
+      "source": "The Loadstar",
+      "title": "Freight Company: Bill Driegert’s $20m bet that a broker isn’t a broker",
+      "desc": "Uber Freight co-founder Bill Driegert emerges from stealth with $20m and a thesis the industry has heard before – but with a Supreme Court ruling that",
+      "date": "2026-12-16",
+      "link": "https://theloadstar.com/freight-company-bill-driegerts-20m-bet-that-a-broker-isnt-a-broker/"
+    },
+    {
       "source": "BBC中文",
       "title": "G20峰會落幕：俄烏戰爭、黃仁勳、高市早苗對華表態與AI監管等六大看點",
       "desc": "在特朗普位於邁阿密的高爾夫球度假村舉行的為期兩天G20峰會落幕，烏克蘭戰爭與美中關係成為討論焦點，而人工智能監管方面則進展有限。",
@@ -337,13 +344,6 @@
       "desc": "美國總統特朗普宣布，古巴政權「即將」倒台。專家接受BBC國際部訪問時表示，未來三週對哈瓦那來說將是「一個特別危險的時刻」。",
       "date": "2026-12-16",
       "link": "https://www.bbc.com/zhongwen/articles/ckz74xyy5202o/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "Nvidia醜聞會否讓競爭對手得利？",
-      "desc": "Nvidia（輝達／英偉達）行政總裁捲入醜聞，競爭對手晶片製造商能否趁機蠶食其市場份額？",
-      "date": "2026-12-16",
-      "link": "https://www.bbc.com/zhongwen/articles/cm0ev0gz9vvdo/trad?at_medium=RSS"
     }
   ],
   "tpv": [
