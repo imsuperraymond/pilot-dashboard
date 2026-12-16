@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "week": "第37周",
-  "updatedAt": "2026-12-17T03:14:01+08:00",
+  "updatedAt": "2026-12-17T04:47:58+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -305,10 +305,17 @@
   "intlNews": [
     {
       "source": "FreightWaves",
-      "title": "Maersk and Hapag-Lloyd overhaul Gemini ocean network as on-time reliability collapses",
-      "desc": "Maersk and Hapag-Lloyd will update their Gemini east-west network to rebuild schedule reliability in 2027. The post Maersk and Hapag-Lloyd overhaul Ge",
+      "title": "Shipper flags Ohio-bound load veering to LA, triggering $1M computer parts cargo theft bust",
+      "desc": "The shipper noticed the route change almost immediately after pickup in San Jose. LAPD arrested the driver and is investigating his possible connectio",
       "date": "2026-12-16",
-      "link": "https://www.freightwaves.com/news/maersk-and-hapag-lloyd-overhaul-gemini-ocean-network-as-on-time-reliability-collapses"
+      "link": "https://www.freightwaves.com/news/shipper-flags-ohio-bound-load-veering-to-la-triggering-1m-computer-parts-cargo-theft-bust"
+    },
+    {
+      "source": "The Loadstar",
+      "title": "Trending Topics: Once worth $2.1bn, Berlin logistics unicorn Forto files for insolvency",
+      "desc": "TRENDING TOPICS reports: Four years ago, Forto was one of Europe’s most valuable logistics start-ups. Now the money has run out. Forto Logistics SE & ",
+      "date": "2026-12-16",
+      "link": "https://theloadstar.com/trending-topics-once-worth-2-1bn-berlin-logistics-unicorn-forto-files-for-insolvency/"
     },
     {
       "source": "The Loadstar",
@@ -319,10 +326,10 @@
     },
     {
       "source": "FreightWaves",
-      "title": "US Postal Service rejects trucking safety recommendations after watchdog audit",
-      "desc": "A U.S. Postal Service watchdog audit found widespread deficiencies in contract trucking oversight, including instances of drivers with invalid credent",
+      "title": "Weekly rail intermodal volume up 7% as steel, vehicles lead carload growth",
+      "desc": "U.S. rail traffic rose 6.3% from a year earlier as eight of 10 carload commodity groups grew. The post Weekly rail intermodal volume up 7% as steel, v",
       "date": "2026-12-16",
-      "link": "https://www.freightwaves.com/news/us-postal-service-rejects-trucking-safety-recommendations-after-watchdog-audit"
+      "link": "https://www.freightwaves.com/news/weekly-rail-intermodal-volume-up-7-as-steel-vehicles-lead-carload-growth"
     },
     {
       "source": "FreightWaves",
@@ -330,13 +337,6 @@
       "desc": "Orderful’s new MCP server connects Claude, ChatGPT and Gemini to live EDI data. Customers Hirschbach and Dude Wipes are using it to spot EDI problems ",
       "date": "2026-12-16",
       "link": "https://www.freightwaves.com/news/orderful-mcp-server-ai-assistants-edi"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Feds arrest four in alleged $3.4M cargo theft scheme involving $10K demand",
-      "desc": "A co-conspirator claimed a truck broke down in Florida while $1.72 million in stolen vape products sat inside California warehouses. The post Feds arr",
-      "date": "2026-12-16",
-      "link": "https://www.freightwaves.com/news/feds-arrest-four-in-alleged-3-4m-cargo-theft-scheme-involving-10k-demand"
     },
     {
       "source": "The Loadstar",
