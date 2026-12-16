@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
   "week": "第37周",
-  "updatedAt": "2026-12-16T20:59:14+08:00",
+  "updatedAt": "2026-12-16T23:06:30+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,11 +304,25 @@
   ],
   "intlNews": [
     {
+      "source": "FreightWaves",
+      "title": "Maersk and Hapag-Lloyd overhaul Gemini ocean network as on-time reliability collapses",
+      "desc": "Maersk and Hapag-Lloyd will update their Gemini east-west network to rebuild schedule reliability in 2027. The post Maersk and Hapag-Lloyd overhaul Ge",
+      "date": "2026-12-16",
+      "link": "https://www.freightwaves.com/news/maersk-and-hapag-lloyd-overhaul-gemini-ocean-network-as-on-time-reliability-collapses"
+    },
+    {
       "source": "The Loadstar",
       "title": "US cargo giants eye Vietnam’s booming AI exports as local airlines play catch-up",
       "desc": "Vietnam’s AI-related airfreight exports to the US more than quadrupled year on year in October, despite its national airline having no long-haul freig",
       "date": "2026-12-16",
       "link": "https://theloadstar.com/us-cargo-giants-eye-vietnams-booming-ai-exports-as-local-airlines-play-catch-up/"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "US Postal Service rejects trucking safety recommendations after watchdog audit",
+      "desc": "A U.S. Postal Service watchdog audit found widespread deficiencies in contract trucking oversight, including instances of drivers with invalid credent",
+      "date": "2026-12-16",
+      "link": "https://www.freightwaves.com/news/us-postal-service-rejects-trucking-safety-recommendations-after-watchdog-audit"
     },
     {
       "source": "FreightWaves",
@@ -318,32 +332,18 @@
       "link": "https://www.freightwaves.com/news/california-police-recover-more-than-200m-in-stolen-nvidia-chips-arrest-two"
     },
     {
-      "source": "The Loadstar",
-      "title": "Hidden billions of pure value: DHL Supply Chain & DSV Contract Logistics",
-      "desc": "In a DSV (mostly recap) note to investors today, Bernstein labelled the Danish forwarder’s contract logistics unit as “the division that can do no wro",
+      "source": "FreightWaves",
+      "title": "Orderful launches MCP server to bring EDI data to customers’ AI assistants",
+      "desc": "Orderful’s new MCP server connects Claude, ChatGPT and Gemini to live EDI data. Customers Hirschbach and Dude Wipes are using it to spot EDI problems ",
       "date": "2026-12-16",
-      "link": "https://theloadstar.com/hidden-billions-of-pure-value-dhl-supply-chain-dsv-contract-logistics/"
+      "link": "https://www.freightwaves.com/news/orderful-mcp-server-ai-assistants-edi"
     },
     {
       "source": "FreightWaves",
-      "title": "Benesch dealmakers confab: logistics M&A landscape has shifted after ‘26",
-      "desc": "New York–Some of the biggest dealmakers in trucking came together earlier this month at the annual New York gathering hosted by the Benesch law firm, ",
+      "title": "Feds arrest four in alleged $3.4M cargo theft scheme involving $10K demand",
+      "desc": "A co-conspirator claimed a truck broke down in Florida while $1.72 million in stolen vape products sat inside California warehouses. The post Feds arr",
       "date": "2026-12-16",
-      "link": "https://www.freightwaves.com/news/benesch-dealmakers-confab-logistics-ma-landscape-has-shifted-after-26"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Freight Company: Bill Driegert’s $20m bet that a broker isn’t a broker",
-      "desc": "Uber Freight co-founder Bill Driegert emerges from stealth with $20m and a thesis the industry has heard before – but with a Supreme Court ruling that",
-      "date": "2026-12-16",
-      "link": "https://theloadstar.com/freight-company-bill-driegerts-20m-bet-that-a-broker-isnt-a-broker/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Return to ocean services, post Suez return, a threat to air cargo",
-      "desc": "Air cargo demand could come under renewed pressure in Q2 27 as container shipping’s return to the Suez Canal threatens to reverse the modal shift that",
-      "date": "2026-12-16",
-      "link": "https://theloadstar.com/return-to-ocean-services-post-suez-return-a-threat-to-air-cargo/"
+      "link": "https://www.freightwaves.com/news/feds-arrest-four-in-alleged-3-4m-cargo-theft-scheme-involving-10k-demand"
     }
   ],
   "tpv": [
