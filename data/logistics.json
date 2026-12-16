@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
   "week": "第37周",
-  "updatedAt": "2026-12-16T08:02:19+08:00",
+  "updatedAt": "2026-12-16T09:44:09+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,6 +304,13 @@
   ],
   "intlNews": [
     {
+      "source": "BBC中文",
+      "title": "Nvidia醜聞會否讓競爭對手得利？",
+      "desc": "Nvidia（輝達／英偉達）行政總裁捲入醜聞，競爭對手晶片製造商能否趁機蠶食其市場份額？",
+      "date": "2026-12-16",
+      "link": "https://www.bbc.com/zhongwen/articles/cm0ev0gz9vvdo/trad?at_medium=RSS"
+    },
+    {
       "source": "FreightWaves",
       "title": "Bad brakes, busted tires and bogus credentials: Truck safety violations mount",
       "desc": "Commercial vehicle enforcement actions across six U.S. states and Ontario uncovered defective brakes, expired commercial driver's licenses, unauthoriz",
@@ -337,13 +344,6 @@
       "desc": "It is easy to get carried away judging Kuehne + Nagel (K+N) by its eye-catching performance on the stock market this year. M&A… In a town hall* at the",
       "date": "2026-12-15",
       "link": "https://theloadstar.com/one-year-with-kuehne-nagel-looking-forward-to-ai-driven-2027/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "India’s export push sees new trade deals with Canada and the US",
-      "desc": "India is rapidly strengthening its goods export appeal through bilateral trade deals with major economies. Indian government leaders – led by Prime Mi",
-      "date": "2026-12-15",
-      "link": "https://theloadstar.com/indias-export-push-sees-new-trade-deals-with-canada-and-the-us/"
     }
   ],
   "tpv": [
