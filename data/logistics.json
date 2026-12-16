@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
   "week": "第37周",
-  "updatedAt": "2026-12-16T10:46:22+08:00",
+  "updatedAt": "2026-12-16T12:01:04+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,11 +304,25 @@
   ],
   "intlNews": [
     {
+      "source": "FreightWaves",
+      "title": "California police recover more than $200M in stolen NVIDIA chips, arrest two",
+      "desc": "Two arrests followed the recovery of more than $200 million in NVIDIA chips. Detectives are searching for additional suspects. The post California pol",
+      "date": "2026-12-16",
+      "link": "https://www.freightwaves.com/news/california-police-recover-more-than-200m-in-stolen-nvidia-chips-arrest-two"
+    },
+    {
       "source": "BBC中文",
       "title": "Nvidia醜聞會否讓競爭對手得利？",
       "desc": "Nvidia（輝達／英偉達）行政總裁捲入醜聞，競爭對手晶片製造商能否趁機蠶食其市場份額？",
       "date": "2026-12-16",
       "link": "https://www.bbc.com/zhongwen/articles/cm0ev0gz9vvdo/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "唐寧街調查英國大使特朗普簡報如何外洩",
+      "desc": "《泰晤士報》詳細披露了披露了英國駐美大使向首相貝安德提交的一份備忘錄。",
+      "date": "2026-12-16",
+      "link": "https://www.bbc.com/zhongwen/articles/cqlym31n3n1ko/trad?at_medium=RSS"
     },
     {
       "source": "FreightWaves",
@@ -330,20 +344,6 @@
       "desc": "Shippers could enter 2027 with more room to negotiate ocean rates – but little assurance that their cargo will arrive when promised. Xeneta forecasts ",
       "date": "2026-12-15",
       "link": "https://theloadstar.com/contracts-2027-shippers-need-to-weigh-the-price-of-unreliable-shipping/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Premier Alliance unveils 2027 network, while Gemini teases changes",
-      "desc": "The Premier Alliance was the first global east-west vessel sharing agreement (VSA) to outline its 2027 network plans today, with new pro forma schedul",
-      "date": "2026-12-15",
-      "link": "https://theloadstar.com/premier-alliance-unveils-2027-network-while-gemini-teases-changes/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "One year with Kuehne + Nagel – looking forward to (AI-driven) 2027",
-      "desc": "It is easy to get carried away judging Kuehne + Nagel (K+N) by its eye-catching performance on the stock market this year. M&A… In a town hall* at the",
-      "date": "2026-12-15",
-      "link": "https://theloadstar.com/one-year-with-kuehne-nagel-looking-forward-to-ai-driven-2027/"
     }
   ],
   "tpv": [
