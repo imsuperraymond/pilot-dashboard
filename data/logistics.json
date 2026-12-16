@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "week": "第37周",
-  "updatedAt": "2026-12-16T23:06:30+08:00",
+  "updatedAt": "2026-12-17T00:28:55+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -326,13 +326,6 @@
     },
     {
       "source": "FreightWaves",
-      "title": "California police recover more than $200M in stolen NVIDIA chips, arrest two",
-      "desc": "Two arrests followed the recovery of more than $200 million in NVIDIA chips. Detectives are searching for additional suspects. The post California pol",
-      "date": "2026-12-16",
-      "link": "https://www.freightwaves.com/news/california-police-recover-more-than-200m-in-stolen-nvidia-chips-arrest-two"
-    },
-    {
-      "source": "FreightWaves",
       "title": "Orderful launches MCP server to bring EDI data to customers’ AI assistants",
       "desc": "Orderful’s new MCP server connects Claude, ChatGPT and Gemini to live EDI data. Customers Hirschbach and Dude Wipes are using it to spot EDI problems ",
       "date": "2026-12-16",
@@ -344,6 +337,13 @@
       "desc": "A co-conspirator claimed a truck broke down in Florida while $1.72 million in stolen vape products sat inside California warehouses. The post Feds arr",
       "date": "2026-12-16",
       "link": "https://www.freightwaves.com/news/feds-arrest-four-in-alleged-3-4m-cargo-theft-scheme-involving-10k-demand"
+    },
+    {
+      "source": "The Loadstar",
+      "title": "Hidden billions of pure value: DHL Supply Chain & DSV Contract Logistics",
+      "desc": "In a DSV (mostly recap) note to investors today, Bernstein labelled the Danish forwarder’s contract logistics unit as “the division that can do no wro",
+      "date": "2026-12-16",
+      "link": "https://theloadstar.com/hidden-billions-of-pure-value-dhl-supply-chain-dsv-contract-logistics/"
     }
   ],
   "tpv": [
