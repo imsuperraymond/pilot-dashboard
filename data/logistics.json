@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "week": "第37周",
-  "updatedAt": "2026-12-17T04:47:58+08:00",
+  "updatedAt": "2026-12-17T06:29:15+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -325,25 +325,25 @@
       "link": "https://theloadstar.com/us-cargo-giants-eye-vietnams-booming-ai-exports-as-local-airlines-play-catch-up/"
     },
     {
-      "source": "FreightWaves",
-      "title": "Weekly rail intermodal volume up 7% as steel, vehicles lead carload growth",
-      "desc": "U.S. rail traffic rose 6.3% from a year earlier as eight of 10 carload commodity groups grew. The post Weekly rail intermodal volume up 7% as steel, v",
-      "date": "2026-12-16",
-      "link": "https://www.freightwaves.com/news/weekly-rail-intermodal-volume-up-7-as-steel-vehicles-lead-carload-growth"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Orderful launches MCP server to bring EDI data to customers’ AI assistants",
-      "desc": "Orderful’s new MCP server connects Claude, ChatGPT and Gemini to live EDI data. Customers Hirschbach and Dude Wipes are using it to spot EDI problems ",
-      "date": "2026-12-16",
-      "link": "https://www.freightwaves.com/news/orderful-mcp-server-ai-assistants-edi"
-    },
-    {
       "source": "The Loadstar",
       "title": "Hidden billions of pure value: DHL Supply Chain & DSV Contract Logistics",
       "desc": "In a DSV (mostly recap) note to investors today, Bernstein labelled the Danish forwarder’s contract logistics unit as “the division that can do no wro",
       "date": "2026-12-16",
       "link": "https://theloadstar.com/hidden-billions-of-pure-value-dhl-supply-chain-dsv-contract-logistics/"
+    },
+    {
+      "source": "The Loadstar",
+      "title": "Freight Company: Bill Driegert’s $20m bet that a broker isn’t a broker",
+      "desc": "Uber Freight co-founder Bill Driegert emerges from stealth with $20m and a thesis the industry has heard before – but with a Supreme Court ruling that",
+      "date": "2026-12-16",
+      "link": "https://theloadstar.com/freight-company-bill-driegerts-20m-bet-that-a-broker-isnt-a-broker/"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "UniUni halts US parcel pickups as Christmas delivery deadline looms",
+      "desc": "B2C delivery company UniUni is pausing some of its U.S. operations because of difficulty finding drivers, putting retailers in a bind days before Chri",
+      "date": "2026-12-16",
+      "link": "https://www.freightwaves.com/news/uniuni-halts-us-parcel-pickups-as-christmas-delivery-deadline-looms"
     }
   ],
   "tpv": [
