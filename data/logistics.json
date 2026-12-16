@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
   "week": "第37周",
-  "updatedAt": "2026-12-16T18:57:54+08:00",
+  "updatedAt": "2026-12-16T20:36:26+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,11 +304,32 @@
   ],
   "intlNews": [
     {
+      "source": "The Loadstar",
+      "title": "US cargo giants eye Vietnam’s booming AI exports as local airlines play catch-up",
+      "desc": "Vietnam’s AI-related airfreight exports to the US more than quadrupled year on year in October, despite its national airline having no long-haul freig",
+      "date": "2026-12-16",
+      "link": "https://theloadstar.com/us-cargo-giants-eye-vietnams-booming-ai-exports-as-local-airlines-play-catch-up/"
+    },
+    {
       "source": "FreightWaves",
       "title": "California police recover more than $200M in stolen NVIDIA chips, arrest two",
       "desc": "Two arrests followed the recovery of more than $200 million in NVIDIA chips. Detectives are searching for additional suspects. The post California pol",
       "date": "2026-12-16",
       "link": "https://www.freightwaves.com/news/california-police-recover-more-than-200m-in-stolen-nvidia-chips-arrest-two"
+    },
+    {
+      "source": "The Loadstar",
+      "title": "Hidden billions of pure value: DHL Supply Chain & DSV Contract Logistics",
+      "desc": "In a DSV (mostly recap) note to investors today, Bernstein labelled the Danish forwarder’s contract logistics unit as “the division that can do no wro",
+      "date": "2026-12-16",
+      "link": "https://theloadstar.com/hidden-billions-of-pure-value-dhl-supply-chain-dsv-contract-logistics/"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "Benesch dealmakers confab: logistics M&A landscape has shifted after ‘26",
+      "desc": "New York–Some of the biggest dealmakers in trucking came together earlier this month at the annual New York gathering hosted by the Benesch law firm, ",
+      "date": "2026-12-16",
+      "link": "https://www.freightwaves.com/news/benesch-dealmakers-confab-logistics-ma-landscape-has-shifted-after-26"
     },
     {
       "source": "The Loadstar",
@@ -318,32 +339,11 @@
       "link": "https://theloadstar.com/freight-company-bill-driegerts-20m-bet-that-a-broker-isnt-a-broker/"
     },
     {
-      "source": "BBC中文",
-      "title": "G20峰會落幕：俄烏戰爭、黃仁勳、高市早苗對華表態與AI監管等六大看點",
-      "desc": "在特朗普位於邁阿密的高爾夫球度假村舉行的為期兩天G20峰會落幕，烏克蘭戰爭與美中關係成為討論焦點，而人工智能監管方面則進展有限。",
-      "date": "2026-12-16",
-      "link": "https://www.bbc.com/zhongwen/articles/cm5y1nvp0l9go/trad?at_medium=RSS"
-    },
-    {
       "source": "The Loadstar",
-      "title": "M&A radar: Trimble, OTR Solutions…",
-      "desc": "Nasdaq-listed Trimble yesterday announced definitive agreements to sell its entire transportation & logistics unit in two separate transactions for a ",
+      "title": "Return to ocean services, post Suez return, a threat to air cargo",
+      "desc": "Air cargo demand could come under renewed pressure in Q2 27 as container shipping’s return to the Suez Canal threatens to reverse the modal shift that",
       "date": "2026-12-16",
-      "link": "https://theloadstar.com/ma-radar-trimble-otr-solutions/"
-    },
-    {
-      "source": "BBC中文",
-      "title": "Anthropic：人類無法再跟上AI發展的時代已經來臨",
-      "desc": "Anthropic共同創辦人克拉克表示，人工智能界多名領軍人物長期預言的所謂「奇點」，如今已開始出現。",
-      "date": "2026-12-16",
-      "link": "https://www.bbc.com/zhongwen/articles/cm930zv221dyo/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "特朗普警告古巴「可能有事發生」，美國會發動入侵嗎？",
-      "desc": "美國總統特朗普宣布，古巴政權「即將」倒台。專家接受BBC國際部訪問時表示，未來三週對哈瓦那來說將是「一個特別危險的時刻」。",
-      "date": "2026-12-16",
-      "link": "https://www.bbc.com/zhongwen/articles/ckz74xyy5202o/trad?at_medium=RSS"
+      "link": "https://theloadstar.com/return-to-ocean-services-post-suez-return-a-threat-to-air-cargo/"
     }
   ],
   "tpv": [
