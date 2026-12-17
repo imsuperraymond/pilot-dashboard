@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "week": "第37周",
-  "updatedAt": "2026-12-17T15:55:15+08:00",
+  "updatedAt": "2026-12-17T18:47:48+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,6 +304,13 @@
   ],
   "intlNews": [
     {
+      "source": "The Loadstar",
+      "title": "Let the battle for K+N and Hapag begin",
+      "desc": "“Imagine what happens when he is gone. Wolle against Gernandt.” RIP When Klaus-Michael Kühne (pictured below) died at his home in Schindellegi on Augu",
+      "date": "2026-12-17",
+      "link": "https://theloadstar.com/let-the-battle-for-kn-and-hapag-begin/"
+    },
+    {
       "source": "BBC中文",
       "title": "Google被指向兒童及學校「強推」人工智能工具 將付破紀錄10億美元和解",
       "desc": "Google亦表示，即使學校禁止使用人工智能，仍可繼續使用其搜尋引擎。這是Google對11月公布的決定作出重大逆轉。",
@@ -337,13 +344,6 @@
       "desc": "我們很多人身體內藏著別人的細胞，可能來自媽媽、消失雙胞胎甚至性伴侶的「嵌合細胞」正悄悄影響傷口癒合、免疫與自體免疫疾病。這發現正重寫人類對遺傳的認知。",
       "date": "2026-12-17",
       "link": "https://www.bbc.com/zhongwen/articles/cm0ev02wly1wo/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "「身體在說不」：減肥針如何改變聖誕節",
-      "desc": "許多人表示，在沒有對食物的強烈渴望下，他們的重心便轉向了家庭；但也有人坦言，若聖誕節少了盡情享樂的環節，感覺會有些奇怪。",
-      "date": "2026-12-17",
-      "link": "https://www.bbc.com/zhongwen/articles/ckge339501dvo/trad?at_medium=RSS"
     }
   ],
   "tpv": [
