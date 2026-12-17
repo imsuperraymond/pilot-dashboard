@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "week": "第37周",
-  "updatedAt": "2026-12-18T01:39:59+08:00",
+  "updatedAt": "2026-12-18T03:30:08+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -305,24 +305,17 @@
   "intlNews": [
     {
       "source": "FreightWaves",
-      "title": "Schiff Blocks The Dalilah Law, A Bill To Pull Commercial Licenses From Drivers In The Country Illegally",
-      "desc": "A bill that would bar states from issuing commercial driver’s licenses to people in the country illegally, revoke the ones already handed out and requ",
-      "date": "2026-12-17",
-      "link": "https://www.freightwaves.com/news/schiff-blocks-the-dalilah-law-a-bill-to-pull-commercial-licenses-from-drivers-in-the-country-illegally"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Forto, Berlin digital freight forwarder once valued at $2.1 billion, files for insolvency",
-      "desc": "Forto, the formerly high-flying digital forwarder, filed for insolvency in Germany. The post Forto, Berlin digital freight forwarder once valued at $2",
-      "date": "2026-12-17",
-      "link": "https://www.freightwaves.com/news/forto-berlin-digital-freight-forwarder-once-valued-at-2-1-billion-files-for-insolvency"
-    },
-    {
-      "source": "FreightWaves",
       "title": "EXCLUSIVE: “Conflict of interest” for Panama terminal bidders, says former FMC chief",
       "desc": "The former chief U.S. regulator of ocean shipping charged a conflict of interest as European companies were shortlisted for Panama container terminal ",
       "date": "2026-12-17",
       "link": "https://www.freightwaves.com/news/exclusive-conflict-of-interest-in-panama-terminal-bidding-says-former-fmc-chief"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "US container imports reached 2.41 million TEUs in November, up 10.3% year over year",
+      "desc": "U.S. container imports reached 2.41 million TEUs in November, up 10.3% year over year: Descartes. The post US container imports reached 2.41 million T",
+      "date": "2026-12-17",
+      "link": "https://www.freightwaves.com/news/us-container-imports-reached-2-41-million-teus-in-november-up-10-3-year-over-year"
     },
     {
       "source": "FreightWaves",
@@ -344,6 +337,13 @@
       "desc": "As smaller freight forwarders face increasing pressure from carriers and larger competitors, could AI give them the competitive edge they need? In thi",
       "date": "2026-12-17",
       "link": "https://theloadstar.com/how-ai-could-level-the-playing-field-for-smaller-freight-forwarders/"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "Truckers applaud Congress’ passage of foreign connected vehicle ban",
+      "desc": "Congress passed connected vehicle restrictions Thursday, drawing support from trucking groups concerned about foreign-sourced technology. The post Tru",
+      "date": "2026-12-17",
+      "link": "https://www.freightwaves.com/news/truckers-applaud-congress-passage-of-foreign-connected-vehicle-ban"
     }
   ],
   "tpv": [
