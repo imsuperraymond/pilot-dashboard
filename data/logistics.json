@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "week": "第37周",
-  "updatedAt": "2026-12-18T21:36:30+08:00",
+  "updatedAt": "2026-12-18T23:31:26+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,6 +304,13 @@
   ],
   "intlNews": [
     {
+      "source": "FreightWaves",
+      "title": "Port of Los Angeles passes 10 million TEUs in 11 months for the first time",
+      "desc": "The Port of Los Angeles moved 974,089 TEUs in November, up 25% from a year ago. It also passed 10 million TEUs in 11 months for the first time. The po",
+      "date": "2026-12-18",
+      "link": "https://www.freightwaves.com/news/port-of-los-angeles-passes-10-million-teus-in-11-months-for-the-first-time"
+    },
+    {
       "source": "The Loadstar",
       "title": "Ocean carriers pile on rate hikes and surcharges as bookings accelerate",
       "desc": "Container spot freight rates on the Asia-Europe trades had another week of double-digit increases, spurred by a series of mid-week price hikes by carr",
@@ -333,17 +340,10 @@
     },
     {
       "source": "The Loadstar",
-      "title": "Carriers launch more intra-Asia services as rates hold pre-CNY",
-      "desc": "Shipping lines continue to add intra-Asia services as rates hold firm in the pre-Chinese New Year peak season. Yesterday, Drewry’s Intra-Asia Containe",
+      "title": "Ocean freight rates ex-India set to rise as export volumes grow",
+      "desc": "Container freight rates on major Indian trades to the Persian Gulf and western markets appear to be heading into further upward swings. Indian exporte",
       "date": "2026-12-18",
-      "link": "https://theloadstar.com/carriers-launch-more-intra-asia-services-as-rates-hold-pre-cny/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Fears a pre-CNY shipping rush could increase port congestion",
-      "desc": "Strong Chinese export growth and tightening vessel capacity could herald a traditional pre-Chinese New Year (CNY) shipping rush, threatening to exacer",
-      "date": "2026-12-18",
-      "link": "https://theloadstar.com/fears-a-pre-cny-shipping-rush-could-increase-port-congestion/"
+      "link": "https://theloadstar.com/ocean-freight-rates-ex-india-set-to-rise-as-export-volumes-grow/"
     }
   ],
   "tpv": [
