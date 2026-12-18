@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "week": "第37周",
-  "updatedAt": "2026-12-18T11:53:33+08:00",
+  "updatedAt": "2026-12-18T14:51:30+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -311,6 +311,13 @@
       "link": "https://www.freightwaves.com/news/amazon-directed-delivery-act-okd-in-nyc-rocky-implementation-road"
     },
     {
+      "source": "The Loadstar",
+      "title": "New York wants Amazon to control the parcel, not the driver",
+      "desc": "The Delivery Protection Act would preserve independent delivery businesses, but strip facility operators of the power to manage their subcontracted dr",
+      "date": "2026-12-18",
+      "link": "https://theloadstar.com/new-york-wants-amazon-to-control-the-parcel-not-the-driver/"
+    },
+    {
       "source": "BBC中文",
       "title": "美國兩黨罕見聯手推翻愛潑斯坦案否決 對特朗普意味著什麼？",
       "desc": "美國國會罕見跨黨派反擊，近乎一致推翻特朗普（川普）否決，強制公開更多愛潑斯坦檔案。商務部長盧特尼克也遭兩黨嚴加質詢，凸顯總統權威受不小挑戰。",
@@ -337,13 +344,6 @@
       "desc": "U.S. container imports reached 2.41 million TEUs in November, up 10.3% year over year: Descartes. The post US container imports reached 2.41 million T",
       "date": "2026-12-17",
       "link": "https://www.freightwaves.com/news/us-container-imports-reached-2-41-million-teus-in-november-up-10-3-year-over-year"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Lytx launches AI suite that lets fleets build custom video safety detections",
-      "desc": "Lytx's new AI suite allows fleet managers to create custom video detections using plain-language instructions while adding tools for driver coaching, ",
-      "date": "2026-12-17",
-      "link": "https://www.freightwaves.com/news/lytx-launches-ai-suite-that-lets-fleets-build-custom-video-safety-detections"
     }
   ],
   "tpv": [
