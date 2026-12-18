@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "week": "第37周",
-  "updatedAt": "2026-12-18T03:59:31+08:00",
+  "updatedAt": "2026-12-18T11:53:33+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -305,10 +305,31 @@
   "intlNews": [
     {
       "source": "FreightWaves",
-      "title": "EXCLUSIVE: “Conflict of interest” for Panama terminal bidders, says former FMC chief",
-      "desc": "The former chief U.S. regulator of ocean shipping charged a conflict of interest as European companies were shortlisted for Panama container terminal ",
-      "date": "2026-12-17",
-      "link": "https://www.freightwaves.com/news/exclusive-conflict-of-interest-in-panama-terminal-bidding-says-former-fmc-chief"
+      "title": "Amazon-directed Delivery Act OK’d in NYC; rocky implementation road",
+      "desc": "New York–With the Delivery Protection Act (DPA) clearing the New York City Council by a comfortable margin Thursday, a vote that left some Teamsters m",
+      "date": "2026-12-18",
+      "link": "https://www.freightwaves.com/news/amazon-directed-delivery-act-okd-in-nyc-rocky-implementation-road"
+    },
+    {
+      "source": "BBC中文",
+      "title": "美國兩黨罕見聯手推翻愛潑斯坦案否決 對特朗普意味著什麼？",
+      "desc": "美國國會罕見跨黨派反擊，近乎一致推翻特朗普（川普）否決，強制公開更多愛潑斯坦檔案。商務部長盧特尼克也遭兩黨嚴加質詢，凸顯總統權威受不小挑戰。",
+      "date": "2026-12-18",
+      "link": "https://www.bbc.com/zhongwen/articles/ck9q8832wzpro/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "中國企業為何聘請非洲年輕人打電子遊戲「代跑刀」？",
+      "desc": "中國的《三角洲行動》玩家付費聘請非洲年輕玩家，代替他們完成遊戲中枯燥乏味的部分。",
+      "date": "2026-12-18",
+      "link": "https://www.bbc.com/zhongwen/articles/c5wy44x4lep0o/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "梁傑財出殯前夕 紐約法官下令釋放15歲女孩",
+      "desc": "該名女孩是梁傑財在紐約市地鐵被毆打致死案件中被起訴的三名青少年之一。",
+      "date": "2026-12-18",
+      "link": "https://www.bbc.com/zhongwen/articles/cvn0ddp7wpx4o/trad?at_medium=RSS"
     },
     {
       "source": "FreightWaves",
@@ -319,31 +340,10 @@
     },
     {
       "source": "FreightWaves",
-      "title": "Motive’s AI turns waste truck safety cameras into accurate billing tools",
-      "desc": "Motive is using the safety dashcams on garbage trucks to flag overfilled bins and prove pickups. Motive's Dan Green explains how haulers and cities us",
+      "title": "Lytx launches AI suite that lets fleets build custom video safety detections",
+      "desc": "Lytx's new AI suite allows fleet managers to create custom video detections using plain-language instructions while adding tools for driver coaching, ",
       "date": "2026-12-17",
-      "link": "https://www.freightwaves.com/news/motive-waste-overage-detection-routeware"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Triple holiday overlap may spark new year air cargo capacity squeeze",
-      "desc": "Air cargo operators could face competition for capacity early next year as the build-ups to Chinese New Year (CNY), Ramadan, and Valentine’s Day overl",
-      "date": "2026-12-17",
-      "link": "https://theloadstar.com/triple-holiday-overlap-may-spark-new-year-air-cargo-capacity-squeeze/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "How AI could level the playing field for smaller freight forwarders",
-      "desc": "As smaller freight forwarders face increasing pressure from carriers and larger competitors, could AI give them the competitive edge they need? In thi",
-      "date": "2026-12-17",
-      "link": "https://theloadstar.com/how-ai-could-level-the-playing-field-for-smaller-freight-forwarders/"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Truckers applaud Congress’ passage of foreign connected vehicle ban",
-      "desc": "Congress passed connected vehicle restrictions Thursday, drawing support from trucking groups concerned about foreign-sourced technology. The post Tru",
-      "date": "2026-12-17",
-      "link": "https://www.freightwaves.com/news/truckers-applaud-congress-passage-of-foreign-connected-vehicle-ban"
+      "link": "https://www.freightwaves.com/news/lytx-launches-ai-suite-that-lets-fleets-build-custom-video-safety-detections"
     }
   ],
   "tpv": [
