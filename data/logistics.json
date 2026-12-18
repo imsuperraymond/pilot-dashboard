@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "week": "第37周",
-  "updatedAt": "2026-12-18T14:51:30+08:00",
+  "updatedAt": "2026-12-18T15:31:06+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -339,11 +339,11 @@
       "link": "https://www.bbc.com/zhongwen/articles/cvn0ddp7wpx4o/trad?at_medium=RSS"
     },
     {
-      "source": "FreightWaves",
-      "title": "US container imports reached 2.41 million TEUs in November, up 10.3% year over year",
-      "desc": "U.S. container imports reached 2.41 million TEUs in November, up 10.3% year over year: Descartes. The post US container imports reached 2.41 million T",
-      "date": "2026-12-17",
-      "link": "https://www.freightwaves.com/news/us-container-imports-reached-2-41-million-teus-in-november-up-10-3-year-over-year"
+      "source": "BBC中文",
+      "title": "美國國會通過法案禁售中國汽車至2042年",
+      "desc": "美國國會通過法案，禁止中國汽車進口與銷售至2042年，以保護本土車廠。法案送交給特朗普決定是否簽署生效。",
+      "date": "2026-12-18",
+      "link": "https://www.bbc.com/zhongwen/articles/cm2kllw0702eo/trad?at_medium=RSS"
     }
   ],
   "tpv": [
