@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "week": "第37周",
-  "updatedAt": "2026-12-18T23:31:26+08:00",
+  "updatedAt": "2026-12-19T01:24:33+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -318,6 +318,13 @@
       "link": "https://theloadstar.com/ocean-carriers-pile-on-rate-hikes-and-surcharges-as-bookings-accelerate/"
     },
     {
+      "source": "FreightWaves",
+      "title": "FedEx pilots describe hydroplaning on ungrooved runway in Miami mishap",
+      "desc": "The National Transportation Safety Board’s initial report on the FedEx plane that overran the runway in Miami last month pointed to water on the runwa",
+      "date": "2026-12-18",
+      "link": "https://www.freightwaves.com/news/fedex-pilots-describe-hydroplaning-on-ungrooved-runway-in-miami-mishap"
+    },
+    {
       "source": "The Loadstar",
       "title": "EU hits Russia with more trade sanctions, but hauliers have concerns",
       "desc": "European regulators yesterday banned the transit of specified industrial goods through Russia, hitting the country with its 22nd package of sanctions ",
@@ -327,7 +334,7 @@
     {
       "source": "FreightWaves",
       "title": "Amazon-directed Delivery Act OK’d in NYC; rocky implementation road",
-      "desc": "New York–With the Delivery Protection Act (DPA) clearing the New York City Council by a comfortable margin Thursday, a vote that left some Teamsters m",
+      "desc": "(Editor’s note: the article has been amended to more accurately described METROSPEEDY.) New York–With the Delivery Protection Act (DPA) clearing the N",
       "date": "2026-12-18",
       "link": "https://www.freightwaves.com/news/amazon-directed-delivery-act-okd-in-nyc-rocky-implementation-road"
     },
@@ -337,13 +344,6 @@
       "desc": "Kuehne + Nagel’s purchase of Freja, a Danish road freight group with Sfr715m of revenue, adds a business with clearly better margins than its own road",
       "date": "2026-12-18",
       "link": "https://theloadstar.com/schmidt-bags-frejas-better-margin-network-to-make-kn-road-matter/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Ocean freight rates ex-India set to rise as export volumes grow",
-      "desc": "Container freight rates on major Indian trades to the Persian Gulf and western markets appear to be heading into further upward swings. Indian exporte",
-      "date": "2026-12-18",
-      "link": "https://theloadstar.com/ocean-freight-rates-ex-india-set-to-rise-as-export-volumes-grow/"
     }
   ],
   "tpv": [
