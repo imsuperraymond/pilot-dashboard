@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "week": "第37周",
-  "updatedAt": "2026-12-18T18:20:46+08:00",
+  "updatedAt": "2026-12-18T19:45:51+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -312,6 +312,13 @@
     },
     {
       "source": "The Loadstar",
+      "title": "Schmidt bags Freja’s better-margin network to make K+N Road matter",
+      "desc": "Kuehne + Nagel’s purchase of Freja, a Danish road freight group with Sfr715m of revenue, adds a business with clearly better margins than its own road",
+      "date": "2026-12-18",
+      "link": "https://theloadstar.com/schmidt-bags-frejas-better-margin-network-to-make-kn-road-matter/"
+    },
+    {
+      "source": "The Loadstar",
       "title": "New York wants Amazon to control the parcel, not the driver",
       "desc": "The Delivery Protection Act would preserve independent delivery businesses, but strip facility operators of the power to manage their subcontracted dr",
       "date": "2026-12-18",
@@ -337,13 +344,6 @@
       "desc": "美國人口普查局最新數據顯示，白宮打壓移民的12個月期間，美人口成長率創有紀錄以來最低，出境人數首度超越入境。",
       "date": "2026-12-18",
       "link": "https://www.bbc.com/zhongwen/articles/cm1wrrx3138go/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "中國企業為何聘請非洲年輕人打電子遊戲「代跑刀」？",
-      "desc": "中國的《三角洲行動》玩家付費聘請非洲年輕玩家，代替他們完成遊戲中枯燥乏味的部分。",
-      "date": "2026-12-18",
-      "link": "https://www.bbc.com/zhongwen/articles/c5wy44x4lep0o/trad?at_medium=RSS"
     }
   ],
   "tpv": [
