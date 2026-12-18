@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
   "week": "第37周",
-  "updatedAt": "2026-12-19T01:24:33+08:00",
+  "updatedAt": "2026-12-19T03:27:50+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -305,6 +305,13 @@
   "intlNews": [
     {
       "source": "FreightWaves",
+      "title": "Support statements withdrawn in $85B Union Pacific-Norfolk Southern merger after STB review",
+      "desc": "Union Pacific and Norfolk Southern are withdrawing three statements of support for their rail merger after an STB review. The post Support statements ",
+      "date": "2026-12-18",
+      "link": "https://www.freightwaves.com/news/support-statements-withdrawn-in-85b-union-pacific-norfolk-southern-merger-after-stb-review"
+    },
+    {
+      "source": "FreightWaves",
       "title": "Port of Los Angeles passes 10 million TEUs in 11 months for the first time",
       "desc": "The Port of Los Angeles moved 974,089 TEUs in November, up 25% from a year ago. It also passed 10 million TEUs in 11 months for the first time. The po",
       "date": "2026-12-18",
@@ -319,31 +326,24 @@
     },
     {
       "source": "FreightWaves",
+      "title": "Moody’s lifts PS Logistics outlook to positive on flatbed rate strength",
+      "desc": "Moody’s has upgraded its outlook for flatbed carrier PS Logistics to positive, supported by favorable pricing dynamics and a modest pickup in demand. ",
+      "date": "2026-12-18",
+      "link": "https://www.freightwaves.com/news/moodys-lifts-ps-logistics-outlook-to-positive-on-flatbed-rate-strength"
+    },
+    {
+      "source": "FreightWaves",
       "title": "FedEx pilots describe hydroplaning on ungrooved runway in Miami mishap",
       "desc": "The National Transportation Safety Board’s initial report on the FedEx plane that overran the runway in Miami last month pointed to water on the runwa",
       "date": "2026-12-18",
       "link": "https://www.freightwaves.com/news/fedex-pilots-describe-hydroplaning-on-ungrooved-runway-in-miami-mishap"
     },
     {
-      "source": "The Loadstar",
-      "title": "EU hits Russia with more trade sanctions, but hauliers have concerns",
-      "desc": "European regulators yesterday banned the transit of specified industrial goods through Russia, hitting the country with its 22nd package of sanctions ",
-      "date": "2026-12-18",
-      "link": "https://theloadstar.com/eu-hits-russia-with-more-trade-sanctions-but-hauliers-have-concerns/"
-    },
-    {
       "source": "FreightWaves",
-      "title": "Amazon-directed Delivery Act OK’d in NYC; rocky implementation road",
-      "desc": "(Editor’s note: the article has been amended to more accurately described METROSPEEDY.) New York–With the Delivery Protection Act (DPA) clearing the N",
+      "title": "C.H. Robinson request for new trial in Texas nuclear verdict rejected",
+      "desc": "The Texas county judge who affirmed the more than $600 million nuclear verdict from July that mostly hit C.H. Robinson has rejected the 3PL giant’s re",
       "date": "2026-12-18",
-      "link": "https://www.freightwaves.com/news/amazon-directed-delivery-act-okd-in-nyc-rocky-implementation-road"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Schmidt bags Freja’s better-margin network to make K+N Road matter",
-      "desc": "Kuehne + Nagel’s purchase of Freja, a Danish road freight group with Sfr715m of revenue, adds a business with clearly better margins than its own road",
-      "date": "2026-12-18",
-      "link": "https://theloadstar.com/schmidt-bags-frejas-better-margin-network-to-make-kn-road-matter/"
+      "link": "https://www.freightwaves.com/news/c-h-robinson-request-for-new-trial-in-texas-nuclear-verdict-rejected"
     }
   ],
   "tpv": [
