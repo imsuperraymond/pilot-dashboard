@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
   "week": "第37周",
-  "updatedAt": "2026-12-19T15:13:40+08:00",
+  "updatedAt": "2026-12-19T17:52:55+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,6 +304,20 @@
   ],
   "intlNews": [
     {
+      "source": "BBC中文",
+      "title": "《沙丘3》中國首映禮及多地點映取消",
+      "desc": "中國多個城市的電影院也已取消該片的提前點映場次。",
+      "date": "2026-12-19",
+      "link": "https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "梁傑財紐約舉殯，數百人出席悼念",
+      "desc": "「我們今天站在這裏，不是因為仇恨，而是因為愛。」梁傑財的表弟向出席追悼會的民眾說。在場人士包括移民，以及許多與梁傑財素未謀面的人。",
+      "date": "2026-12-19",
+      "link": "https://www.bbc.com/zhongwen/articles/cq62p2533lw4o/trad?at_medium=RSS"
+    },
+    {
       "source": "FreightWaves",
       "title": "Support statements withdrawn in $85B Union Pacific-Norfolk Southern merger after STB review",
       "desc": "Union Pacific and Norfolk Southern are withdrawing three statements of support for their rail merger after an STB review. The post Support statements ",
@@ -330,20 +344,6 @@
       "desc": "Container spot freight rates on the Asia-Europe trades had another week of double-digit increases, spurred by a series of mid-week price hikes by carr",
       "date": "2026-12-18",
       "link": "https://theloadstar.com/ocean-carriers-pile-on-rate-hikes-and-surcharges-as-bookings-accelerate/"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Moody’s lifts PS Logistics outlook to positive on flatbed rate strength",
-      "desc": "Moody’s has upgraded its outlook for flatbed carrier PS Logistics to positive, supported by favorable pricing dynamics and a modest pickup in demand. ",
-      "date": "2026-12-18",
-      "link": "https://www.freightwaves.com/news/moodys-lifts-ps-logistics-outlook-to-positive-on-flatbed-rate-strength"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "C.H. Robinson request for new trial in Texas nuclear verdict rejected",
-      "desc": "The Texas county judge who affirmed the more than $600 million nuclear verdict from July that mostly hit C.H. Robinson has rejected the 3PL giant’s re",
-      "date": "2026-12-18",
-      "link": "https://www.freightwaves.com/news/c-h-robinson-request-for-new-trial-in-texas-nuclear-verdict-rejected"
     }
   ],
   "tpv": [
