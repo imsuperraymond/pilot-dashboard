@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
   "week": "第37周",
-  "updatedAt": "2026-12-19T04:05:00+08:00",
+  "updatedAt": "2026-12-19T11:49:48+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -312,10 +312,17 @@
     },
     {
       "source": "FreightWaves",
-      "title": "Port of Los Angeles passes 10 million TEUs in 11 months for the first time",
-      "desc": "The Port of Los Angeles moved 974,089 TEUs in November, up 25% from a year ago. It also passed 10 million TEUs in 11 months for the first time. The po",
+      "title": "Insider fuel theft costs rise for fleets amid record diesel prices, Relay Payments says",
+      "desc": "One stolen fill can now run hundreds of dollars, Relay Payments COO Emily Neuman said, which is pushing fleets toward ELD-linked fuel controls aimed a",
       "date": "2026-12-18",
-      "link": "https://www.freightwaves.com/news/port-of-los-angeles-passes-10-million-teus-in-11-months-for-the-first-time"
+      "link": "https://www.freightwaves.com/news/relay-payments-pulse-insider-fuel-theft"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "Startup pitches trailer ad revenue to carriers squeezed by higher prices",
+      "desc": "Facing years of higher costs, a Chattanooga startup wants advertisers to put money back in carriers’ pockets by renting the back doors of their traile",
+      "date": "2026-12-18",
+      "link": "https://www.freightwaves.com/news/big-rig-partners-trailer-advertising-carriers"
     },
     {
       "source": "The Loadstar",
@@ -330,13 +337,6 @@
       "desc": "Moody’s has upgraded its outlook for flatbed carrier PS Logistics to positive, supported by favorable pricing dynamics and a modest pickup in demand. ",
       "date": "2026-12-18",
       "link": "https://www.freightwaves.com/news/moodys-lifts-ps-logistics-outlook-to-positive-on-flatbed-rate-strength"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "FedEx pilots describe hydroplaning on ungrooved runway in Miami mishap",
-      "desc": "The National Transportation Safety Board’s initial report on the FedEx plane that overran the runway in Miami last month pointed to water on the runwa",
-      "date": "2026-12-18",
-      "link": "https://www.freightwaves.com/news/fedex-pilots-describe-hydroplaning-on-ungrooved-runway-in-miami-mishap"
     },
     {
       "source": "FreightWaves",
