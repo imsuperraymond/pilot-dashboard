@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
   "week": "第37周",
-  "updatedAt": "2026-12-20T00:32:34+08:00",
+  "updatedAt": "2026-12-20T02:59:37+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,6 +304,13 @@
   ],
   "intlNews": [
     {
+      "source": "FreightWaves",
+      "title": "EPA ’27 Promises Truckers Billions In Savings, But Does The Warranty Rollback Shift The Real Risk To Small Carriers?",
+      "desc": "When the Environmental Protection Agency finalized its EPA ’27 rule on Friday, the number the administration wanted in every headline was a dollar fig",
+      "date": "2026-12-19",
+      "link": "https://www.freightwaves.com/news/epa-27-promises-truckers-billions-in-savings-but-does-the-warranty-rollback-shift-the-real-risk-to-small-carriers"
+    },
+    {
       "source": "BBC中文",
       "title": "《沙丘3》中國首映禮取消，發行方就達賴喇嘛言論風波道歉",
       "desc": "首映禮取消的原因據報可能與電影服裝設計師近日的一次訪問有關。這設計師曾說，男主角在片中的一套服裝以達賴喇嘛為設計靈感。中國發行方強調，有關言論不代表片方立場，電影本身亦不涉及現實政治議題。",
@@ -337,13 +344,6 @@
       "desc": "Facing years of higher costs, a Chattanooga startup wants advertisers to put money back in carriers’ pockets by renting the back doors of their traile",
       "date": "2026-12-18",
       "link": "https://www.freightwaves.com/news/big-rig-partners-trailer-advertising-carriers"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Ocean carriers pile on rate hikes and surcharges as bookings accelerate",
-      "desc": "Container spot freight rates on the Asia-Europe trades had another week of double-digit increases, spurred by a series of mid-week price hikes by carr",
-      "date": "2026-12-18",
-      "link": "https://theloadstar.com/ocean-carriers-pile-on-rate-hikes-and-surcharges-as-bookings-accelerate/"
     }
   ],
   "tpv": [
