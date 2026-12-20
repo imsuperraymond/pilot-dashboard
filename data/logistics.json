@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
   "week": "第37周",
-  "updatedAt": "2026-12-20T19:23:06+08:00",
+  "updatedAt": "2026-12-20T21:01:13+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -305,6 +305,13 @@
   "intlNews": [
     {
       "source": "FreightWaves",
+      "title": "Borderlands Mexico: Cargo theft falls 27.6%, but violent attacks persist",
+      "desc": "Mexico is reporting significant declines in cargo truck theft, but trucking industry officials warn that increasingly violent attacks continue. The po",
+      "date": "2026-12-20",
+      "link": "https://www.freightwaves.com/news/borderlands-mexico-cargo-theft-falls-27-6-but-violent-attacks-persist"
+    },
+    {
+      "source": "FreightWaves",
       "title": "Why truckload capacity didn’t recover in 2026",
       "desc": "Carrier capacity does not appear to have recovered this past year despite increasing rates. The post Why truckload capacity didn’t recover in 2026 app",
       "date": "2026-12-20",
@@ -337,13 +344,6 @@
       "desc": "這兩家零售巨頭正投入數十億美元，以加快送貨速度。到底誰勝誰負？",
       "date": "2026-12-20",
       "link": "https://www.bbc.com/zhongwen/articles/cr4gngd440vlo/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "電影《沙丘3》中國首映禮取消",
-      "desc": "首映禮取消的原因據報可能與電影服裝設計師近日的一次訪問有關。這設計師曾說，男主角在片中的一套服裝以達賴喇嘛為設計靈感。中國發行方強調，有關言論不代表片方立場，電影本身亦不涉及現實政治議題。",
-      "date": "2026-12-20",
-      "link": "https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/trad?at_medium=RSS"
     }
   ],
   "tpv": [
