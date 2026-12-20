@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
   "week": "第37周",
-  "updatedAt": "2026-12-20T15:22:48+08:00",
+  "updatedAt": "2026-12-20T17:56:23+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -312,10 +312,10 @@
     },
     {
       "source": "BBC中文",
-      "title": "預訂假期時你的個人資料有多安全？我們請教了專家",
-      "desc": "從護照號碼到醫療資訊，預訂假期可能令我們生活中一些出乎意料的私密資料面臨外洩風險。隨著網絡攻擊日益頻繁，專家解釋如何降低風險。",
+      "title": "日本批准大幅增加防衛開支 稱面臨「強烈危機感」",
+      "desc": "該計畫稱中國是日本「最大的戰略挑戰」，引發北京指責東京威脅區域和平。",
       "date": "2026-12-20",
-      "link": "https://www.bbc.com/zhongwen/articles/cklyey56xq86o/trad?at_medium=RSS"
+      "link": "https://www.bbc.com/zhongwen/articles/c69vv88dxwj9o/trad?at_medium=RSS"
     },
     {
       "source": "BBC中文",
@@ -323,6 +323,13 @@
       "desc": "前總理內塔尼亞胡（Benjamin Netanyahu）呼籲示威後，數以千計民眾走上特拉維夫（Tel Aviv）街頭。",
       "date": "2026-12-20",
       "link": "https://www.bbc.com/zhongwen/articles/c8r4g445ypn6o/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "美國擴大出口管制清單 台灣實體罕見入列",
+      "desc": "美國商務部週五（12月18日）宣佈，在其出口管制清單上新增47個企業及個人，多個台灣實體罕見入列。",
+      "date": "2026-12-20",
+      "link": "https://www.bbc.com/zhongwen/articles/c6pw4wwpz2e1o/trad?at_medium=RSS"
     },
     {
       "source": "BBC中文",
@@ -337,13 +344,6 @@
       "desc": "首映禮取消的原因據報可能與電影服裝設計師近日的一次訪問有關。這設計師曾說，男主角在片中的一套服裝以達賴喇嘛為設計靈感。中國發行方強調，有關言論不代表片方立場，電影本身亦不涉及現實政治議題。",
       "date": "2026-12-20",
       "link": "https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/trad?at_medium=RSS"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "EPA ’27 Promises Truckers Billions In Savings, But Does The Warranty Rollback Shift The Real Risk To Small Carriers?",
-      "desc": "When the Environmental Protection Agency finalized its EPA ’27 rule on Friday, the number the administration wanted in every headline was a dollar fig",
-      "date": "2026-12-19",
-      "link": "https://www.freightwaves.com/news/epa-27-promises-truckers-billions-in-savings-but-does-the-warranty-rollback-shift-the-real-risk-to-small-carriers"
     }
   ],
   "tpv": [
