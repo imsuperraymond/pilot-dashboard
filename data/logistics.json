@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
   "week": "第37周",
-  "updatedAt": "2026-12-20T11:37:30+08:00",
+  "updatedAt": "2026-12-20T14:43:18+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -319,10 +319,24 @@
     },
     {
       "source": "BBC中文",
+      "title": "以色列反政府示威演變成暴力衝突 數十人受傷",
+      "desc": "前總理內塔尼亞胡（Benjamin Netanyahu）呼籲示威後，數以千計民眾走上特拉維夫（Tel Aviv）街頭。",
+      "date": "2026-12-20",
+      "link": "https://www.bbc.com/zhongwen/articles/c8r4g445ypn6o/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
       "title": "亞馬遜對決沃爾瑪：一場送貨速度的競賽",
       "desc": "這兩家零售巨頭正投入數十億美元，以加快送貨速度。到底誰勝誰負？",
       "date": "2026-12-20",
       "link": "https://www.bbc.com/zhongwen/articles/cr4gngd440vlo/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "電影《沙丘3》中國首映禮取消",
+      "desc": "首映禮取消的原因據報可能與電影服裝設計師近日的一次訪問有關。這設計師曾說，男主角在片中的一套服裝以達賴喇嘛為設計靈感。中國發行方強調，有關言論不代表片方立場，電影本身亦不涉及現實政治議題。",
+      "date": "2026-12-20",
+      "link": "https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/trad?at_medium=RSS"
     },
     {
       "source": "FreightWaves",
@@ -330,20 +344,6 @@
       "desc": "When the Environmental Protection Agency finalized its EPA ’27 rule on Friday, the number the administration wanted in every headline was a dollar fig",
       "date": "2026-12-19",
       "link": "https://www.freightwaves.com/news/epa-27-promises-truckers-billions-in-savings-but-does-the-warranty-rollback-shift-the-real-risk-to-small-carriers"
-    },
-    {
-      "source": "BBC中文",
-      "title": "梁傑財紐約舉殯，數百人出席悼念",
-      "desc": "「我們今天站在這裏，不是因為仇恨，而是因為愛。」梁傑財的表弟向出席追悼會的民眾說。在場人士包括移民，以及許多與梁傑財素未謀面的人。",
-      "date": "2026-12-19",
-      "link": "https://www.bbc.com/zhongwen/articles/cq62p2533lw4o/trad?at_medium=RSS"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Support statements withdrawn in $85B Union Pacific-Norfolk Southern merger after STB review",
-      "desc": "Union Pacific and Norfolk Southern are withdrawing three statements of support for their rail merger after an STB review. The post Support statements ",
-      "date": "2026-12-18",
-      "link": "https://www.freightwaves.com/news/support-statements-withdrawn-in-85b-union-pacific-norfolk-southern-merger-after-stb-review"
     }
   ],
   "tpv": [
