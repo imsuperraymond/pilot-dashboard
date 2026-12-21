@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
   "week": "第37周",
-  "updatedAt": "2026-12-22T02:29:16+08:00",
+  "updatedAt": "2026-12-22T04:49:33+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -305,10 +305,17 @@
   "intlNews": [
     {
       "source": "FreightWaves",
-      "title": "Trade court extends IEEPA tariff refunds to importers who never sued, opening door to $30 billion",
-      "desc": "A federal trade judge has ordered Customs to refund as much as $30 billion in illegally collected IEEPA tariffs to importers that never filed their ow",
+      "title": "Freightos 2027 forecast: Ocean rates likely to ease as overcapacity looms, air cargo holds steady",
+      "desc": "Freightos expects ocean rates to trend lower in 2027 as new capacity arrives, while air cargo prices should stay near 2026 levels The post Freightos 2",
       "date": "2026-12-21",
-      "link": "https://www.freightwaves.com/news/trade-court-extends-ieepa-tariff-refunds-to-importers-who-never-sued-opening-door-to-30-billion"
+      "link": "https://www.freightwaves.com/news/freightos-2027-forecast-ocean-rates-likely-to-ease-as-overcapacity-looms-air-cargo-holds-steady"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "Four Times the Swing: What a Decade of Diesel and CNG Prices Means for Class 7 and 8 Fleets",
+      "desc": "Diesel hit a record $6.53 a gallon in September 2026, while CNG prices rose just 2% between January and July. This white paper analyzes a decade of De",
+      "date": "2026-12-21",
+      "link": "https://www.freightwaves.com/news/four-times-the-swing-what-a-decade-of-diesel-and-cng-prices-means-for-class-7-and-8-fleets"
     },
     {
       "source": "The Loadstar",
@@ -318,32 +325,25 @@
       "link": "https://theloadstar.com/union-pacifics-transcontinental-railroad-is-being-picked-apart-before-it-exists/"
     },
     {
-      "source": "FreightWaves",
-      "title": "$110.6 million in cargo thefts and what two cases reveal about carrier vetting",
-      "desc": "Some cargo theft victims know their freight disappeared and still can’t explain how. Scott Cornell describes how trained warehouse crews have spotted ",
-      "date": "2026-12-21",
-      "link": "https://www.freightwaves.com/news/110-6-million-in-cargo-thefts-and-what-two-cases-reveal-about-carrier-vetting"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "UniUni on brink of full US shutdown, Christmas parcel deliveries stranded",
-      "desc": "Startup parcel carrier UniUni is on the verge of shutting down its U.S. operations after deciding to no longer accept new shipments and retail custome",
-      "date": "2026-12-21",
-      "link": "https://www.freightwaves.com/news/uniuni-on-brink-of-full-us-shutdown-christmas-parcel-deliveries-stranded"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "STB orders Union Pacific to complete probe into CEO’s retaliation threats",
-      "desc": "The STB orders Union Pacific to complete an inquiry into its CEO’s threat to retaliate against some shippers. The post STB orders Union Pacific to com",
-      "date": "2026-12-21",
-      "link": "https://www.freightwaves.com/news/stb-orders-union-pacific-to-complete-probe-into-ceos-retaliation-threats"
-    },
-    {
       "source": "The Loadstar",
       "title": "OceanX: The Zombie Apocalypse has begun – season’s greetings to you too!",
       "desc": "Last week was interesting – the “Zombie Apocalypse“ might have started. (While private equity’s “Zombie Crisis is coming for cyber security“. Never mi",
       "date": "2026-12-21",
       "link": "https://theloadstar.com/oceanx-the-zombie-apocalypse-has-begun-seasons-greetings-to-you-too/"
+    },
+    {
+      "source": "The Loadstar",
+      "title": "Cosco to boost its car-carrier fleet to meet China car export boom",
+      "desc": "Cosco Shipping Specialised Carriers has ordered nine 11,000 ceu car-carriers, part of a planned 20-vessel order involving BYD and SAIC Anji Logistics.",
+      "date": "2026-12-21",
+      "link": "https://theloadstar.com/cosco-to-boost-its-car-carrier-fleet-to-meet-china-car-export-boom/"
+    },
+    {
+      "source": "The Loadstar",
+      "title": "Setback for UP-NS rail merger as support statements are withdrawn",
+      "desc": "Union Pacific’s proposed merger with Norfolk Southern hit another bump in the road this week, the railroad having to withdraw 12 statements of support",
+      "date": "2026-12-21",
+      "link": "https://theloadstar.com/setback-for-up-ns-rail-merger-as-support-statements-are-withdrawn/"
     }
   ],
   "tpv": [
