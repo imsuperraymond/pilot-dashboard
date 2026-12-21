@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
   "week": "第37周",
-  "updatedAt": "2026-12-22T00:34:54+08:00",
+  "updatedAt": "2026-12-22T02:29:16+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -311,6 +311,13 @@
       "link": "https://www.freightwaves.com/news/trade-court-extends-ieepa-tariff-refunds-to-importers-who-never-sued-opening-door-to-30-billion"
     },
     {
+      "source": "The Loadstar",
+      "title": "Union Pacific’s transcontinental railroad is being picked apart before it exists",
+      "desc": "A dozen withdrawn letters of support are the least of Union Pacific’s problems. The real battle – over 54 applications that could decide who gets to r",
+      "date": "2026-12-21",
+      "link": "https://theloadstar.com/union-pacifics-transcontinental-railroad-is-being-picked-apart-before-it-exists/"
+    },
+    {
       "source": "FreightWaves",
       "title": "$110.6 million in cargo thefts and what two cases reveal about carrier vetting",
       "desc": "Some cargo theft victims know their freight disappeared and still can’t explain how. Scott Cornell describes how trained warehouse crews have spotted ",
@@ -337,13 +344,6 @@
       "desc": "Last week was interesting – the “Zombie Apocalypse“ might have started. (While private equity’s “Zombie Crisis is coming for cyber security“. Never mi",
       "date": "2026-12-21",
       "link": "https://theloadstar.com/oceanx-the-zombie-apocalypse-has-begun-seasons-greetings-to-you-too/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Cosco to boost its car-carrier fleet to meet China car export boom",
-      "desc": "Cosco Shipping Specialised Carriers has ordered nine 11,000 ceu car-carriers, part of a planned 20-vessel order involving BYD and SAIC Anji Logistics.",
-      "date": "2026-12-21",
-      "link": "https://theloadstar.com/cosco-to-boost-its-car-carrier-fleet-to-meet-china-car-export-boom/"
     }
   ],
   "tpv": [
