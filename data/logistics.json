@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
   "week": "第37周",
-  "updatedAt": "2026-12-21T16:06:04+08:00",
+  "updatedAt": "2026-12-21T19:32:35+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,6 +304,34 @@
   ],
   "intlNews": [
     {
+      "source": "The Loadstar",
+      "title": "CH Robinson Global Forwarding picks the A(I) team – sources",
+      "desc": "Last Friday (18 December), CH Robinson lodged a SEC filing* in which it disclosed more about performance bonuses for its key leaders: (*Slightly edite",
+      "date": "2026-12-21",
+      "link": "https://theloadstar.com/ch-robinson-global-forwarding-picks-the-ai-team-sources/"
+    },
+    {
+      "source": "The Loadstar",
+      "title": "Canada’s UniUni: the trouble with yesterday’s parcels",
+      "desc": "When UniUni suspended US pickups, one 3PL had to authorize last-mile delivery carrier GOFO to deliver parcels GOFO already had. In October 2025, I war",
+      "date": "2026-12-21",
+      "link": "https://theloadstar.com/canadas-uniuni-the-trouble-with-yesterdays-parcels/"
+    },
+    {
+      "source": "BBC中文",
+      "title": "中國為大學建立「官方翻牆」通道 允許訪問谷歌等網站",
+      "desc": "包括東南大學、南京航空航天大學在內的大學在本月發佈通知，稱學校正式向全校師生開放「國際學術資源訪問通道」，允許學生合規訪問一系列白名單上的網站。",
+      "date": "2026-12-21",
+      "link": "https://www.bbc.com/zhongwen/articles/cw3dd9z94m2xo/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "新疆報告三例MERS 一人死亡 我們都知道甚麼",
+      "desc": "聯合國世界衛生組織（WHO）確認中國報告三例發生在新疆烏魯木齊的中東呼吸綜合徵（MERS）確診病例，其中一人死亡。",
+      "date": "2026-12-21",
+      "link": "https://www.bbc.com/zhongwen/articles/c6gmm7lgzjlwo/trad?at_medium=RSS"
+    },
+    {
       "source": "BBC中文",
       "title": "在人工智能時代，還能公平地評核學生嗎？",
       "desc": "隨着生成式人工智能在撰寫文章和完成作業方面的能力愈來愈強，大學不得不重新思考如何評核學生。",
@@ -316,34 +344,6 @@
       "desc": "專家告訴BBC，金正恩翻新住所的時間和方式「不尋常」。",
       "date": "2026-12-21",
       "link": "https://www.bbc.com/zhongwen/articles/crz99w1e0qpgo/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "我讓AI替我打電話，發現了什麼？",
-      "desc": "數以百萬計的AI機械人正在代替人類打電話，但背後潛藏風險。",
-      "date": "2026-12-21",
-      "link": "https://www.bbc.com/zhongwen/articles/c6m223ykzmn7o/trad?at_medium=RSS"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Borderlands Mexico: Cargo theft falls 27.6%, but violent attacks persist",
-      "desc": "Mexico is reporting significant declines in cargo truck theft, but trucking industry officials warn that increasingly violent attacks continue. The po",
-      "date": "2026-12-20",
-      "link": "https://www.freightwaves.com/news/borderlands-mexico-cargo-theft-falls-27-6-but-violent-attacks-persist"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Why truckload capacity didn’t recover in 2026",
-      "desc": "Carrier capacity does not appear to have recovered this past year despite increasing rates. The post Why truckload capacity didn’t recover in 2026 app",
-      "date": "2026-12-20",
-      "link": "https://www.freightwaves.com/news/why-truckload-capacity-didnt-recover-in-2026"
-    },
-    {
-      "source": "BBC中文",
-      "title": "日本批准大幅增加防衛開支 稱面臨「強烈危機感」",
-      "desc": "該計畫稱中國是日本「最大的戰略挑戰」，引發北京指責東京威脅區域和平。",
-      "date": "2026-12-20",
-      "link": "https://www.bbc.com/zhongwen/articles/c69vv88dxwj9o/trad?at_medium=RSS"
     }
   ],
   "tpv": [
