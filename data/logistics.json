@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
   "week": "第37周",
-  "updatedAt": "2026-12-22T04:49:33+08:00",
+  "updatedAt": "2026-12-22T06:21:38+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -305,6 +305,13 @@
   "intlNews": [
     {
       "source": "FreightWaves",
+      "title": "Tow crew spots package after Illinois truck crash, leading police to 110 pounds of suspected drugs",
+      "desc": "A tractor-trailer hauling freight from California struck a railroad bridge in Illinois. Police recovered 50 packages totaling about 110 pounds of susp",
+      "date": "2026-12-21",
+      "link": "https://www.freightwaves.com/news/tow-crew-spots-package-after-illinois-truck-crash-leading-police-to-110-pounds-of-suspected-drugs"
+    },
+    {
+      "source": "FreightWaves",
       "title": "Freightos 2027 forecast: Ocean rates likely to ease as overcapacity looms, air cargo holds steady",
       "desc": "Freightos expects ocean rates to trend lower in 2027 as new capacity arrives, while air cargo prices should stay near 2026 levels The post Freightos 2",
       "date": "2026-12-21",
@@ -337,13 +344,6 @@
       "desc": "Cosco Shipping Specialised Carriers has ordered nine 11,000 ceu car-carriers, part of a planned 20-vessel order involving BYD and SAIC Anji Logistics.",
       "date": "2026-12-21",
       "link": "https://theloadstar.com/cosco-to-boost-its-car-carrier-fleet-to-meet-china-car-export-boom/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Setback for UP-NS rail merger as support statements are withdrawn",
-      "desc": "Union Pacific’s proposed merger with Norfolk Southern hit another bump in the road this week, the railroad having to withdraw 12 statements of support",
-      "date": "2026-12-21",
-      "link": "https://theloadstar.com/setback-for-up-ns-rail-merger-as-support-statements-are-withdrawn/"
     }
   ],
   "tpv": [
