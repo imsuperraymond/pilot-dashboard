@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
   "week": "第37周",
-  "updatedAt": "2026-12-21T03:35:43+08:00",
+  "updatedAt": "2026-12-21T11:54:43+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,6 +304,13 @@
   ],
   "intlNews": [
     {
+      "source": "BBC中文",
+      "title": "我讓AI替我打電話，發現了什麼？",
+      "desc": "數以百萬計的AI機械人正在代替人類打電話，但背後潛藏風險。",
+      "date": "2026-12-21",
+      "link": "https://www.bbc.com/zhongwen/articles/c6m223ykzmn7o/trad?at_medium=RSS"
+    },
+    {
       "source": "FreightWaves",
       "title": "Borderlands Mexico: Cargo theft falls 27.6%, but violent attacks persist",
       "desc": "Mexico is reporting significant declines in cargo truck theft, but trucking industry officials warn that increasingly violent attacks continue. The po",
@@ -337,13 +344,6 @@
       "desc": "美國商務部週五（12月18日）宣佈，在其出口管制清單上新增47個企業及個人，多個台灣實體罕見入列。",
       "date": "2026-12-20",
       "link": "https://www.bbc.com/zhongwen/articles/c6pw4wwpz2e1o/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "亞馬遜對決沃爾瑪：一場送貨速度的競賽",
-      "desc": "這兩家零售巨頭正投入數十億美元，以加快送貨速度。到底誰勝誰負？",
-      "date": "2026-12-20",
-      "link": "https://www.bbc.com/zhongwen/articles/cr4gngd440vlo/trad?at_medium=RSS"
     }
   ],
   "tpv": [
