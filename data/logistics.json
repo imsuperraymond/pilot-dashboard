@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "week": "第37周",
-  "updatedAt": "2026-12-21T21:49:01+08:00",
+  "updatedAt": "2026-12-22T00:34:54+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,6 +304,34 @@
   ],
   "intlNews": [
     {
+      "source": "FreightWaves",
+      "title": "Trade court extends IEEPA tariff refunds to importers who never sued, opening door to $30 billion",
+      "desc": "A federal trade judge has ordered Customs to refund as much as $30 billion in illegally collected IEEPA tariffs to importers that never filed their ow",
+      "date": "2026-12-21",
+      "link": "https://www.freightwaves.com/news/trade-court-extends-ieepa-tariff-refunds-to-importers-who-never-sued-opening-door-to-30-billion"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "$110.6 million in cargo thefts and what two cases reveal about carrier vetting",
+      "desc": "Some cargo theft victims know their freight disappeared and still can’t explain how. Scott Cornell describes how trained warehouse crews have spotted ",
+      "date": "2026-12-21",
+      "link": "https://www.freightwaves.com/news/110-6-million-in-cargo-thefts-and-what-two-cases-reveal-about-carrier-vetting"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "UniUni on brink of full US shutdown, Christmas parcel deliveries stranded",
+      "desc": "Startup parcel carrier UniUni is on the verge of shutting down its U.S. operations after deciding to no longer accept new shipments and retail custome",
+      "date": "2026-12-21",
+      "link": "https://www.freightwaves.com/news/uniuni-on-brink-of-full-us-shutdown-christmas-parcel-deliveries-stranded"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "STB orders Union Pacific to complete probe into CEO’s retaliation threats",
+      "desc": "The STB orders Union Pacific to complete an inquiry into its CEO’s threat to retaliate against some shippers. The post STB orders Union Pacific to com",
+      "date": "2026-12-21",
+      "link": "https://www.freightwaves.com/news/stb-orders-union-pacific-to-complete-probe-into-ceos-retaliation-threats"
+    },
+    {
       "source": "The Loadstar",
       "title": "OceanX: The Zombie Apocalypse has begun – season’s greetings to you too!",
       "desc": "Last week was interesting – the “Zombie Apocalypse“ might have started. (While private equity’s “Zombie Crisis is coming for cyber security“. Never mi",
@@ -316,34 +344,6 @@
       "desc": "Cosco Shipping Specialised Carriers has ordered nine 11,000 ceu car-carriers, part of a planned 20-vessel order involving BYD and SAIC Anji Logistics.",
       "date": "2026-12-21",
       "link": "https://theloadstar.com/cosco-to-boost-its-car-carrier-fleet-to-meet-china-car-export-boom/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Setback for UP-NS rail merger as support statements are withdrawn",
-      "desc": "Union Pacific’s proposed merger with Norfolk Southern hit another bump in the road this week, the railroad having to withdraw 12 statements of support",
-      "date": "2026-12-21",
-      "link": "https://theloadstar.com/setback-for-up-ns-rail-merger-as-support-statements-are-withdrawn/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Cargo theft alert to shippers over double-whammy holiday weekends",
-      "desc": "US shippers are being warned of a heightened risk of cargo theft over the festive period, with two consecutive long holiday weekends giving criminals ",
-      "date": "2026-12-21",
-      "link": "https://theloadstar.com/cargo-theft-alert-to-shippers-over-double-whammy-holiday-weekends/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "After Forto: did venture capital get freight forwarding wrong?",
-      "desc": "Part two of a Loadstar investigation into the economics of digital freight forwarding. Would Forto have survived had it been an American company? The ",
-      "date": "2026-12-21",
-      "link": "https://theloadstar.com/after-forto-did-venture-capital-get-freight-forwarding-wrong/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Extended box ship charters show carrier confidence for 2027",
-      "desc": "A strong container vessel charter market, with time-periods and hire rates still highly elevated, is expected to disappoint shippers and freight forwa",
-      "date": "2026-12-21",
-      "link": "https://theloadstar.com/extended-box-ship-charters-show-carrier-confidence-for-2027/"
     }
   ],
   "tpv": [
