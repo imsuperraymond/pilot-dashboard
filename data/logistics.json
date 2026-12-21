@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
   "week": "第37周",
-  "updatedAt": "2026-12-21T11:54:43+08:00",
+  "updatedAt": "2026-12-21T15:28:28+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -305,6 +305,20 @@
   "intlNews": [
     {
       "source": "BBC中文",
+      "title": "在人工智能時代，還能公平地評核學生嗎？",
+      "desc": "隨着生成式人工智能在撰寫文章和完成作業方面的能力愈來愈強，大學不得不重新思考如何評核學生。",
+      "date": "2026-12-21",
+      "link": "https://www.bbc.com/zhongwen/articles/c6744j0029n3o/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "朝鮮領導人金正恩翻新住所意味了什麼？",
+      "desc": "專家告訴BBC，金正恩翻新住所的時間和方式「不尋常」。",
+      "date": "2026-12-21",
+      "link": "https://www.bbc.com/zhongwen/articles/crz99w1e0qpgo/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
       "title": "我讓AI替我打電話，發現了什麼？",
       "desc": "數以百萬計的AI機械人正在代替人類打電話，但背後潛藏風險。",
       "date": "2026-12-21",
@@ -330,20 +344,6 @@
       "desc": "該計畫稱中國是日本「最大的戰略挑戰」，引發北京指責東京威脅區域和平。",
       "date": "2026-12-20",
       "link": "https://www.bbc.com/zhongwen/articles/c69vv88dxwj9o/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "以色列反政府示威演變成暴力衝突 數十人受傷",
-      "desc": "前總理內塔尼亞胡（Benjamin Netanyahu）呼籲示威後，數以千計民眾走上特拉維夫（Tel Aviv）街頭。",
-      "date": "2026-12-20",
-      "link": "https://www.bbc.com/zhongwen/articles/c8r4g445ypn6o/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "美國擴大出口管制清單 台灣實體罕見入列",
-      "desc": "美國商務部週五（12月18日）宣佈，在其出口管制清單上新增47個企業及個人，多個台灣實體罕見入列。",
-      "date": "2026-12-20",
-      "link": "https://www.bbc.com/zhongwen/articles/c6pw4wwpz2e1o/trad?at_medium=RSS"
     }
   ],
   "tpv": [
