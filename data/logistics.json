@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
   "week": "第37周",
-  "updatedAt": "2026-12-23T00:24:27+08:00",
+  "updatedAt": "2026-12-23T02:46:43+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -319,17 +319,17 @@
     },
     {
       "source": "FreightWaves",
-      "title": "FRA finalizes crew rule targeting Mexico border rail delays, cargo theft",
-      "desc": "A new U.S. crew rule aims to ease rail congestion and cargo thefts at the border with Mexico. The post FRA finalizes crew rule targeting Mexico border",
-      "date": "2026-12-22",
-      "link": "https://www.freightwaves.com/news/fra-finalizes-crew-rule-targeting-mexico-border-rail-delays-cargo-theft"
-    },
-    {
-      "source": "FreightWaves",
       "title": "The Year In Freight, Told Through The Stories You Couldn’t Stop Reading",
       "desc": "If you want to understand what actually happened in freight in 2026, the rate charts will not tell you, because the numbers that moved markets were no",
       "date": "2026-12-22",
       "link": "https://www.freightwaves.com/news/the-year-in-freight-told-through-the-stories-you-couldnt-stop-reading"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "Wave of Russian attacks on Black Sea cargo ships escalate trade crisis",
+      "desc": "Strikes on shipping near NATO waters are squeezing a vital grain corridor and pushing up costs. The post Wave of Russian attacks on Black Sea cargo sh",
+      "date": "2026-12-22",
+      "link": "https://www.freightwaves.com/news/wave-of-russian-attacks-on-black-sea-cargo-ships-escalate-trade-crisis"
     },
     {
       "source": "The Loadstar",
