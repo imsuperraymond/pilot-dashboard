@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
   "week": "第37周",
-  "updatedAt": "2026-12-22T16:12:31+08:00",
+  "updatedAt": "2026-12-22T19:01:03+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -319,6 +319,13 @@
     },
     {
       "source": "BBC中文",
+      "title": "BBC數據分析：霍爾木茲海峽船舶襲擊密度再創新高",
+      "desc": "據報在12月14日至20日期間，有13艘船隻在霍爾木茲海峽及波斯灣北部遇襲，其中大部分是運油輪。",
+      "date": "2026-12-22",
+      "link": "https://www.bbc.com/zhongwen/articles/cx7vv6djz2y7o/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
       "title": "日本男子虐殺55隻倉鼠拍攝「粉碎影片」被判監禁",
       "desc": "該名36歲學校僱員被控在一處酒店房間內，與兩名女子合謀殺害該55隻倉鼠。",
       "date": "2026-12-22",
@@ -337,13 +344,6 @@
       "desc": "從保持標籤完好無損，到避免落入網上騙徒的陷阱，專家分享他們的建議。",
       "date": "2026-12-22",
       "link": "https://www.bbc.com/zhongwen/articles/ck799wyr2r5qo/trad?at_medium=RSS"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Tow crew spots package after Illinois truck crash, leading police to 110 pounds of suspected drugs",
-      "desc": "A tractor-trailer hauling freight from California struck a railroad bridge in Illinois. Police recovered 50 packages totaling about 110 pounds of susp",
-      "date": "2026-12-21",
-      "link": "https://www.freightwaves.com/news/tow-crew-spots-package-after-illinois-truck-crash-leading-police-to-110-pounds-of-suspected-drugs"
     }
   ],
   "tpv": [
