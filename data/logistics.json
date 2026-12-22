@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
   "week": "第37周",
-  "updatedAt": "2026-12-23T02:46:43+08:00",
+  "updatedAt": "2026-12-23T04:40:45+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,13 +304,6 @@
   ],
   "intlNews": [
     {
-      "source": "FreightWaves",
-      "title": "Highway Hustlin’ Christmas Party Brings More Than 250 Trucking Professionals Together in Villa Rica",
-      "desc": "More than 250 truck drivers, dispatchers, owner-operators, fleet owners and transportation entrepreneurs gathered at Peach State Truck Centers in Vill",
-      "date": "2026-12-22",
-      "link": "https://www.freightwaves.com/news/highway-hustlin-christmas-party-brings-more-than-250-trucking-professionals-together-in-villa-rica"
-    },
-    {
       "source": "The Loadstar",
       "title": "EXCLUSIVE: Swissport absorbs global cargo chief role as Steven Polmans exits",
       "desc": "Swissport is to integrate the responsibilities of its global cargo chief into its existing management structure, following the resignation of Steven P",
@@ -319,10 +312,10 @@
     },
     {
       "source": "FreightWaves",
-      "title": "The Year In Freight, Told Through The Stories You Couldn’t Stop Reading",
-      "desc": "If you want to understand what actually happened in freight in 2026, the rate charts will not tell you, because the numbers that moved markets were no",
+      "title": "ONE eyes net-zero CO2 with first 13,000 TEU methanol-ready container vessel",
+      "desc": "Ocean Network Express named One Green in Shanghai, the first methanol dual-fuel ship in its owned fleet. The post ONE eyes net-zero CO2 with first 13,",
       "date": "2026-12-22",
-      "link": "https://www.freightwaves.com/news/the-year-in-freight-told-through-the-stories-you-couldnt-stop-reading"
+      "link": "https://www.freightwaves.com/news/one-eyes-net-zero-co2-with-first-13000-teu-methanol-ready-container-vessel"
     },
     {
       "source": "FreightWaves",
@@ -344,6 +337,13 @@
       "desc": "Maersk has introduced a steep surcharge ladder that could see charges hit €1,400 for 40ft boxes travelling along the Rhine, warning that low water lev",
       "date": "2026-12-22",
       "link": "https://theloadstar.com/concern-grows-that-low-water-on-the-rhine-is-making-barges-unviable/"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "Texas port sets November container record as imports surge 28%",
+      "desc": "Port Houston handled a November-record 79,407 TEUs, up 13% year over year. The post Texas port sets November container record as imports surge 28% app",
+      "date": "2026-12-22",
+      "link": "https://www.freightwaves.com/news/texas-port-sets-november-container-record-as-imports-surge-28"
     }
   ],
   "tpv": [
