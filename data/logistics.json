@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "week": "第37周",
-  "updatedAt": "2026-12-22T22:46:08+08:00",
+  "updatedAt": "2026-12-23T00:24:27+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -325,6 +325,13 @@
       "link": "https://www.freightwaves.com/news/fra-finalizes-crew-rule-targeting-mexico-border-rail-delays-cargo-theft"
     },
     {
+      "source": "FreightWaves",
+      "title": "The Year In Freight, Told Through The Stories You Couldn’t Stop Reading",
+      "desc": "If you want to understand what actually happened in freight in 2026, the rate charts will not tell you, because the numbers that moved markets were no",
+      "date": "2026-12-22",
+      "link": "https://www.freightwaves.com/news/the-year-in-freight-told-through-the-stories-you-couldnt-stop-reading"
+    },
+    {
       "source": "The Loadstar",
       "title": "Chinese EVs and car part exports will buck off-peak Asia-Europe trend",
       "desc": "Cosco expects electric vehicles and car components to buck the usual off-season trend in Asia-Europe shipping, as the shortage of car-carriers and dem",
@@ -337,13 +344,6 @@
       "desc": "Maersk has introduced a steep surcharge ladder that could see charges hit €1,400 for 40ft boxes travelling along the Rhine, warning that low water lev",
       "date": "2026-12-22",
       "link": "https://theloadstar.com/concern-grows-that-low-water-on-the-rhine-is-making-barges-unviable/"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "US Postal Service reports 15.6% revenue growth to start fiscal year",
-      "desc": "The U.S. Postal Service is off to a strong financial and operational start compared to previous fiscal years, helped by strong package business. The p",
-      "date": "2026-12-22",
-      "link": "https://www.freightwaves.com/news/us-postal-service-reports-15-6-revenue-growth-to-start-fiscal-year"
     }
   ],
   "tpv": [
