@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
   "week": "第37周",
-  "updatedAt": "2026-12-22T21:11:09+08:00",
+  "updatedAt": "2026-12-22T22:46:08+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,6 +304,27 @@
   ],
   "intlNews": [
     {
+      "source": "FreightWaves",
+      "title": "Highway Hustlin’ Christmas Party Brings More Than 250 Trucking Professionals Together in Villa Rica",
+      "desc": "More than 250 truck drivers, dispatchers, owner-operators, fleet owners and transportation entrepreneurs gathered at Peach State Truck Centers in Vill",
+      "date": "2026-12-22",
+      "link": "https://www.freightwaves.com/news/highway-hustlin-christmas-party-brings-more-than-250-trucking-professionals-together-in-villa-rica"
+    },
+    {
+      "source": "The Loadstar",
+      "title": "EXCLUSIVE: Swissport absorbs global cargo chief role as Steven Polmans exits",
+      "desc": "Swissport is to integrate the responsibilities of its global cargo chief into its existing management structure, following the resignation of Steven P",
+      "date": "2026-12-22",
+      "link": "https://theloadstar.com/swissport-absorbs-global-cargo-chief-role-as-steven-polmans-quits/"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "FRA finalizes crew rule targeting Mexico border rail delays, cargo theft",
+      "desc": "A new U.S. crew rule aims to ease rail congestion and cargo thefts at the border with Mexico. The post FRA finalizes crew rule targeting Mexico border",
+      "date": "2026-12-22",
+      "link": "https://www.freightwaves.com/news/fra-finalizes-crew-rule-targeting-mexico-border-rail-delays-cargo-theft"
+    },
+    {
       "source": "The Loadstar",
       "title": "Chinese EVs and car part exports will buck off-peak Asia-Europe trend",
       "desc": "Cosco expects electric vehicles and car components to buck the usual off-season trend in Asia-Europe shipping, as the shortage of car-carriers and dem",
@@ -318,32 +339,11 @@
       "link": "https://theloadstar.com/concern-grows-that-low-water-on-the-rhine-is-making-barges-unviable/"
     },
     {
-      "source": "The Loadstar",
-      "title": "Swissport global cargo chief Steven Polmans exits at year-end",
-      "desc": "Swissport’s global head of cargo, Steven Polmans, is leaving the ground and cargo handling giant at the end of the year, after little more than a year",
+      "source": "FreightWaves",
+      "title": "US Postal Service reports 15.6% revenue growth to start fiscal year",
+      "desc": "The U.S. Postal Service is off to a strong financial and operational start compared to previous fiscal years, helped by strong package business. The p",
       "date": "2026-12-22",
-      "link": "https://theloadstar.com/swissport-global-cargo-chief-steven-polmans-exits-at-year-end/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Freighter spending spree could squeeze out smaller forwarders",
-      "desc": "Smaller freight forwarders could find themselves increasingly squeezed out of the main-deck market as the integrators and major forwarders race to sec",
-      "date": "2026-12-22",
-      "link": "https://theloadstar.com/freighter-spending-spree-could-squeeze-out-smaller-forwarders/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "China exporting cheaper goods to the US as more tariffs loom",
-      "desc": "Washington’s introduction of new trade measures against Beijing has resulted in a substantive downward shift in the value of goods from China since Ap",
-      "date": "2026-12-22",
-      "link": "https://theloadstar.com/china-exporting-cheaper-goods-to-the-us-as-more-tariffs-loom/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Season’s greetings: For whom the T&L bell tolls",
-      "desc": "A few days ago I was reminded the hard way – once again, if that were needed – that death comes unannounced. Pain and sorrow, grieving, the real meani",
-      "date": "2026-12-22",
-      "link": "https://theloadstar.com/seasons-greetings-for-whom-the-tl-bell-tolls/"
+      "link": "https://www.freightwaves.com/news/us-postal-service-reports-15-6-revenue-growth-to-start-fiscal-year"
     }
   ],
   "tpv": [
