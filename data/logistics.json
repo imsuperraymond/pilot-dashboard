@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "week": "第37周",
-  "updatedAt": "2026-12-23T22:37:47+08:00",
+  "updatedAt": "2026-12-24T00:11:36+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,11 +304,32 @@
   ],
   "intlNews": [
     {
+      "source": "FreightWaves",
+      "title": "Carriers Are Pulling Trucks Away From Los Angeles, and Shippers Moving Freight East Are Paying for It",
+      "desc": "Carriers in Los Angeles are turning down contracted van freight at a much higher rate than they were a year ago, and the timing of the pickup in the f",
+      "date": "2026-12-23",
+      "link": "https://www.freightwaves.com/news/carriers-are-pulling-trucks-away-from-los-angeles-and-shippers-moving-freight-east-are-paying-for-it"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "Demand and tariff fears push Asia-US ocean container spot rates up 3% to $6,811",
+      "desc": "Container rates rose on every major Asia lane this week as tariff and trade-truce worries add to pre-holiday demand. The post Demand and tariff fears ",
+      "date": "2026-12-23",
+      "link": "https://www.freightwaves.com/news/demand-and-tariff-fears-push-asia-us-ocean-container-spot-rates-up-3-to-6811"
+    },
+    {
       "source": "The Loadstar",
       "title": "Asian port congestion restricts capacity released by Suez transit returns",
       "desc": "Port congestion and strong seasonal cargo demand are playing their part in masking what appears to be a growing imbalance between containership supply",
       "date": "2026-12-23",
       "link": "https://theloadstar.com/asian-port-congestion-restricts-capacity-released-by-suez-transit-returns/"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "Hub Group stock sinks 20% as auditor EY exits amid accounting turmoil",
+      "desc": "Shares of Hub Group dropped 20% in early Wednesday trading—extending their decline to 67% since the company disclosed an accounting error in February—",
+      "date": "2026-12-23",
+      "link": "https://www.freightwaves.com/news/hub-group-stock-sinks-20-as-auditor-ey-exits-amid-accounting-turmoil"
     },
     {
       "source": "The Loadstar",
@@ -323,27 +344,6 @@
       "desc": "Smaller logistics firms need better access to freight intelligence, with government-developed systems aimed at improving supply chain visibility at ri",
       "date": "2026-12-23",
       "link": "https://theloadstar.com/logistics-smes-facing-an-information-gap-in-freight-intelligence/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "After Forto: has AI changed the economics of freight technology?",
-      "desc": "The new generation of AI freight technology start-ups appears to have learnt one important lesson from the demise of Forto: selling technology to frei",
-      "date": "2026-12-23",
-      "link": "https://theloadstar.com/after-forto-has-ai-changed-the-economics-of-freight-technology/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Ocean carrier schedule reliability at its worst since Covid",
-      "desc": "Ocean carriers are ending the year with their schedule reliability languishing at levels not seen since the pandemic, with even the industry’s best pe",
-      "date": "2026-12-23",
-      "link": "https://theloadstar.com/ocean-carrier-schedule-reliability-at-its-worst-since-covid/"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "UPS and FedEx win additional Hong Kong air traffic rights",
-      "desc": "U.S. regulators have given FedEx and UPS flying rights from Hong Kong to Asian destinations after another carrier abdicated the award. The post UPS an",
-      "date": "2026-12-23",
-      "link": "https://www.freightwaves.com/news/ups-and-fedex-win-additional-hong-kong-air-traffic-rights"
     }
   ],
   "tpv": [
