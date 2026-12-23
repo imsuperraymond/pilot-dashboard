@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "week": "第37周",
-  "updatedAt": "2026-12-24T00:11:36+08:00",
+  "updatedAt": "2026-12-24T02:40:34+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -312,6 +312,20 @@
     },
     {
       "source": "FreightWaves",
+      "title": "Freightos shareholders reject founder’s board challenge, though each proposal drew 30%-plus support",
+      "desc": "Freightos shareholders voted against four measures backed by founder and former CEO Zvi Schreiber, keeping Chairman Udo Lange and the company's curren",
+      "date": "2026-12-23",
+      "link": "https://www.freightwaves.com/news/freightos-shareholders-reject-founders-board-challenge-though-each-proposal-drew-30-plus-support"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "WiseTech says Asia-North America ocean schedule reliability forecast plunges on capacity cuts",
+      "desc": "Asia–North America is now rated high risk on capacity, on-time performance and transit time in the four-week outlook. The post WiseTech says Asia-Nort",
+      "date": "2026-12-23",
+      "link": "https://www.freightwaves.com/news/wisetech-says-asia-north-america-ocean-schedule-reliability-forecast-plunges-on-capacity-cuts"
+    },
+    {
+      "source": "FreightWaves",
       "title": "Demand and tariff fears push Asia-US ocean container spot rates up 3% to $6,811",
       "desc": "Container rates rose on every major Asia lane this week as tariff and trade-truce worries add to pre-holiday demand. The post Demand and tariff fears ",
       "date": "2026-12-23",
@@ -330,20 +344,6 @@
       "desc": "Shares of Hub Group dropped 20% in early Wednesday trading—extending their decline to 67% since the company disclosed an accounting error in February—",
       "date": "2026-12-23",
       "link": "https://www.freightwaves.com/news/hub-group-stock-sinks-20-as-auditor-ey-exits-amid-accounting-turmoil"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Transpacific space squeeze persists despite surge in fleet capacity",
-      "desc": "While transpacific freight forwarder and North America importers continue to struggle to find space on eastbound voyages out of Asia, new data from Al",
-      "date": "2026-12-23",
-      "link": "https://theloadstar.com/transpacific-space-squeeze-persists-despite-surge-in-fleet-capacity/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Logistics SMEs facing an information gap in freight intelligence",
-      "desc": "Smaller logistics firms need better access to freight intelligence, with government-developed systems aimed at improving supply chain visibility at ri",
-      "date": "2026-12-23",
-      "link": "https://theloadstar.com/logistics-smes-facing-an-information-gap-in-freight-intelligence/"
     }
   ],
   "tpv": [
