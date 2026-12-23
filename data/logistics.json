@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
   "week": "第37周",
-  "updatedAt": "2026-12-23T19:11:49+08:00",
+  "updatedAt": "2026-12-23T20:52:51+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,6 +304,27 @@
   ],
   "intlNews": [
     {
+      "source": "The Loadstar",
+      "title": "Logistics SMEs facing an information gap in freight intelligence",
+      "desc": "Smaller logistics firms need better access to freight intelligence, with government-developed systems aimed at improving supply chain visibility at ri",
+      "date": "2026-12-23",
+      "link": "https://theloadstar.com/logistics-smes-facing-an-information-gap-in-freight-intelligence/"
+    },
+    {
+      "source": "The Loadstar",
+      "title": "After Forto: has AI changed the economics of freight technology?",
+      "desc": "The new generation of AI freight technology start-ups appears to have learnt one important lesson from the demise of Forto: selling technology to frei",
+      "date": "2026-12-23",
+      "link": "https://theloadstar.com/after-forto-has-ai-changed-the-economics-of-freight-technology/"
+    },
+    {
+      "source": "The Loadstar",
+      "title": "Ocean carrier schedule reliability at its worst since Covid",
+      "desc": "Ocean carriers are ending the year with their schedule reliability languishing at levels not seen since the pandemic, with even the industry’s best pe",
+      "date": "2026-12-23",
+      "link": "https://theloadstar.com/ocean-carrier-schedule-reliability-at-its-worst-since-covid/"
+    },
+    {
       "source": "BBC中文",
       "title": "美國通過「史上最強」AI晶片出口管制法案 對中國意味著甚麼？",
       "desc": "美國國會通過新一輪晶片出口管制法案，進一步限制中國取得美國先進AI晶片及相關製造設備，並要求美國盟友配合收緊出口限制。北京揚言採取「堅決措施」反制。這可能加劇中美科技角力。",
@@ -323,27 +344,6 @@
       "desc": "馬拉多納在接受腦部血栓清除手術後在家復健期間去世。",
       "date": "2026-12-23",
       "link": "https://www.bbc.com/zhongwen/articles/c6vggwj28vrro/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "克林特·伊斯特伍德：從「無名客」到美國影壇巨擘",
-      "desc": "伊斯特伍德帶領西部片復興，並證明自己在幕後執導同樣成就斐然。",
-      "date": "2026-12-23",
-      "link": "https://www.bbc.com/zhongwen/articles/cmwyyelg0rgzo/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "黎智英住院消息傳出後 英國要求中國放人",
-      "desc": "黎智英的家人曾多次警告，他在獄中服刑期間健康狀況不斷惡化。",
-      "date": "2026-12-23",
-      "link": "https://www.bbc.com/zhongwen/articles/cmrll8166ez2o/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "加拿大為何呼籲民眾在家中準備現金？",
-      "desc": "加拿大新公布的網路攻擊應變指引，引發各界討論如何做好準備，以應對可能利用人工智慧（AI）發動的網路攻擊。",
-      "date": "2026-12-23",
-      "link": "https://www.bbc.com/zhongwen/articles/cqe99jmgvyjzo/trad?at_medium=RSS"
     }
   ],
   "tpv": [
