@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
   "week": "第37周",
-  "updatedAt": "2026-12-23T20:52:51+08:00",
+  "updatedAt": "2026-12-23T22:37:47+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -305,6 +305,20 @@
   "intlNews": [
     {
       "source": "The Loadstar",
+      "title": "Asian port congestion restricts capacity released by Suez transit returns",
+      "desc": "Port congestion and strong seasonal cargo demand are playing their part in masking what appears to be a growing imbalance between containership supply",
+      "date": "2026-12-23",
+      "link": "https://theloadstar.com/asian-port-congestion-restricts-capacity-released-by-suez-transit-returns/"
+    },
+    {
+      "source": "The Loadstar",
+      "title": "Transpacific space squeeze persists despite surge in fleet capacity",
+      "desc": "While transpacific freight forwarder and North America importers continue to struggle to find space on eastbound voyages out of Asia, new data from Al",
+      "date": "2026-12-23",
+      "link": "https://theloadstar.com/transpacific-space-squeeze-persists-despite-surge-in-fleet-capacity/"
+    },
+    {
+      "source": "The Loadstar",
       "title": "Logistics SMEs facing an information gap in freight intelligence",
       "desc": "Smaller logistics firms need better access to freight intelligence, with government-developed systems aimed at improving supply chain visibility at ri",
       "date": "2026-12-23",
@@ -325,25 +339,11 @@
       "link": "https://theloadstar.com/ocean-carrier-schedule-reliability-at-its-worst-since-covid/"
     },
     {
-      "source": "BBC中文",
-      "title": "美國通過「史上最強」AI晶片出口管制法案 對中國意味著甚麼？",
-      "desc": "美國國會通過新一輪晶片出口管制法案，進一步限制中國取得美國先進AI晶片及相關製造設備，並要求美國盟友配合收緊出口限制。北京揚言採取「堅決措施」反制。這可能加劇中美科技角力。",
+      "source": "FreightWaves",
+      "title": "UPS and FedEx win additional Hong Kong air traffic rights",
+      "desc": "U.S. regulators have given FedEx and UPS flying rights from Hong Kong to Asian destinations after another carrier abdicated the award. The post UPS an",
       "date": "2026-12-23",
-      "link": "https://www.bbc.com/zhongwen/articles/c5vgg3lnp8m2o/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "不滿前座乘客調低椅背，男子機上打人致航班折返終被判監",
-      "desc": "一名男子因不滿前座乘客將椅背向後調低而揮拳打人，導致原定飛往印度的酷航客機折返新加坡。他其後還襲擊了另一名乘客及一名警員。",
-      "date": "2026-12-23",
-      "link": "https://www.bbc.com/zhongwen/articles/cmd998jyeylno/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "馬拉多納醫療團隊六名成員被裁定為其死亡負刑事責任",
-      "desc": "馬拉多納在接受腦部血栓清除手術後在家復健期間去世。",
-      "date": "2026-12-23",
-      "link": "https://www.bbc.com/zhongwen/articles/c6vggwj28vrro/trad?at_medium=RSS"
+      "link": "https://www.freightwaves.com/news/ups-and-fedex-win-additional-hong-kong-air-traffic-rights"
     }
   ],
   "tpv": [
