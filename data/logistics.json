@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
   "week": "第37周",
-  "updatedAt": "2026-12-23T05:02:38+08:00",
+  "updatedAt": "2026-12-23T12:44:54+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,6 +304,34 @@
   ],
   "intlNews": [
     {
+      "source": "BBC中文",
+      "title": "美國通過「史上最強」AI晶片出口管制法案 對中國意味著甚麼？",
+      "desc": "美國國會通過新一輪晶片出口管制法案，進一步限制中國取得美國先進AI晶片及相關製造設備，並要求美國盟友配合收緊出口限制。北京揚言採取「堅決措施」反制。這可能加劇中美科技角力。",
+      "date": "2026-12-23",
+      "link": "https://www.bbc.com/zhongwen/articles/c5vgg3lnp8m2o/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "不滿前座乘客調低椅背，男子機上打人致航班折返終被判監",
+      "desc": "一名男子因不滿前座乘客將椅背向後調低而揮拳打人，導致原定飛往印度的酷航客機折返新加坡。他其後還襲擊了另一名乘客及一名警員。",
+      "date": "2026-12-23",
+      "link": "https://www.bbc.com/zhongwen/articles/cmd998jyeylno/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "聖誕節放假期間，飲食和健身習慣會受多大影響？",
+      "desc": "糖分與脂肪大舉入侵，膳食纖維卻缺席——營養師與私人教練解析，這幾週的放縱飲食會對我們的身體造成什麼影響。",
+      "date": "2026-12-23",
+      "link": "https://www.bbc.com/zhongwen/articles/cm4ggl73k3n7o/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "黎智英住院消息傳出後 英國要求中國放人",
+      "desc": "黎智英的家人曾多次警告，他在獄中服刑期間健康狀況不斷惡化。",
+      "date": "2026-12-23",
+      "link": "https://www.bbc.com/zhongwen/articles/cmrll8166ez2o/trad?at_medium=RSS"
+    },
+    {
       "source": "The Loadstar",
       "title": "EXCLUSIVE: Swissport absorbs global cargo chief role as Steven Polmans exits",
       "desc": "Swissport is to integrate the responsibilities of its global cargo chief into its existing management structure, following the resignation of Steven P",
@@ -316,34 +344,6 @@
       "desc": "Ocean Network Express named One Green in Shanghai, the first methanol dual-fuel ship in its owned fleet. The post ONE eyes net-zero CO2 with first 13,",
       "date": "2026-12-22",
       "link": "https://www.freightwaves.com/news/one-eyes-net-zero-co2-with-first-13000-teu-methanol-ready-container-vessel"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Wave of Russian attacks on Black Sea cargo ships escalate trade crisis",
-      "desc": "Strikes on shipping near NATO waters are squeezing a vital grain corridor and pushing up costs. The post Wave of Russian attacks on Black Sea cargo sh",
-      "date": "2026-12-22",
-      "link": "https://www.freightwaves.com/news/wave-of-russian-attacks-on-black-sea-cargo-ships-escalate-trade-crisis"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Chinese EVs and car part exports will buck off-peak Asia-Europe trend",
-      "desc": "Cosco expects electric vehicles and car components to buck the usual off-season trend in Asia-Europe shipping, as the shortage of car-carriers and dem",
-      "date": "2026-12-22",
-      "link": "https://theloadstar.com/chinese-evs-and-car-part-exports-will-buck-off-season-asia-europe-trend/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Concern grows that low water on the Rhine is making barges unviable",
-      "desc": "Maersk has introduced a steep surcharge ladder that could see charges hit €1,400 for 40ft boxes travelling along the Rhine, warning that low water lev",
-      "date": "2026-12-22",
-      "link": "https://theloadstar.com/concern-grows-that-low-water-on-the-rhine-is-making-barges-unviable/"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Texas port sets November container record as imports surge 28%",
-      "desc": "Port Houston handled a November-record 79,407 TEUs, up 13% year over year. The post Texas port sets November container record as imports surge 28% app",
-      "date": "2026-12-22",
-      "link": "https://www.freightwaves.com/news/texas-port-sets-november-container-record-as-imports-surge-28"
     }
   ],
   "tpv": [
