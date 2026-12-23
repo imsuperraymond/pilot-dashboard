@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
   "week": "第37周",
-  "updatedAt": "2026-12-23T12:44:54+08:00",
+  "updatedAt": "2026-12-23T15:27:57+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -319,6 +319,13 @@
     },
     {
       "source": "BBC中文",
+      "title": "馬拉多納醫療團隊六名成員被裁定為其死亡負刑事責任",
+      "desc": "馬拉多納在接受腦部血栓清除手術後在家復健期間去世。",
+      "date": "2026-12-23",
+      "link": "https://www.bbc.com/zhongwen/articles/c6vggwj28vrro/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
       "title": "聖誕節放假期間，飲食和健身習慣會受多大影響？",
       "desc": "糖分與脂肪大舉入侵，膳食纖維卻缺席——營養師與私人教練解析，這幾週的放縱飲食會對我們的身體造成什麼影響。",
       "date": "2026-12-23",
@@ -332,18 +339,11 @@
       "link": "https://www.bbc.com/zhongwen/articles/cmrll8166ez2o/trad?at_medium=RSS"
     },
     {
-      "source": "The Loadstar",
-      "title": "EXCLUSIVE: Swissport absorbs global cargo chief role as Steven Polmans exits",
-      "desc": "Swissport is to integrate the responsibilities of its global cargo chief into its existing management structure, following the resignation of Steven P",
-      "date": "2026-12-22",
-      "link": "https://theloadstar.com/swissport-absorbs-global-cargo-chief-role-as-steven-polmans-quits/"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "ONE eyes net-zero CO2 with first 13,000 TEU methanol-ready container vessel",
-      "desc": "Ocean Network Express named One Green in Shanghai, the first methanol dual-fuel ship in its owned fleet. The post ONE eyes net-zero CO2 with first 13,",
-      "date": "2026-12-22",
-      "link": "https://www.freightwaves.com/news/one-eyes-net-zero-co2-with-first-13000-teu-methanol-ready-container-vessel"
+      "source": "BBC中文",
+      "title": "加拿大為何呼籲民眾在家中準備現金？",
+      "desc": "加拿大新公布的網路攻擊應變指引，引發各界討論如何做好準備，以應對可能利用人工智慧（AI）發動的網路攻擊。",
+      "date": "2026-12-23",
+      "link": "https://www.bbc.com/zhongwen/articles/cqe99jmgvyjzo/trad?at_medium=RSS"
     }
   ],
   "tpv": [
