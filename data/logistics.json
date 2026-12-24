@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "week": "第37周",
-  "updatedAt": "2026-12-24T12:50:51+08:00",
+  "updatedAt": "2026-12-24T15:34:21+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -333,17 +333,17 @@
     },
     {
       "source": "BBC中文",
-      "title": "美中同意貿易休戰期再延六個月",
-      "desc": "美國與中國同意延長貿易休戰半年至明年7月，暫避關稅升級。白宮同時權衡國會晶片出口限制法案。中國揚言反制美國國會最新晶片禁令",
+      "title": "炸雞、草莓蛋糕和約會：日本人怎麼過聖誕節？",
+      "desc": "日本雖僅約1%人口為基督徒，卻以炸雞、草莓蛋糕與聖誕燈光打造節日儀式感：從家庭聚餐到情侶約會，甚至單身者的「一人聖誕」都是日式聖誕節的風景。",
       "date": "2026-12-24",
-      "link": "https://www.bbc.com/zhongwen/articles/cq999rnd4j7eo/trad?at_medium=RSS"
+      "link": "https://www.bbc.com/zhongwen/articles/cmd66vjy7jz7o/trad?at_medium=RSS"
     },
     {
-      "source": "FreightWaves",
-      "title": "Carriers Are Pulling Trucks Away From Los Angeles, and Shippers Moving Freight East Are Paying for It",
-      "desc": "Carriers in Los Angeles are turning down contracted van freight at a much higher rate than they were a year ago, and the timing of the pickup in the f",
-      "date": "2026-12-23",
-      "link": "https://www.freightwaves.com/news/carriers-are-pulling-trucks-away-from-los-angeles-and-shippers-moving-freight-east-are-paying-for-it"
+      "source": "BBC中文",
+      "title": "新加坡快速公路爆追截 警察擊斃巴士司機",
+      "desc": "新加坡警察表示，事件中有45輛車受損，21人受傷送院治療，沒有生命危險。",
+      "date": "2026-12-24",
+      "link": "https://www.bbc.com/zhongwen/articles/cmwyyx38r314o/trad?at_medium=RSS"
     }
   ],
   "tpv": [
