@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "week": "第37周",
-  "updatedAt": "2026-12-24T19:11:22+08:00",
+  "updatedAt": "2026-12-24T20:57:16+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -311,6 +311,13 @@
       "link": "https://theloadstar.com/the-price-setters-and-the-price-breakers-how-shipping-lines-played-the-market-in-2026/"
     },
     {
+      "source": "FreightWaves",
+      "title": "Anti-trafficking push by CVSA on passengers open for FMCSA comments",
+      "desc": "An initiative by the Commercial Vehicle Safety Alliance to require proof of authorization to ride as a passenger in a commercial motor vehicle has led",
+      "date": "2026-12-24",
+      "link": "https://www.freightwaves.com/news/anti-trafficking-push-by-cvsa-on-passengers-open-for-fmcsa-comments"
+    },
+    {
       "source": "The Loadstar",
       "title": "How to keep freight moving in an outage: lessons from Expeditors",
       "desc": "On Sunday 20 February 2022, Susan Kargel was learning to ice a digital birthday cake in PowerPoint for a presentation when her husband called her to l",
@@ -337,13 +344,6 @@
       "desc": "As is traditional, The Loadstar is now on a skeleton crew until 4 January, and we will only be publishing once or twice a day until then. But, as is a",
       "date": "2026-12-24",
       "link": "https://theloadstar.com/the-loadstar-christmas-quiz-2026/"
-    },
-    {
-      "source": "BBC中文",
-      "title": "美國「史上最強」AI晶片出口管制法案在東南亞的三個「不可能」",
-      "desc": "專家警告，現有的漏洞和海關執法面臨的挑戰，將削弱美國限制向中國銷售晶片的努力。",
-      "date": "2026-12-24",
-      "link": "https://www.bbc.com/zhongwen/articles/c6799npy208ro/trad?at_medium=RSS"
     }
   ],
   "tpv": [
