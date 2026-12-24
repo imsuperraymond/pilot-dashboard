@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "week": "第37周",
-  "updatedAt": "2026-12-24T16:01:44+08:00",
+  "updatedAt": "2026-12-24T19:11:22+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,6 +304,20 @@
   ],
   "intlNews": [
     {
+      "source": "The Loadstar",
+      "title": "The price-setters and the price-breakers: how shipping lines played the market in 2026",
+      "desc": "In mid-August, as Asia-Europe container freight rates entered their fifth consecutive week of decline, MSC was preparing to introduce a new freight al",
+      "date": "2026-12-24",
+      "link": "https://theloadstar.com/the-price-setters-and-the-price-breakers-how-shipping-lines-played-the-market-in-2026/"
+    },
+    {
+      "source": "The Loadstar",
+      "title": "How to keep freight moving in an outage: lessons from Expeditors",
+      "desc": "On Sunday 20 February 2022, Susan Kargel was learning to ice a digital birthday cake in PowerPoint for a presentation when her husband called her to l",
+      "date": "2026-12-24",
+      "link": "https://theloadstar.com/how-to-keep-freight-moving-in-an-outage-lessons-from-expeditors/"
+    },
+    {
       "source": "FreightWaves",
       "title": "CloudTrucks shifts to software as ex-drivers face uncertainty",
       "desc": "CloudTrucks is repositioning itself as a trucking software provider following weeks of uncertainty surrounding its motor carrier operations. The post ",
@@ -311,39 +325,25 @@
       "link": "https://www.freightwaves.com/news/cloudtrucks-shifts-to-software-as-ex-drivers-face-uncertainty"
     },
     {
+      "source": "The Loadstar",
+      "title": "Year in Brief | The Good, The Bad and The Ugly of 2026",
+      "desc": "https://www.youtube.com/watch?v=Mij1MccIoGs&feature=youtu.be Join The Loadstar team as they round up the hot topics of 2026 and look forward to what m",
+      "date": "2026-12-24",
+      "link": "https://theloadstar.com/year-in-brief-the-good-the-bad-and-the-ugly-of-2026/"
+    },
+    {
+      "source": "The Loadstar",
+      "title": "The Loadstar Christmas Quiz 2026",
+      "desc": "As is traditional, The Loadstar is now on a skeleton crew until 4 January, and we will only be publishing once or twice a day until then. But, as is a",
+      "date": "2026-12-24",
+      "link": "https://theloadstar.com/the-loadstar-christmas-quiz-2026/"
+    },
+    {
       "source": "BBC中文",
       "title": "美國「史上最強」AI晶片出口管制法案在東南亞的三個「不可能」",
       "desc": "專家警告，現有的漏洞和海關執法面臨的挑戰，將削弱美國限制向中國銷售晶片的努力。",
       "date": "2026-12-24",
       "link": "https://www.bbc.com/zhongwen/articles/c6799npy208ro/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "回顧2026年七大科學發現：從人類探索月球到微觀世界的新突破",
-      "desc": "從微小粒子到遠古沉船，今年的科學探索帶來了不少令人振奮的新發現。",
-      "date": "2026-12-24",
-      "link": "https://www.bbc.com/zhongwen/articles/cw333v6x5nygo/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "中國官員「臥底」當外賣騎手：親身體驗能否揭開平台勞工困境？",
-      "desc": "中國多地政府官員換上外賣平台制服，親自接單、送餐，當起「臥底」騎手，試圖了解這個由演算法主導的龐大勞動市場。",
-      "date": "2026-12-24",
-      "link": "https://www.bbc.com/zhongwen/articles/cq5yy36x4gr0o/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "炸雞、草莓蛋糕和約會：日本人怎麼過聖誕節？",
-      "desc": "日本雖僅約1%人口為基督徒，卻以炸雞、草莓蛋糕與聖誕燈光打造節日儀式感：從家庭聚餐到情侶約會，甚至單身者的「一人聖誕」都是日式聖誕節的風景。",
-      "date": "2026-12-24",
-      "link": "https://www.bbc.com/zhongwen/articles/cmd66vjy7jz7o/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "新加坡快速公路爆追截 警察擊斃巴士司機",
-      "desc": "新加坡警察表示，事件中有45輛車受損，21人受傷送院治療，沒有生命危險。",
-      "date": "2026-12-24",
-      "link": "https://www.bbc.com/zhongwen/articles/cmwyyx38r314o/trad?at_medium=RSS"
     }
   ],
   "tpv": [
