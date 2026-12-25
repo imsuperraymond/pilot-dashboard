@@ -1,7 +1,7 @@
 {
   "date": "2026-12-25",
   "week": "第37周",
-  "updatedAt": "2026-12-25T15:47:52+08:00",
+  "updatedAt": "2026-12-25T16:20:47+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,6 +304,13 @@
   ],
   "intlNews": [
     {
+      "source": "The Loadstar",
+      "title": "Scan Global: The freight market paradox heading into 2027",
+      "desc": "The Scan Global team writes: “As we approach the end of 2026, the global economy has once again proven remarkably resilient against an array of geopol",
+      "date": "2026-12-25",
+      "link": "https://theloadstar.com/scan-global-the-freight-market-paradox-heading-into-2027/"
+    },
+    {
       "source": "BBC中文",
       "title": "「我們時刻保持戰鬥警戒」：停火協議下 烏克蘭前線的不安聖誕",
       "desc": "烏克蘭蘇梅附近的部隊人員向BBC表示，若俄軍顯露出準備發動攻擊的跡象，他們將毫不猶豫地採取行動。",
@@ -337,13 +344,6 @@
       "desc": "兩名太空人聖誕夜漂浮到艙外執行緊急任務，但無法斷開故障冷卻泵上的四根氨管中的一根。",
       "date": "2026-12-25",
       "link": "https://www.bbc.com/zhongwen/articles/cr933qekv77wo/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "中國追查富豪離岸信託：錢轉到海外，還安全嗎？",
-      "desc": "中國加強追查富豪離岸信託稅款，背後動因及資產外流影響引關注。",
-      "date": "2026-12-25",
-      "link": "https://www.bbc.com/zhongwen/articles/cq7774vzdzj7o/trad?at_medium=RSS"
     }
   ],
   "tpv": [
