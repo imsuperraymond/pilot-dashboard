@@ -1,7 +1,7 @@
 {
   "date": "2026-12-25",
   "week": "第37周",
-  "updatedAt": "2026-12-25T04:52:44+08:00",
+  "updatedAt": "2026-12-25T12:36:36+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,6 +304,34 @@
   ],
   "intlNews": [
     {
+      "source": "BBC中文",
+      "title": "上海取締無牌網約車：整治行動下誰得益？誰承擔變革成本？",
+      "desc": "中國上海公布新修訂的出租車規定，重點清退無證網約車，懲治平台違規派單等行為，觸發社會兩極意見，當中有人關注被清退的網約車司機生計。",
+      "date": "2026-12-25",
+      "link": "https://www.bbc.com/zhongwen/articles/c623385myrrxo/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "格魯吉亞頒令禁止代孕 一對中國夫婦設法帶胚胎逃難",
+      "desc": "自12月初起，在格魯吉亞安排代孕或招募代孕母親均屬犯罪，最高可判處六年監禁。",
+      "date": "2026-12-25",
+      "link": "https://www.bbc.com/zhongwen/articles/cqwyy9pexn9wo/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "國際太空站「棘手」連接器中斷了平安夜的太空漫步",
+      "desc": "兩名太空人聖誕夜漂浮到艙外執行緊急任務，但無法斷開故障冷卻泵上的四根氨管中的一根。",
+      "date": "2026-12-25",
+      "link": "https://www.bbc.com/zhongwen/articles/cr933qekv77wo/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "佳節當前 美國太空總署分享「聖誕樹」星團影像",
+      "desc": "這些恆星猶如色彩繽紛、閃閃發光的裝飾品，錢德拉天文台觀測到它們透過氣體和塵埃雲發出光芒。",
+      "date": "2026-12-25",
+      "link": "https://www.bbc.com/zhongwen/articles/c62ee7ppk04ko/trad?at_medium=RSS"
+    },
+    {
       "source": "The Loadstar",
       "title": "The price-setters and the price-breakers: how shipping lines played the market in 2026",
       "desc": "In mid-August, as Asia-Europe container freight rates entered their fifth consecutive week of decline, MSC was preparing to introduce a new freight al",
@@ -316,34 +344,6 @@
       "desc": "An initiative by the Commercial Vehicle Safety Alliance to require proof of authorization to ride as a passenger in a commercial motor vehicle has led",
       "date": "2026-12-24",
       "link": "https://www.freightwaves.com/news/anti-trafficking-push-by-cvsa-on-passengers-open-for-fmcsa-comments"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "How to keep freight moving in an outage: lessons from Expeditors",
-      "desc": "On Sunday 20 February 2022, Susan Kargel was learning to ice a digital birthday cake in PowerPoint for a presentation when her husband called her to l",
-      "date": "2026-12-24",
-      "link": "https://theloadstar.com/how-to-keep-freight-moving-in-an-outage-lessons-from-expeditors/"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "CloudTrucks shifts to software as ex-drivers face uncertainty",
-      "desc": "CloudTrucks is repositioning itself as a trucking software provider following weeks of uncertainty surrounding its motor carrier operations. The post ",
-      "date": "2026-12-24",
-      "link": "https://www.freightwaves.com/news/cloudtrucks-shifts-to-software-as-ex-drivers-face-uncertainty"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Year in Brief | The Good, The Bad and The Ugly of 2026",
-      "desc": "https://www.youtube.com/watch?v=Mij1MccIoGs&feature=youtu.be Join The Loadstar team as they round up the hot topics of 2026 and look forward to what m",
-      "date": "2026-12-24",
-      "link": "https://theloadstar.com/year-in-brief-the-good-the-bad-and-the-ugly-of-2026/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "The Loadstar Christmas Quiz 2026",
-      "desc": "As is traditional, The Loadstar is now on a skeleton crew until 4 January, and we will only be publishing once or twice a day until then. But, as is a",
-      "date": "2026-12-24",
-      "link": "https://theloadstar.com/the-loadstar-christmas-quiz-2026/"
     }
   ],
   "tpv": [
