@@ -1,7 +1,7 @@
 {
   "date": "2026-12-26",
   "week": "第37周",
-  "updatedAt": "2026-12-26T00:09:58+08:00",
+  "updatedAt": "2026-12-26T02:20:33+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -319,17 +319,17 @@
     },
     {
       "source": "BBC中文",
-      "title": "既非白金漢宮也非溫莎堡 英王聖誕文告為何移師海格羅夫莊園？",
-      "desc": "英王聖誕文告的內容仍然保密，但霍克斯通農民合唱團預計將會亮相。",
-      "date": "2026-12-25",
-      "link": "https://www.bbc.com/zhongwen/articles/cx7vv32vpv0yo/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
       "title": "「我們時刻保持戰鬥警戒」：停火協議下 烏克蘭前線的不安聖誕",
       "desc": "烏克蘭蘇梅附近的部隊人員向BBC表示，若俄軍顯露出準備發動攻擊的跡象，他們將毫不猶豫地採取行動。",
       "date": "2026-12-25",
       "link": "https://www.bbc.com/zhongwen/articles/cw1mml1m0yedo/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "既非白金漢宮也非溫莎堡 英王聖誕文告為何移師海格羅夫莊園？",
+      "desc": "英王聖誕文告的內容仍然保密，但霍克斯通農民合唱團預計將會亮相。",
+      "date": "2026-12-25",
+      "link": "https://www.bbc.com/zhongwen/articles/cx7vv32vpv0yo/trad?at_medium=RSS"
     },
     {
       "source": "BBC中文",
