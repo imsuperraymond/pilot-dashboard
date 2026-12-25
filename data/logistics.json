@@ -1,7 +1,7 @@
 {
   "date": "2026-12-25",
   "week": "第37周",
-  "updatedAt": "2026-12-25T16:20:47+08:00",
+  "updatedAt": "2026-12-25T19:20:38+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -312,6 +312,20 @@
     },
     {
       "source": "BBC中文",
+      "title": "中國遊客微信談「海參崴是中國領土」遭俄羅斯罰款：一座城市的歷史與現實",
+      "desc": "中國遊客因在微信談論海參崴歷史領土歸屬，遭俄羅斯法院以「煽動仇恨」為由罰款，引發對中俄歷史爭議的關注。",
+      "date": "2026-12-25",
+      "link": "https://www.bbc.com/zhongwen/articles/cqkggrg4z4mzo/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "既非白金漢宮也非溫莎堡 英王聖誕文告為何移師海格羅夫莊園？",
+      "desc": "英王聖誕文告的內容仍然保密，但霍克斯通農民合唱團預計將會亮相。",
+      "date": "2026-12-25",
+      "link": "https://www.bbc.com/zhongwen/articles/cx7vv32vpv0yo/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
       "title": "「我們時刻保持戰鬥警戒」：停火協議下 烏克蘭前線的不安聖誕",
       "desc": "烏克蘭蘇梅附近的部隊人員向BBC表示，若俄軍顯露出準備發動攻擊的跡象，他們將毫不猶豫地採取行動。",
       "date": "2026-12-25",
@@ -325,25 +339,11 @@
       "link": "https://www.bbc.com/zhongwen/articles/c623385myrrxo/trad?at_medium=RSS"
     },
     {
-      "source": "BBC中文",
-      "title": "格魯吉亞頒令禁止代孕 一對中國夫婦設法帶胚胎逃難",
-      "desc": "自12月初起，在格魯吉亞安排代孕或招募代孕母親均屬犯罪，最高可判處六年監禁。",
+      "source": "The Loadstar",
+      "title": "NYK Line: new CEO named",
+      "desc": "Takuji Banno takes over as president and CEO of Japan’s NYK Line from 1 April 2027. Other changes disclosed here y’day were announced: “To further pro",
       "date": "2026-12-25",
-      "link": "https://www.bbc.com/zhongwen/articles/cqwyy9pexn9wo/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "平安夜變長津湖勝利日？中國加碼收緊聖誕節慶活動",
-      "desc": "學者對BBC中文表示，在中美競爭加劇下，地方官員為了「避免出事」，可能進一步加碼了限制措施。",
-      "date": "2026-12-25",
-      "link": "https://www.bbc.com/zhongwen/articles/crx224dz7lx6o/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "國際太空站「棘手」連接器中斷了平安夜的太空漫步",
-      "desc": "兩名太空人聖誕夜漂浮到艙外執行緊急任務，但無法斷開故障冷卻泵上的四根氨管中的一根。",
-      "date": "2026-12-25",
-      "link": "https://www.bbc.com/zhongwen/articles/cr933qekv77wo/trad?at_medium=RSS"
+      "link": "https://theloadstar.com/nyk-line-new-ceo-named/"
     }
   ],
   "tpv": [
