@@ -1,7 +1,7 @@
 {
   "date": "2026-12-25",
   "week": "第37周",
-  "updatedAt": "2026-12-25T12:36:36+08:00",
+  "updatedAt": "2026-12-25T15:47:52+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -305,6 +305,13 @@
   "intlNews": [
     {
       "source": "BBC中文",
+      "title": "「我們時刻保持戰鬥警戒」：停火協議下 烏克蘭前線的不安聖誕",
+      "desc": "烏克蘭蘇梅附近的部隊人員向BBC表示，若俄軍顯露出準備發動攻擊的跡象，他們將毫不猶豫地採取行動。",
+      "date": "2026-12-25",
+      "link": "https://www.bbc.com/zhongwen/articles/cw1mml1m0yedo/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
       "title": "上海取締無牌網約車：整治行動下誰得益？誰承擔變革成本？",
       "desc": "中國上海公布新修訂的出租車規定，重點清退無證網約車，懲治平台違規派單等行為，觸發社會兩極意見，當中有人關注被清退的網約車司機生計。",
       "date": "2026-12-25",
@@ -319,6 +326,13 @@
     },
     {
       "source": "BBC中文",
+      "title": "平安夜變長津湖勝利日？中國加碼收緊聖誕節慶活動",
+      "desc": "學者對BBC中文表示，在中美競爭加劇下，地方官員為了「避免出事」，可能進一步加碼了限制措施。",
+      "date": "2026-12-25",
+      "link": "https://www.bbc.com/zhongwen/articles/crx224dz7lx6o/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
       "title": "國際太空站「棘手」連接器中斷了平安夜的太空漫步",
       "desc": "兩名太空人聖誕夜漂浮到艙外執行緊急任務，但無法斷開故障冷卻泵上的四根氨管中的一根。",
       "date": "2026-12-25",
@@ -326,24 +340,10 @@
     },
     {
       "source": "BBC中文",
-      "title": "佳節當前 美國太空總署分享「聖誕樹」星團影像",
-      "desc": "這些恆星猶如色彩繽紛、閃閃發光的裝飾品，錢德拉天文台觀測到它們透過氣體和塵埃雲發出光芒。",
+      "title": "中國追查富豪離岸信託：錢轉到海外，還安全嗎？",
+      "desc": "中國加強追查富豪離岸信託稅款，背後動因及資產外流影響引關注。",
       "date": "2026-12-25",
-      "link": "https://www.bbc.com/zhongwen/articles/c62ee7ppk04ko/trad?at_medium=RSS"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "The price-setters and the price-breakers: how shipping lines played the market in 2026",
-      "desc": "In mid-August, as Asia-Europe container freight rates entered their fifth consecutive week of decline, MSC was preparing to introduce a new freight al",
-      "date": "2026-12-24",
-      "link": "https://theloadstar.com/the-price-setters-and-the-price-breakers-how-shipping-lines-played-the-market-in-2026/"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Anti-trafficking push by CVSA on passengers open for FMCSA comments",
-      "desc": "An initiative by the Commercial Vehicle Safety Alliance to require proof of authorization to ride as a passenger in a commercial motor vehicle has led",
-      "date": "2026-12-24",
-      "link": "https://www.freightwaves.com/news/anti-trafficking-push-by-cvsa-on-passengers-open-for-fmcsa-comments"
+      "link": "https://www.bbc.com/zhongwen/articles/cq7774vzdzj7o/trad?at_medium=RSS"
     }
   ],
   "tpv": [
