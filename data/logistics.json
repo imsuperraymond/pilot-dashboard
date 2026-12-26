@@ -1,7 +1,7 @@
 {
   "date": "2026-12-26",
   "week": "第37周",
-  "updatedAt": "2026-12-26T12:32:56+08:00",
+  "updatedAt": "2026-12-26T15:28:32+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,6 +304,27 @@
   ],
   "intlNews": [
     {
+      "source": "BBC中文",
+      "title": "從叫聲獨特的企鵝，到「像泰勒絲」的昆蟲：認識2026年前不為人知的物種",
+      "desc": "每年，全球各地的科學家都會發現新的物種。這些動物都是新演化出來的生命形式嗎？科學家又是透過什麼程序，來確認這些動物界新成員的身分呢？",
+      "date": "2026-12-26",
+      "link": "https://www.bbc.com/zhongwen/articles/c6x22nzpljyno/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "特朗普擬簽署晶片出口管制法案，中國警告將引發全球經濟混亂",
+      "desc": "特朗普承認，有關法案「很可能引發大規模貿易戰，甚至帶來更嚴重的後果」。",
+      "date": "2026-12-26",
+      "link": "https://www.bbc.com/zhongwen/articles/cmdxxzr6z56yo/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "《哈利波特》電視劇首播：比電影更忠於原著，卻少了魔力？",
+      "desc": "距離首部《哈利波特》小說出版近30年，HBO新版電視劇正式登場。有粉絲盛讚新劇更忠於原著，人物刻畫也更細膩，但有劇評人認為它失去了電影版的魔力，甚至批評它不過是為了「圈錢」。",
+      "date": "2026-12-26",
+      "link": "https://www.bbc.com/zhongwen/articles/cmq55l04xzzxo/trad?at_medium=RSS"
+    },
+    {
       "source": "The Loadstar",
       "title": "Scan Global: The freight market paradox heading into 2027",
       "desc": "The Scan Global team writes: “As we approach the end of 2026, the global economy has once again proven remarkably resilient against an array of geopol",
@@ -323,27 +344,6 @@
       "desc": "烏克蘭蘇梅附近的部隊人員向BBC表示，若俄軍顯露出準備發動攻擊的跡象，他們將毫不猶豫地採取行動。",
       "date": "2026-12-25",
       "link": "https://www.bbc.com/zhongwen/articles/cw1mml1m0yedo/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "既非白金漢宮也非溫莎堡 英王聖誕文告為何移師海格羅夫莊園？",
-      "desc": "英王聖誕文告的內容仍然保密，但霍克斯通農民合唱團預計將會亮相。",
-      "date": "2026-12-25",
-      "link": "https://www.bbc.com/zhongwen/articles/cx7vv32vpv0yo/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "上海取締無牌網約車：整治行動下誰得益？誰承擔變革成本？",
-      "desc": "中國上海公布新修訂的出租車規定，重點清退無證網約車，懲治平台違規派單等行為，觸發社會兩極意見，當中有人關注被清退的網約車司機生計。",
-      "date": "2026-12-25",
-      "link": "https://www.bbc.com/zhongwen/articles/c623385myrrxo/trad?at_medium=RSS"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "NYK Line: new CEO named",
-      "desc": "Takuji Banno takes over as president and CEO of Japan’s NYK Line from 1 April 2027. Other changes disclosed here y’day were announced: “To further pro",
-      "date": "2026-12-25",
-      "link": "https://theloadstar.com/nyk-line-new-ceo-named/"
     }
   ],
   "tpv": [
