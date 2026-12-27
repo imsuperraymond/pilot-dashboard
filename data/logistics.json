@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
   "week": "第37周",
-  "updatedAt": "2026-12-27T03:43:13+08:00",
+  "updatedAt": "2026-12-27T12:15:13+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,6 +304,27 @@
   ],
   "intlNews": [
     {
+      "source": "BBC中文",
+      "title": "從蘇聯到中國，為何看似牢不可破的強權可能比想像中脆弱？",
+      "desc": "BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會不會比任何人預想的還要更快到來？",
+      "date": "2026-12-27",
+      "link": "https://www.bbc.com/zhongwen/articles/cj5yygng5021o/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "芬蘭指俄羅斯一周兩度侵犯領空，境內擊落疑似巡航導彈",
+      "desc": "芬蘭國防部長表示，會嚴肅看待這宗「涉嫌侵犯領土的事件」，並已展開調查。",
+      "date": "2026-12-27",
+      "link": "https://www.bbc.com/zhongwen/articles/cmree7e004lqo/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "韓國料理風靡全球，為何本土餐廳卻難以為繼？",
+      "desc": "韓劇和《黑白大廚》等節目讓韓國料理風靡全球，但在本土，因食材成本上漲、員工青黃不接、疫情後外賣文化、預製菜盛行等因素，傳統韓式餐廳愈來愈難以生存。",
+      "date": "2026-12-27",
+      "link": "https://www.bbc.com/zhongwen/articles/cwj33034r0epo/trad?at_medium=RSS"
+    },
+    {
       "source": "FreightWaves",
       "title": "Parcel carrier UniUni ceases Canada operations, completing collapse",
       "desc": "UniUni has closed its doors and stopped delivering packages in Canada, completing the company’s swift failure after exiting the U.S. market before Chr",
@@ -323,27 +344,6 @@
       "desc": "特朗普承認，有關法案「很可能引發大規模貿易戰，甚至帶來更嚴重的後果」。",
       "date": "2026-12-26",
       "link": "https://www.bbc.com/zhongwen/articles/cmdxxzr6z56yo/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "《哈利波特》電視劇首播：比電影更忠於原著，卻少了魔力？",
-      "desc": "距離首部《哈利波特》小說出版近30年，HBO新版電視劇正式登場。有粉絲盛讚新劇更忠於原著，人物刻畫也更細膩，但有劇評人認為它失去了電影版的魔力，甚至批評它不過是為了「圈錢」。",
-      "date": "2026-12-26",
-      "link": "https://www.bbc.com/zhongwen/articles/cmq55l04xzzxo/trad?at_medium=RSS"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Scan Global: The freight market paradox heading into 2027",
-      "desc": "The Scan Global team writes: “As we approach the end of 2026, the global economy has once again proven remarkably resilient against an array of geopol",
-      "date": "2026-12-25",
-      "link": "https://theloadstar.com/scan-global-the-freight-market-paradox-heading-into-2027/"
-    },
-    {
-      "source": "BBC中文",
-      "title": "中國遊客微信談「海參崴是中國領土」遭俄羅斯罰款：一座城市的歷史與現實",
-      "desc": "中國遊客因在微信談論海參崴歷史領土歸屬，遭俄羅斯法院以「煽動仇恨」為由罰款，引發對中俄歷史爭議的關注。",
-      "date": "2026-12-25",
-      "link": "https://www.bbc.com/zhongwen/articles/cqkggrg4z4mzo/trad?at_medium=RSS"
     }
   ],
   "tpv": [
