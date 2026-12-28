@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
   "week": "第37周",
-  "updatedAt": "2026-12-29T01:28:25+08:00",
+  "updatedAt": "2026-12-29T03:39:16+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -319,31 +319,31 @@
     },
     {
       "source": "FreightWaves",
+      "title": "Port of New York and New Jersey awards $126M contract for bulk cargo rebuild project",
+      "desc": "The busiest East Coast port will rebuild a key berth to restore heavy bulk cargo capacity and free up space for container operations. The post Port of",
+      "date": "2026-12-28",
+      "link": "https://www.freightwaves.com/news/port-of-new-york-and-new-jersey-awards-126m-contract-for-bulk-cargo-rebuild-project"
+    },
+    {
+      "source": "FreightWaves",
       "title": "Failed parcel carrier UniUni schemed with Gofo to curb competition, suit claims",
       "desc": "UniUni tried to save its sagging business by quietly agreeing to divide the U.S. and Canadian markets for itself and fast-charging rival Gofo in a mov",
       "date": "2026-12-28",
       "link": "https://www.freightwaves.com/news/failed-parcel-carrier-uniuni-schemed-with-gofo-to-curb-competition-suit-claims"
     },
     {
-      "source": "BBC中文",
-      "title": "Nvidia 晶片醜聞：新加坡率先起訴 Megaspeed",
-      "desc": "這家公司因涉嫌走私晶片，以及一名前高層與黃仁勳的婚外情而受到審查。",
+      "source": "FreightWaves",
+      "title": "DHL forwarder adds dedicated Africa-Europe air freight connection",
+      "desc": "DHL Global Forwarding is leaning on a sister company to provide dedicated cargo jets for a new service between Kenya and Europe. The post DHL forwarde",
       "date": "2026-12-28",
-      "link": "https://www.bbc.com/zhongwen/articles/cmy00p53r1nko/trad?at_medium=RSS"
+      "link": "https://www.freightwaves.com/news/dhl-forwarder-adds-dedicated-africa-europe-air-freight-connection"
     },
     {
-      "source": "BBC中文",
-      "title": "喜馬拉雅山區降雪及降雨量創新高 雪崩、山體滑坡風險增加",
-      "desc": "過去 48 小時內，該地區至少有 12 人喪生；專家將降雨量增加歸因於厄爾尼諾現象。",
+      "source": "FreightWaves",
+      "title": "Wisconsin 3PL’s Mexico revenue surges 837% on manufacturing boom",
+      "desc": "Wisconsin-based Evans Transportation is strengthening its presence in Mexico with a new location in Querétaro. The post Wisconsin 3PL’s Mexico revenue",
       "date": "2026-12-28",
-      "link": "https://www.bbc.com/zhongwen/articles/cmzxxk3yw3r4o/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "2026中國年終回顧：高層反腐、習特會晤、經濟與就業",
-      "desc": "2026年，中國政壇掀起高層反腐風暴，中美關係在緩和與科技競爭之間拉鋸，經濟轉型面臨考驗。回顧中國這一年的重大事件，梳理政治、經濟與社會的關鍵變化。",
-      "date": "2026-12-28",
-      "link": "https://www.bbc.com/zhongwen/articles/cmlyyv9ekldno/trad?at_medium=RSS"
+      "link": "https://www.freightwaves.com/news/wisconsin-3pls-mexico-revenue-surges-837-on-manufacturing-boom"
     }
   ],
   "tpv": [
