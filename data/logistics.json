@@ -1,7 +1,7 @@
 {
   "date": "2026-12-28",
   "week": "第37周",
-  "updatedAt": "2026-12-28T12:44:06+08:00",
+  "updatedAt": "2026-12-28T16:25:08+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -305,10 +305,24 @@
   "intlNews": [
     {
       "source": "BBC中文",
+      "title": "Nvidia 晶片醜聞：新加坡率先起訴 Megaspeed",
+      "desc": "這家公司因涉嫌走私晶片，以及一名前高層與黃仁勳的婚外情而受到審查。",
+      "date": "2026-12-28",
+      "link": "https://www.bbc.com/zhongwen/articles/cmy00p53r1nko/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
       "title": "Z世代、AI 與塔羅牌：透過聊天機器人尋求關係連結的年輕人",
       "desc": "使用人工智能進行塔羅牌占卜，是否已過於偏離這項活動所依循的傳統，甚至構成對傳統的不敬？",
       "date": "2026-12-28",
       "link": "https://www.bbc.com/zhongwen/articles/c6vgg78mx2j4o/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "喜馬拉雅山區降雪及降雨量創新高 雪崩、山體滑坡風險增加",
+      "desc": "過去 48 小時內，該地區至少有 12 人喪生；專家將降雨量增加歸因於厄爾尼諾現象。",
+      "date": "2026-12-28",
+      "link": "https://www.bbc.com/zhongwen/articles/cmzxxk3yw3r4o/trad?at_medium=RSS"
     },
     {
       "source": "BBC中文",
@@ -330,20 +344,6 @@
       "desc": "唐納德·特朗普表示，這項法案將損害美國與中國的關係，但他仍會允許法案在沒有他簽署的情況下繼續推進。",
       "date": "2026-12-28",
       "link": "https://www.bbc.com/zhongwen/articles/cvj665w798g7o/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "香港資料外洩事故激增，AI如何改變網絡攻擊？",
-      "desc": "有專家警告，目前的資料外洩浪潮只屬第一波網絡攻擊，未來或會出現針對金融機構的第二波攻勢。",
-      "date": "2026-12-28",
-      "link": "https://www.bbc.com/zhongwen/articles/c9zrrlmk304yo/trad?at_medium=RSS"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Borderlands Mexico: US risks alienating key trade partners",
-      "desc": "Former U.S. Ambassador Ken Salazar warned that Washington's trade policies are potentially weakening North America's competitive position in the globa",
-      "date": "2026-12-27",
-      "link": "https://www.freightwaves.com/news/borderlands-mexico-us-risks-alienating-key-trade-partners"
     }
   ],
   "tpv": [
