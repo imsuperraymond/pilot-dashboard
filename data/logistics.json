@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
   "week": "第37周",
-  "updatedAt": "2026-12-29T03:39:16+08:00",
+  "updatedAt": "2026-12-29T05:59:06+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -326,6 +326,13 @@
     },
     {
       "source": "FreightWaves",
+      "title": "Freight costs are now a top margin threat, CFOs plan to raise prices by 4% in 2027",
+      "desc": "Surveys of finance chiefs show freight and logistics costs moving to the center of 2027 budgeting. Tariff worries are fading as shipping and fuel cost",
+      "date": "2026-12-28",
+      "link": "https://www.freightwaves.com/news/freight-costs-are-now-a-top-margin-threat-cfos-plan-to-raise-prices-by-4-in-2027"
+    },
+    {
+      "source": "FreightWaves",
       "title": "Failed parcel carrier UniUni schemed with Gofo to curb competition, suit claims",
       "desc": "UniUni tried to save its sagging business by quietly agreeing to divide the U.S. and Canadian markets for itself and fast-charging rival Gofo in a mov",
       "date": "2026-12-28",
@@ -333,17 +340,10 @@
     },
     {
       "source": "FreightWaves",
-      "title": "DHL forwarder adds dedicated Africa-Europe air freight connection",
-      "desc": "DHL Global Forwarding is leaning on a sister company to provide dedicated cargo jets for a new service between Kenya and Europe. The post DHL forwarde",
+      "title": "Police link truck driver to $1.27M in cargo theft reports across six states",
+      "desc": "A driver presented his California CDL at pickup, but investigators later connected his truck to multiple carrier identities. The post Police link truc",
       "date": "2026-12-28",
-      "link": "https://www.freightwaves.com/news/dhl-forwarder-adds-dedicated-africa-europe-air-freight-connection"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Wisconsin 3PL’s Mexico revenue surges 837% on manufacturing boom",
-      "desc": "Wisconsin-based Evans Transportation is strengthening its presence in Mexico with a new location in Querétaro. The post Wisconsin 3PL’s Mexico revenue",
-      "date": "2026-12-28",
-      "link": "https://www.freightwaves.com/news/wisconsin-3pls-mexico-revenue-surges-837-on-manufacturing-boom"
+      "link": "https://www.freightwaves.com/news/police-link-truck-driver-to-1-27m-in-cargo-theft-reports-across-six-states"
     }
   ],
   "tpv": [
