@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "week": "第37周",
-  "updatedAt": "2026-12-28T23:06:11+08:00",
+  "updatedAt": "2026-12-29T01:28:25+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -318,6 +318,13 @@
       "link": "https://www.freightwaves.com/news/13m-cargo-theft-case-reveals-how-crews-targeted-trucks-with-drivers-behind-the-wheel"
     },
     {
+      "source": "FreightWaves",
+      "title": "Failed parcel carrier UniUni schemed with Gofo to curb competition, suit claims",
+      "desc": "UniUni tried to save its sagging business by quietly agreeing to divide the U.S. and Canadian markets for itself and fast-charging rival Gofo in a mov",
+      "date": "2026-12-28",
+      "link": "https://www.freightwaves.com/news/failed-parcel-carrier-uniuni-schemed-with-gofo-to-curb-competition-suit-claims"
+    },
+    {
       "source": "BBC中文",
       "title": "Nvidia 晶片醜聞：新加坡率先起訴 Megaspeed",
       "desc": "這家公司因涉嫌走私晶片，以及一名前高層與黃仁勳的婚外情而受到審查。",
@@ -337,13 +344,6 @@
       "desc": "2026年，中國政壇掀起高層反腐風暴，中美關係在緩和與科技競爭之間拉鋸，經濟轉型面臨考驗。回顧中國這一年的重大事件，梳理政治、經濟與社會的關鍵變化。",
       "date": "2026-12-28",
       "link": "https://www.bbc.com/zhongwen/articles/cmlyyv9ekldno/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "澤連斯基稱讚烏克蘭單靠國產彈道及巡航導彈襲擊俄羅斯",
-      "desc": "烏克蘭領導人表示，該國已達成目標，將國產彈道導彈於年底前投入實戰運用。",
-      "date": "2026-12-28",
-      "link": "https://www.bbc.com/zhongwen/articles/cq622e3yx0yyo/trad?at_medium=RSS"
     }
   ],
   "tpv": [
