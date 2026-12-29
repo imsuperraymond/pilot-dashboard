@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "week": "第37周",
-  "updatedAt": "2026-12-29T23:35:26+08:00",
+  "updatedAt": "2026-12-30T00:53:55+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -305,10 +305,24 @@
   "intlNews": [
     {
       "source": "FreightWaves",
+      "title": "Eighteen Months In, English Out-Of-Service Orders Have Parked More Than 38,000 Drivers And A State-By-State Patchwork Decides Who Gets Stopped",
+      "desc": "A roadside failure of an English language check used to mean a citation and a reminder, a piece of paper that went in a file and changed almost nothin",
+      "date": "2026-12-29",
+      "link": "https://www.freightwaves.com/news/eighteen-months-in-english-out-of-service-orders-have-parked-more-than-38000-drivers-and-a-state-by-state-patchwork-decides-who-gets-stopped"
+    },
+    {
+      "source": "FreightWaves",
       "title": "Carriers, Brokers And Load Boards Are Already Fighting Over The New Broker Transparency Rule, And The Battle Line Is Waivers",
       "desc": "The federal government’s latest attempt to rewrite the rules of the brokered freight transaction has been open for public comment for less than three ",
       "date": "2026-12-29",
       "link": "https://www.freightwaves.com/news/carriers-brokers-and-load-boards-are-already-fighting-over-the-new-broker-transparency-rule-and-the-battle-line-is-waivers"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "Asia-US West Coast container rates climb for second week on pre-Lunar New Year demand, tariff fears",
+      "desc": "Container rates rise on every major Asia lane as last week. Asia-US West Coast prices jump 9%. The post Asia-US West Coast container rates climb for s",
+      "date": "2026-12-29",
+      "link": "https://www.freightwaves.com/news/asia-us-west-coast-container-rates-climb-for-second-week-on-pre-lunar-new-year-demand-tariff-fears"
     },
     {
       "source": "FreightWaves",
@@ -319,10 +333,10 @@
     },
     {
       "source": "FreightWaves",
-      "title": "Amazon flags suspicious truck before driver allegedly steals nearly $400,000 in cargo",
-      "desc": "Amazon recognized a potential threat before a loaded trailer disappeared on Christmas Eve. GPS tracking helped officers recover the merchandise. The p",
+      "title": "PCS Software names Danielle Villegas CEO, pushes “all the chips” into Cortex AI",
+      "desc": "PCS Software has promoted Danielle Villegas to CEO as it shifts more resources toward Cortex, its AI-powered transportation management system. The com",
       "date": "2026-12-29",
-      "link": "https://www.freightwaves.com/news/amazon-flags-suspicious-truck-before-driver-allegedly-steals-nearly-400000-in-cargo"
+      "link": "https://www.freightwaves.com/news/pcs-software-names-danielle-villegas-ceo-pushes-all-the-chips-into-cortex-ai"
     },
     {
       "source": "FreightWaves",
@@ -330,20 +344,6 @@
       "desc": "Accepted truckload volume fell to near-historic lows as the Christmas shutdown idled freight networks, while rail volume declined with the typical sea",
       "date": "2026-12-29",
       "link": "https://www.freightwaves.com/news/ppi-drops-to-71"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "How shipping lines turned global disruption into pricing power",
-      "desc": "In the second of our three-part review of the container shipping market in 2026, we examine how carriers translated global disruption into pricing pow",
-      "date": "2026-12-29",
-      "link": "https://theloadstar.com/how-shipping-lines-turned-global-disruption-into-pricing-power/"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Rising costs drive opposing trends in the US parcel market",
-      "desc": "Parcel shippers and the integrated express carriers are on diametrically opposed courses, but it remains unclear how far the carriers’ strategy will r",
-      "date": "2026-12-29",
-      "link": "https://theloadstar.com/rising-costs-drive-opposing-trends-in-the-us-parcel-market/"
     }
   ],
   "tpv": [
