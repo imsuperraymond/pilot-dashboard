@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
   "week": "第37周",
-  "updatedAt": "2026-12-29T16:56:51+08:00",
+  "updatedAt": "2026-12-29T20:01:13+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,6 +304,27 @@
   ],
   "intlNews": [
     {
+      "source": "FreightWaves",
+      "title": "Amazon flags suspicious truck before driver allegedly steals nearly $400,000 in cargo",
+      "desc": "Amazon recognized a potential threat before a loaded trailer disappeared on Christmas Eve. GPS tracking helped officers recover the merchandise. The p",
+      "date": "2026-12-29",
+      "link": "https://www.freightwaves.com/news/amazon-flags-suspicious-truck-before-driver-allegedly-steals-nearly-400000-in-cargo"
+    },
+    {
+      "source": "The Loadstar",
+      "title": "How shipping lines turned global disruption into pricing power",
+      "desc": "In the second of our three-part review of the container shipping market in 2026, we examine how carriers translated global disruption into pricing pow",
+      "date": "2026-12-29",
+      "link": "https://theloadstar.com/how-shipping-lines-turned-global-disruption-into-pricing-power/"
+    },
+    {
+      "source": "The Loadstar",
+      "title": "Rising costs drive opposing trends in the US parcel market",
+      "desc": "Parcel shippers and the integrated express carriers are on diametrically opposed courses, but it remains unclear how far the carriers’ strategy will r",
+      "date": "2026-12-29",
+      "link": "https://theloadstar.com/rising-costs-drive-opposing-trends-in-the-us-parcel-market/"
+    },
+    {
       "source": "BBC中文",
       "title": "2026台灣回顧：安全壓力持續、AI帶動經濟、九合一選舉",
       "desc": "這一年，中國未公布舉行大型圍台軍演，但持續透過灰色地帶行動對台施壓。台灣則持續強化防衛準備，並首次實施行動網路降速演練。BBC中文回顧2026年台灣的重要事件與發展。",
@@ -323,27 +344,6 @@
       "desc": "百老匯音樂劇《漢密爾頓》原計劃2027年赴中國北京、上海等地巡演，但劇組日前宣佈演出未獲批，香港檔期亦被取消。當局未有告知原因。",
       "date": "2026-12-29",
       "link": "https://www.bbc.com/zhongwen/articles/c3lyyde0qg17o/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "特朗普稱古巴的無人機與武器構成威脅，分析人士怎說？",
-      "desc": "一些專家質疑，古巴軍方是否具備對美國本土構成威脅的技術能力。",
-      "date": "2026-12-29",
-      "link": "https://www.bbc.com/zhongwen/articles/cm622zq01ljno/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "特朗普選擇有限度空襲古巴，但下一步行動仍不明朗",
-      "desc": "美國總統發動此次攻擊的理由，將在未來幾週內受到檢驗。",
-      "date": "2026-12-29",
-      "link": "https://www.bbc.com/zhongwen/articles/ck8771p0lw3yo/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "美國對古巴策動「精準打擊」後 會發生甚麼事？",
-      "desc": "在美國總統特朗普曾連續數週預言古巴政權即將垮台之後，華府對哈瓦那一處軍事基地發動了襲擊。我們來聽聽專家們如何解讀此事對古巴有何意味。",
-      "date": "2026-12-29",
-      "link": "https://www.bbc.com/zhongwen/articles/ckz74xyy5202o/trad?at_medium=RSS"
     }
   ],
   "tpv": [
