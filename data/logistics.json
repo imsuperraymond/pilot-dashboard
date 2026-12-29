@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
   "week": "第37周",
-  "updatedAt": "2026-12-29T05:59:06+08:00",
+  "updatedAt": "2026-12-29T08:03:02+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -305,13 +305,6 @@
   "intlNews": [
     {
       "source": "FreightWaves",
-      "title": "Denmark forwarder gets regulatory OK to acquire OIA Global of US in its largest-ever deal",
-      "desc": "Scan Global Logistics will buy Portland-based OIA Global in the largest deal in its history. The post Denmark forwarder gets regulatory OK to acquire ",
-      "date": "2026-12-28",
-      "link": "https://www.freightwaves.com/news/denmark-forwarder-gets-regulatory-ok-to-acquire-oia-global-of-us-in-its-largest-ever-deal"
-    },
-    {
-      "source": "FreightWaves",
       "title": "$13M cargo theft case reveals how crews targeted trucks with drivers behind the wheel",
       "desc": "One trucker stopped at a red light. Another waited outside a logistics facility. Court documents detail how crews allegedly unloaded freight and threa",
       "date": "2026-12-28",
@@ -344,6 +337,13 @@
       "desc": "A driver presented his California CDL at pickup, but investigators later connected his truck to multiple carrier identities. The post Police link truc",
       "date": "2026-12-28",
       "link": "https://www.freightwaves.com/news/police-link-truck-driver-to-1-27m-in-cargo-theft-reports-across-six-states"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "DHL forwarder adds dedicated Africa-Europe air freight connection",
+      "desc": "DHL Global Forwarding is leaning on a sister company to provide dedicated cargo jets for a new service between Kenya and Europe. The post DHL forwarde",
+      "date": "2026-12-28",
+      "link": "https://www.freightwaves.com/news/dhl-forwarder-adds-dedicated-africa-europe-air-freight-connection"
     }
   ],
   "tpv": [
