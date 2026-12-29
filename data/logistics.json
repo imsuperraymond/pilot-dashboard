@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
   "week": "第37周",
-  "updatedAt": "2026-12-30T00:53:55+08:00",
+  "updatedAt": "2026-12-30T03:38:13+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -312,24 +312,17 @@
     },
     {
       "source": "FreightWaves",
-      "title": "Carriers, Brokers And Load Boards Are Already Fighting Over The New Broker Transparency Rule, And The Battle Line Is Waivers",
-      "desc": "The federal government’s latest attempt to rewrite the rules of the brokered freight transaction has been open for public comment for less than three ",
-      "date": "2026-12-29",
-      "link": "https://www.freightwaves.com/news/carriers-brokers-and-load-boards-are-already-fighting-over-the-new-broker-transparency-rule-and-the-battle-line-is-waivers"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Asia-US West Coast container rates climb for second week on pre-Lunar New Year demand, tariff fears",
-      "desc": "Container rates rise on every major Asia lane as last week. Asia-US West Coast prices jump 9%. The post Asia-US West Coast container rates climb for s",
-      "date": "2026-12-29",
-      "link": "https://www.freightwaves.com/news/asia-us-west-coast-container-rates-climb-for-second-week-on-pre-lunar-new-year-demand-tariff-fears"
-    },
-    {
-      "source": "FreightWaves",
       "title": "FMC opens investigation Into truck appointments, gate fees at Los Angeles and Long Beach ports",
       "desc": "The Federal Maritime Commission has opened a probe of gate access rules and traffic fees at the Los Angeles and Long Beach terminals. The post FMC ope",
       "date": "2026-12-29",
       "link": "https://www.freightwaves.com/news/fmc-opens-investigation-into-truck-appointments-gate-fees-at-los-angeles-and-long-beach-ports"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "US shipbuilding capacity targeted by Turkey’s Desan in Virginia defense partnership",
+      "desc": "Turkey’s Desan and U.S.-based East Coast Repair & Fabrication plan to jointly pursue a U.S. Navy frigate contract. The post US shipbuilding capacity t",
+      "date": "2026-12-29",
+      "link": "https://www.freightwaves.com/news/us-shipbuilding-capacity-targeted-by-turkeys-desan-in-virginia-defense-partnership"
     },
     {
       "source": "FreightWaves",
@@ -344,6 +337,13 @@
       "desc": "Accepted truckload volume fell to near-historic lows as the Christmas shutdown idled freight networks, while rail volume declined with the typical sea",
       "date": "2026-12-29",
       "link": "https://www.freightwaves.com/news/ppi-drops-to-71"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "UPS seeks court order to recover 170K stranded parcels from UniUni",
+      "desc": "UPS is asking a federal judge for permission to enter UniUni warehouses and retrieve thousands of parcels that bankrupt UniUni failed to deliver as we",
+      "date": "2026-12-29",
+      "link": "https://www.freightwaves.com/news/ups-seeks-court-order-to-recover-170k-stranded-parcels-from-uniuni"
     }
   ],
   "tpv": [
