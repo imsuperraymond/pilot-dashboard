@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
   "week": "第37周",
-  "updatedAt": "2026-12-29T08:18:07+08:00",
+  "updatedAt": "2026-12-29T13:53:03+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,6 +304,34 @@
   ],
   "intlNews": [
     {
+      "source": "BBC中文",
+      "title": "特朗普拒簽晶片管制法案：經濟優先、向北京示好，還是把台灣當籌碼？",
+      "desc": "特朗普（Donald Trump；川普）表態拒絕簽署國會通過的晶片出口管制法案，卻又不願否決。他強調美中關係與農民利益優先，並把台灣晶片說成「中國（台灣！）製造」。他是否真正在意的是短期貿易成果與稀土槓桿？而台灣是否被當成美中談判的籌碼？",
+      "date": "2026-12-29",
+      "link": "https://www.bbc.com/zhongwen/articles/cwm22y797r2lo/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "2026台灣回顧：安全壓力持續、AI帶動經濟、九合一選舉",
+      "desc": "這一年，中國未公布舉行大型圍台軍演，但持續透過灰色地帶行動對台施壓。台灣則持續強化防衛準備，並首次實施行動網路降速演練。BBC中文回顧2026年台灣的重要事件與發展。",
+      "date": "2026-12-29",
+      "link": "https://www.bbc.com/zhongwen/articles/cr15534dyvejo/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "特朗普稱古巴的無人機與武器構成威脅，分析人士怎說？",
+      "desc": "一些專家質疑，古巴軍方是否具備對美國本土構成威脅的技術能力。",
+      "date": "2026-12-29",
+      "link": "https://www.bbc.com/zhongwen/articles/cm622zq01ljno/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "美國對古巴策動「精準打擊」後 會發生甚麼事？",
+      "desc": "在美國總統特朗普曾連續數週預言古巴政權即將垮台之後，華府對哈瓦那一處軍事基地發動了襲擊。我們來聽聽專家們如何解讀此事對古巴有何意味。",
+      "date": "2026-12-29",
+      "link": "https://www.bbc.com/zhongwen/articles/ckz74xyy5202o/trad?at_medium=RSS"
+    },
+    {
       "source": "FreightWaves",
       "title": "$13M cargo theft case reveals how crews targeted trucks with drivers behind the wheel",
       "desc": "One trucker stopped at a red light. Another waited outside a logistics facility. Court documents detail how crews allegedly unloaded freight and threa",
@@ -316,34 +344,6 @@
       "desc": "The busiest East Coast port will rebuild a key berth to restore heavy bulk cargo capacity and free up space for container operations. The post Port of",
       "date": "2026-12-28",
       "link": "https://www.freightwaves.com/news/port-of-new-york-and-new-jersey-awards-126m-contract-for-bulk-cargo-rebuild-project"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Freight costs are now a top margin threat, CFOs plan to raise prices by 4% in 2027",
-      "desc": "Surveys of finance chiefs show freight and logistics costs moving to the center of 2027 budgeting. Tariff worries are fading as shipping and fuel cost",
-      "date": "2026-12-28",
-      "link": "https://www.freightwaves.com/news/freight-costs-are-now-a-top-margin-threat-cfos-plan-to-raise-prices-by-4-in-2027"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Failed parcel carrier UniUni schemed with Gofo to curb competition, suit claims",
-      "desc": "UniUni tried to save its sagging business by quietly agreeing to divide the U.S. and Canadian markets for itself and fast-charging rival Gofo in a mov",
-      "date": "2026-12-28",
-      "link": "https://www.freightwaves.com/news/failed-parcel-carrier-uniuni-schemed-with-gofo-to-curb-competition-suit-claims"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Police link truck driver to $1.27M in cargo theft reports across six states",
-      "desc": "A driver presented his California CDL at pickup, but investigators later connected his truck to multiple carrier identities. The post Police link truc",
-      "date": "2026-12-28",
-      "link": "https://www.freightwaves.com/news/police-link-truck-driver-to-1-27m-in-cargo-theft-reports-across-six-states"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "DHL forwarder adds dedicated Africa-Europe air freight connection",
-      "desc": "DHL Global Forwarding is leaning on a sister company to provide dedicated cargo jets for a new service between Kenya and Europe. The post DHL forwarde",
-      "date": "2026-12-28",
-      "link": "https://www.freightwaves.com/news/dhl-forwarder-adds-dedicated-africa-europe-air-freight-connection"
     }
   ],
   "tpv": [
