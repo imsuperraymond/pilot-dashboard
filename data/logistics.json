@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
   "week": "第37周",
-  "updatedAt": "2026-12-29T22:13:10+08:00",
+  "updatedAt": "2026-12-29T23:35:26+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -312,10 +312,24 @@
     },
     {
       "source": "FreightWaves",
+      "title": "FMC opens investigation Into truck appointments, gate fees at Los Angeles and Long Beach ports",
+      "desc": "The Federal Maritime Commission has opened a probe of gate access rules and traffic fees at the Los Angeles and Long Beach terminals. The post FMC ope",
+      "date": "2026-12-29",
+      "link": "https://www.freightwaves.com/news/fmc-opens-investigation-into-truck-appointments-gate-fees-at-los-angeles-and-long-beach-ports"
+    },
+    {
+      "source": "FreightWaves",
       "title": "Amazon flags suspicious truck before driver allegedly steals nearly $400,000 in cargo",
       "desc": "Amazon recognized a potential threat before a loaded trailer disappeared on Christmas Eve. GPS tracking helped officers recover the merchandise. The p",
       "date": "2026-12-29",
       "link": "https://www.freightwaves.com/news/amazon-flags-suspicious-truck-before-driver-allegedly-steals-nearly-400000-in-cargo"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "SONAR PPI Falls to 71 as Holiday Shutdown Pushes Spot Rates to Record High",
+      "desc": "Accepted truckload volume fell to near-historic lows as the Christmas shutdown idled freight networks, while rail volume declined with the typical sea",
+      "date": "2026-12-29",
+      "link": "https://www.freightwaves.com/news/ppi-drops-to-71"
     },
     {
       "source": "The Loadstar",
@@ -330,20 +344,6 @@
       "desc": "Parcel shippers and the integrated express carriers are on diametrically opposed courses, but it remains unclear how far the carriers’ strategy will r",
       "date": "2026-12-29",
       "link": "https://theloadstar.com/rising-costs-drive-opposing-trends-in-the-us-parcel-market/"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "CDL crackdowns target truckers from Texas to Ontario",
-      "desc": "Recent commercial vehicle enforcement actions from Texas to Ontario, Canada, uncovered hundreds of safety and compliance violations. The post CDL crac",
-      "date": "2026-12-29",
-      "link": "https://www.freightwaves.com/news/cdl-crackdowns-target-truckers-from-texas-to-ontario"
-    },
-    {
-      "source": "BBC中文",
-      "title": "2026台灣回顧：安全壓力持續、AI帶動經濟、九合一選舉",
-      "desc": "這一年，中國未公布舉行大型圍台軍演，但持續透過灰色地帶行動對台施壓。台灣則持續強化防衛準備，並首次實施行動網路降速演練。BBC中文回顧2026年台灣的重要事件與發展。",
-      "date": "2026-12-29",
-      "link": "https://www.bbc.com/zhongwen/articles/cr15534dyvejo/trad?at_medium=RSS"
     }
   ],
   "tpv": [
