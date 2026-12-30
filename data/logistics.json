@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
   "week": "第37周",
-  "updatedAt": "2026-12-31T00:44:14+08:00",
+  "updatedAt": "2026-12-31T03:03:01+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -312,6 +312,20 @@
     },
     {
       "source": "FreightWaves",
+      "title": "Small brands, individuals fear shipping losses as UniUni liquidation proceeds",
+      "desc": "As the UniUni bankruptcy process unfolds in the U.S. and Canada, small businesses are worried they could be big losers unless they can quickly retriev",
+      "date": "2026-12-30",
+      "link": "https://www.freightwaves.com/news/small-brands-individuals-fear-shipping-losses-as-uniuni-liquidation-proceeds"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "Over 1,700 transportation, logistics-related workers laid off as 2027 looms",
+      "desc": "Distribution center closures, acquisitions and corporate restructuring are putting 1,750 on the chopping block across the U.S. The post Over 1,700 tra",
+      "date": "2026-12-30",
+      "link": "https://www.freightwaves.com/news/over-1700-transportation-logistics-related-workers-laid-off-as-2027-looms"
+    },
+    {
+      "source": "FreightWaves",
       "title": "Police recover $400K in New Balance shoes near California railroad tracks",
       "desc": "Investigators believe someone offloaded the merchandise from a passing freight train. Two men face accusations of possessing stolen property and consp",
       "date": "2026-12-30",
@@ -330,20 +344,6 @@
       "desc": "US customs brokers face additional verification duties under new rules for foreign importers of record, as US Customs and Border Protection (CBP) move",
       "date": "2026-12-30",
       "link": "https://theloadstar.com/new-us-importer-rules-heap-more-liability-on-customs-brokers/"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "SSA Panama terminal handles record 3 million TEUs in 2026",
-      "desc": "SSA Marine's MIT terminal in Colon, Panama, for the first time handled 3 million TEUs in a year. The post SSA Panama terminal handles record 3 million",
-      "date": "2026-12-30",
-      "link": "https://www.freightwaves.com/news/ssa-panama-terminal-handles-record-3-million-teus-in-2026"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Brokers in 2026: a year that will long be remembered",
-      "desc": "There will probably never be another year for the brokerage community like 2026. A defense in lawsuits that worked for years was vanquished as a tool ",
-      "date": "2026-12-30",
-      "link": "https://www.freightwaves.com/news/brokers-in-2026-a-year-that-will-long-be-remembered"
     }
   ],
   "tpv": [
