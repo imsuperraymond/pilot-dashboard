@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
   "week": "第37周",
-  "updatedAt": "2026-12-30T12:53:44+08:00",
+  "updatedAt": "2026-12-30T16:06:07+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -332,18 +332,18 @@
       "link": "https://www.bbc.com/zhongwen/articles/cv622x0y9g75o/trad?at_medium=RSS"
     },
     {
+      "source": "BBC中文",
+      "title": "教宗良十四世迎來華北鬆獅犬進駐梵蒂岡",
+      "desc": "這頭六個月大的幼犬獲贈予教宗良十四世後，被人目睹隨教宗出行。",
+      "date": "2026-12-30",
+      "link": "https://www.bbc.com/zhongwen/articles/c9p88v0k23neo/trad?at_medium=RSS"
+    },
+    {
       "source": "FreightWaves",
       "title": "Eighteen Months In, English Out-Of-Service Orders Have Parked More Than 38,000 Drivers And A State-By-State Patchwork Decides Who Gets Stopped",
       "desc": "A roadside failure of an English language check used to mean a citation and a reminder, a piece of paper that went in a file and changed almost nothin",
       "date": "2026-12-29",
       "link": "https://www.freightwaves.com/news/eighteen-months-in-english-out-of-service-orders-have-parked-more-than-38000-drivers-and-a-state-by-state-patchwork-decides-who-gets-stopped"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Police say tire company employee used work truck to steal $200K in Apple Watches from Amazon yard",
-      "desc": "Surveillance cameras captured a Goodyear service truck entering an Amazon yard empty and leaving with a covered load. Investigators recovered none of ",
-      "date": "2026-12-29",
-      "link": "https://www.freightwaves.com/news/police-say-tire-company-employee-used-work-truck-to-steal-200k-in-apple-watches-from-amazon-yard"
     }
   ],
   "tpv": [
