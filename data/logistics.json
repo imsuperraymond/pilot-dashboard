@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
   "week": "第37周",
-  "updatedAt": "2026-12-30T16:06:07+08:00",
+  "updatedAt": "2026-12-30T16:48:51+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -326,6 +326,13 @@
     },
     {
       "source": "BBC中文",
+      "title": "美國突襲委內瑞拉經驗為何難以沿用到古巴？",
+      "desc": "美國向古巴開火，引發委內瑞拉似曾相識感。但古巴缺乏合適替代領導人、體制高度凝聚且反對派難以整合等，白宮因此難以複製對委內瑞拉的行動。",
+      "date": "2026-12-30",
+      "link": "https://www.bbc.com/zhongwen/articles/cqx22g63dpl4o/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
       "title": "美國轟炸古巴如何影響中國在拉美戰略部署？",
       "desc": "BBC中文訪問研究中美關係及拉丁美洲事務專家，梳理中古兩國關係連結，分析美國軍事行動背後的戰略考量及其潛在影響。",
       "date": "2026-12-30",
@@ -337,13 +344,6 @@
       "desc": "這頭六個月大的幼犬獲贈予教宗良十四世後，被人目睹隨教宗出行。",
       "date": "2026-12-30",
       "link": "https://www.bbc.com/zhongwen/articles/c9p88v0k23neo/trad?at_medium=RSS"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Eighteen Months In, English Out-Of-Service Orders Have Parked More Than 38,000 Drivers And A State-By-State Patchwork Decides Who Gets Stopped",
-      "desc": "A roadside failure of an English language check used to mean a citation and a reminder, a piece of paper that went in a file and changed almost nothin",
-      "date": "2026-12-29",
-      "link": "https://www.freightwaves.com/news/eighteen-months-in-english-out-of-service-orders-have-parked-more-than-38000-drivers-and-a-state-by-state-patchwork-decides-who-gets-stopped"
     }
   ],
   "tpv": [
