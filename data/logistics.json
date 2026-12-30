@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
   "week": "第37周",
-  "updatedAt": "2026-12-30T19:35:13+08:00",
+  "updatedAt": "2026-12-30T21:24:22+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -318,6 +318,13 @@
       "link": "https://theloadstar.com/new-us-importer-rules-heap-more-liability-on-customs-brokers/"
     },
     {
+      "source": "FreightWaves",
+      "title": "Brokers in 2026: a year that will long be remembered",
+      "desc": "There will probably never be another year for the brokerage community like 2026. A defense in lawsuits that worked for years was vanquished as a tool ",
+      "date": "2026-12-30",
+      "link": "https://www.freightwaves.com/news/brokers-in-2026-a-year-that-will-long-be-remembered"
+    },
+    {
       "source": "BBC中文",
       "title": "國安案件判決、宏福苑追責、五年規劃——2026港澳年終回顧",
       "desc": "2026年，「國家安全」仍是香港及澳門的主軸；宏福苑大火的影響亦貫穿全年。與此同時，香港逐步趨向融入中國策略。",
@@ -334,16 +341,9 @@
     {
       "source": "BBC中文",
       "title": "譚秦東去世：鴻茅藥酒舊案再引中國網民悼念與反思",
-      "desc": "譚秦東離世引起中國社會廣泛關注，不少人感到婉惜，網民亦湧入曾涉事的鴻茅藥酒的電商平台評論區留言，當年警方跨省抓捕一事再次被重新討論。",
+      "desc": "醫生譚秦東離世引起中國社會廣泛關注，不少人感到婉惜，網民亦湧入曾涉事的鴻茅藥酒的電商平台評論區留言，當年警方跨省抓捕一事再次被重新討論。",
       "date": "2026-12-30",
       "link": "https://www.bbc.com/zhongwen/articles/c6y883zynr5lo/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "蒙古認定11歲男童為最高藏傳佛教領袖 北京不滿",
-      "desc": "達賴喇嘛於2023年公開認定這名男童為博格多格根活佛世系的最新一代轉世靈童。",
-      "date": "2026-12-30",
-      "link": "https://www.bbc.com/zhongwen/articles/cm7998yzp207o/trad?at_medium=RSS"
     }
   ],
   "tpv": [
