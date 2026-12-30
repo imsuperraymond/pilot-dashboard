@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "week": "第37周",
-  "updatedAt": "2026-12-30T22:51:40+08:00",
+  "updatedAt": "2026-12-31T00:44:14+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,6 +304,20 @@
   ],
   "intlNews": [
     {
+      "source": "FreightWaves",
+      "title": "Reefer Capacity Is Breaking Away From Van, and Higher Rates Aren’t Bringing Trucks Back",
+      "desc": "Carriers are rejecting nearly one in four contracted refrigerated loads heading into the new year, and while dry van tightened too in 2026, the two ma",
+      "date": "2026-12-30",
+      "link": "https://www.freightwaves.com/news/reefer-capacity-is-breaking-away-from-van-and-higher-rates-arent-bringing-trucks-back"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "Police recover $400K in New Balance shoes near California railroad tracks",
+      "desc": "Investigators believe someone offloaded the merchandise from a passing freight train. Two men face accusations of possessing stolen property and consp",
+      "date": "2026-12-30",
+      "link": "https://www.freightwaves.com/news/police-recover-400k-in-new-balance-shoes-near-california-railroad-tracks"
+    },
+    {
       "source": "The Loadstar",
       "title": "The Gemini paradox: the premium network that became a price disruptor",
       "desc": "In the final part of our three-part review of the container shipping market in 2026, we examine how Gemini’s operating model may have given Maersk and",
@@ -319,31 +333,17 @@
     },
     {
       "source": "FreightWaves",
+      "title": "SSA Panama terminal handles record 3 million TEUs in 2026",
+      "desc": "SSA Marine's MIT terminal in Colon, Panama, for the first time handled 3 million TEUs in a year. The post SSA Panama terminal handles record 3 million",
+      "date": "2026-12-30",
+      "link": "https://www.freightwaves.com/news/ssa-panama-terminal-handles-record-3-million-teus-in-2026"
+    },
+    {
+      "source": "FreightWaves",
       "title": "Brokers in 2026: a year that will long be remembered",
       "desc": "There will probably never be another year for the brokerage community like 2026. A defense in lawsuits that worked for years was vanquished as a tool ",
       "date": "2026-12-30",
       "link": "https://www.freightwaves.com/news/brokers-in-2026-a-year-that-will-long-be-remembered"
-    },
-    {
-      "source": "BBC中文",
-      "title": "國安案件判決、宏福苑追責、五年規劃——2026港澳年終回顧",
-      "desc": "2026年，「國家安全」仍是香港及澳門的主軸；宏福苑大火的影響亦貫穿全年。與此同時，香港逐步趨向融入中國策略。",
-      "date": "2026-12-30",
-      "link": "https://www.bbc.com/zhongwen/articles/ck200jzy0wgno/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "「極度失望」還是「充滿期待」：美國民眾如何看待轟炸古巴？",
-      "desc": "部分美國民眾歡迎這次軍事行動，但也有人擔心，美國可能因此捲入另一場衝突。",
-      "date": "2026-12-30",
-      "link": "https://www.bbc.com/zhongwen/articles/ck4ggpy2zp71o/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "譚秦東去世：鴻茅藥酒舊案再引中國網民悼念與反思",
-      "desc": "醫生譚秦東離世引起中國社會廣泛關注，不少人感到婉惜，網民亦湧入曾涉事的鴻茅藥酒的電商平台評論區留言，當年警方跨省抓捕一事再次被重新討論。",
-      "date": "2026-12-30",
-      "link": "https://www.bbc.com/zhongwen/articles/c6y883zynr5lo/trad?at_medium=RSS"
     }
   ],
   "tpv": [
