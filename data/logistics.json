@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
   "week": "第37周",
-  "updatedAt": "2026-12-30T16:48:51+08:00",
+  "updatedAt": "2026-12-30T19:35:13+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,6 +304,20 @@
   ],
   "intlNews": [
     {
+      "source": "The Loadstar",
+      "title": "The Gemini paradox: the premium network that became a price disruptor",
+      "desc": "In the final part of our three-part review of the container shipping market in 2026, we examine how Gemini’s operating model may have given Maersk and",
+      "date": "2026-12-30",
+      "link": "https://theloadstar.com/the-gemini-paradox-the-premium-network-that-became-a-price-disruptor/"
+    },
+    {
+      "source": "The Loadstar",
+      "title": "New US importer rules heap more liability on customs brokers",
+      "desc": "US customs brokers face additional verification duties under new rules for foreign importers of record, as US Customs and Border Protection (CBP) move",
+      "date": "2026-12-30",
+      "link": "https://theloadstar.com/new-us-importer-rules-heap-more-liability-on-customs-brokers/"
+    },
+    {
       "source": "BBC中文",
       "title": "國安案件判決、宏福苑追責、五年規劃——2026港澳年終回顧",
       "desc": "2026年，「國家安全」仍是香港及澳門的主軸；宏福苑大火的影響亦貫穿全年。與此同時，香港逐步趨向融入中國策略。",
@@ -312,38 +326,24 @@
     },
     {
       "source": "BBC中文",
+      "title": "「極度失望」還是「充滿期待」：美國民眾如何看待轟炸古巴？",
+      "desc": "部分美國民眾歡迎這次軍事行動，但也有人擔心，美國可能因此捲入另一場衝突。",
+      "date": "2026-12-30",
+      "link": "https://www.bbc.com/zhongwen/articles/ck4ggpy2zp71o/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "譚秦東去世：鴻茅藥酒舊案再引中國網民悼念與反思",
+      "desc": "譚秦東離世引起中國社會廣泛關注，不少人感到婉惜，網民亦湧入曾涉事的鴻茅藥酒的電商平台評論區留言，當年警方跨省抓捕一事再次被重新討論。",
+      "date": "2026-12-30",
+      "link": "https://www.bbc.com/zhongwen/articles/c6y883zynr5lo/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
       "title": "蒙古認定11歲男童為最高藏傳佛教領袖 北京不滿",
       "desc": "達賴喇嘛於2023年公開認定這名男童為博格多格根活佛世系的最新一代轉世靈童。",
       "date": "2026-12-30",
       "link": "https://www.bbc.com/zhongwen/articles/cm7998yzp207o/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "中俄在聯合國譴責美國空襲古巴，美方為行動辯護",
-      "desc": "俄羅斯和中國代表均譴責美國對古巴的襲擊；聯合國秘書長古特雷斯（António Guterres）指美國違反國際法。",
-      "date": "2026-12-30",
-      "link": "https://www.bbc.com/zhongwen/articles/cmvggezz7wn5o/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "美國突襲委內瑞拉經驗為何難以沿用到古巴？",
-      "desc": "美國向古巴開火，引發委內瑞拉似曾相識感。但古巴缺乏合適替代領導人、體制高度凝聚且反對派難以整合等，白宮因此難以複製對委內瑞拉的行動。",
-      "date": "2026-12-30",
-      "link": "https://www.bbc.com/zhongwen/articles/cqx22g63dpl4o/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "美國轟炸古巴如何影響中國在拉美戰略部署？",
-      "desc": "BBC中文訪問研究中美關係及拉丁美洲事務專家，梳理中古兩國關係連結，分析美國軍事行動背後的戰略考量及其潛在影響。",
-      "date": "2026-12-30",
-      "link": "https://www.bbc.com/zhongwen/articles/cv622x0y9g75o/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "教宗良十四世迎來華北鬆獅犬進駐梵蒂岡",
-      "desc": "這頭六個月大的幼犬獲贈予教宗良十四世後，被人目睹隨教宗出行。",
-      "date": "2026-12-30",
-      "link": "https://www.bbc.com/zhongwen/articles/c9p88v0k23neo/trad?at_medium=RSS"
     }
   ],
   "tpv": [
