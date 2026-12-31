@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
   "week": "第37周",
-  "updatedAt": "2027-01-01T03:31:12+08:00",
+  "updatedAt": "2027-01-01T05:11:13+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -312,6 +312,13 @@
     },
     {
       "source": "FreightWaves",
+      "title": "Gofo redelivers 50% of abandoned UniUni packages requested by retailers",
+      "desc": "Gofo says it is doing a good job clearing out undelivered packages on behalf of bankrupt UniUni and restoring its own network performance. The post Go",
+      "date": "2026-12-31",
+      "link": "https://www.freightwaves.com/news/gofo-redelivers-50-of-abandoned-uniuni-packages-requested-by-retailers"
+    },
+    {
+      "source": "FreightWaves",
       "title": "TQL backed by appellate court in transparency fight with Pink Cheetah",
       "desc": "Not even a week after the Federal Motor Carrier Safety Administration revealed its proposed rule on broker transparency, Total Quality Logistics (TQL)",
       "date": "2026-12-31",
@@ -337,13 +344,6 @@
       "desc": "The Department of Labor has finalized its rule on determining whether there is a joint employer relationship governing an employee, flipping back to s",
       "date": "2026-12-31",
       "link": "https://www.freightwaves.com/news/new-joint-employer-rule-at-labor-restores-standard-from-trump-45"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "FMCSA loses key figure in fight against trucking fraud",
-      "desc": "Ken Riddle, who spearheaded FMCSA’s registration modernization and worked closely with carrier vetting companies to combat freight fraud, is reportedl",
-      "date": "2026-12-31",
-      "link": "https://www.freightwaves.com/news/fmcsa-loses-key-figure-in-fight-against-trucking-fraud"
     }
   ],
   "tpv": [
