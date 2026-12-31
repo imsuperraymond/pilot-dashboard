@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "week": "第37周",
-  "updatedAt": "2026-12-31T23:02:14+08:00",
+  "updatedAt": "2027-01-01T00:55:24+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -339,11 +339,11 @@
       "link": "https://www.freightwaves.com/news/new-joint-employer-rule-at-labor-restores-standard-from-trump-45"
     },
     {
-      "source": "BBC中文",
-      "title": "俄烏戰爭形勢在2026年有多出乎預料，未來又將如何發展？",
-      "desc": "儘管俄羅斯在烏克蘭各地的推進速度有所放緩，但隨着這場戰爭即將屆滿五週年，針對經濟和交通基礎設施的襲擊已日益成為戰爭的顯著特徵，對平民造成嚴重影響。",
+      "source": "FreightWaves",
+      "title": "FMCSA loses key figure in fight against trucking fraud",
+      "desc": "Ken Riddle, who spearheaded FMCSA’s registration modernization and worked closely with carrier vetting companies to combat freight fraud, is reportedl",
       "date": "2026-12-31",
-      "link": "https://www.bbc.com/zhongwen/articles/cq8eep1234jzo/trad?at_medium=RSS"
+      "link": "https://www.freightwaves.com/news/fmcsa-loses-key-figure-in-fight-against-trucking-fraud"
     }
   ],
   "tpv": [
