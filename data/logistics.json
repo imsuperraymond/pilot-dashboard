@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
   "week": "第37周",
-  "updatedAt": "2027-01-01T05:11:13+08:00",
+  "updatedAt": "2027-01-01T05:27:38+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -312,6 +312,13 @@
     },
     {
       "source": "FreightWaves",
+      "title": "C.H. Robinson: 2027 insurance increases limited despite courtroom setbacks",
+      "desc": "True to what C.H. Robinson executives have been saying for months–that the double whammy of Montgomery vs. Caribe Transport II and the Lipe vs. Lupus ",
+      "date": "2026-12-31",
+      "link": "https://www.freightwaves.com/news/c-h-robinson-2027-insurance-increases-limited-despite-courtroom-setbacks"
+    },
+    {
+      "source": "FreightWaves",
       "title": "Gofo redelivers 50% of abandoned UniUni packages requested by retailers",
       "desc": "Gofo says it is doing a good job clearing out undelivered packages on behalf of bankrupt UniUni and restoring its own network performance. The post Go",
       "date": "2026-12-31",
@@ -337,13 +344,6 @@
       "desc": "Hub Group announced it received an extension from Nasdaq to complete its delayed financial filings and keep its shares listed on the exchange as it wo",
       "date": "2026-12-31",
       "link": "https://www.freightwaves.com/news/nasdaq-grants-hub-group-conditional-extension-on-overdue-filings"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "New joint employer rule at Labor restores standard from Trump 45",
-      "desc": "The Department of Labor has finalized its rule on determining whether there is a joint employer relationship governing an employee, flipping back to s",
-      "date": "2026-12-31",
-      "link": "https://www.freightwaves.com/news/new-joint-employer-rule-at-labor-restores-standard-from-trump-45"
     }
   ],
   "tpv": [
