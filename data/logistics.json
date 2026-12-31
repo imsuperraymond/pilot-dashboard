@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
   "week": "第37周",
-  "updatedAt": "2026-12-31T12:57:48+08:00",
+  "updatedAt": "2026-12-31T16:07:45+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -305,10 +305,10 @@
   "intlNews": [
     {
       "source": "BBC中文",
-      "title": "從壯觀日食到倒下的機械人運動員：2026年15張最震撼的影像",
-      "desc": "藝術史學家帶你欣賞今年最引人注目的攝影作品，探索它們如何與昔日經典傑作遙相呼應。",
+      "title": "洩露錄音稱人類「愚蠢」並使用侮辱性言辭 Meta AI 主管致歉",
+      "desc": "Meta首席AI主管汪滔在私下場合稱人類「愚蠢」並使用侮辱性詞彙，錄音外洩後道歉但他表示言論被斷章取義，原意是在探討AI未來的挑釁性情景。",
       "date": "2026-12-31",
-      "link": "https://www.bbc.com/zhongwen/articles/cjr44279vkgzo/trad?at_medium=RSS"
+      "link": "https://www.bbc.com/zhongwen/articles/cwdrrg3dd2leo/trad?at_medium=RSS"
     },
     {
       "source": "BBC中文",
@@ -316,6 +316,13 @@
       "desc": "Gucci高層公開稱VIP客戶「瘋狂」，可像擠乳牛般擠取他們的錢，引發爭議後公開道歉。母公司集團股價一度下跌，業界指道歉可能難挽回頂級客戶信任。",
       "date": "2026-12-31",
       "link": "https://www.bbc.com/zhongwen/articles/c6y00yj1rxxyo/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "特朗普簽署法律禁止中國電動車進口美國15年",
+      "desc": "這項措施是華盛頓數十年來在汽車產業採取的最重大行動之一。",
+      "date": "2026-12-31",
+      "link": "https://www.bbc.com/zhongwen/articles/cx4gg2dnn8e2o/trad?at_medium=RSS"
     },
     {
       "source": "BBC中文",
@@ -332,18 +339,11 @@
       "link": "https://www.bbc.com/zhongwen/articles/cwlyy1g572xro/trad?at_medium=RSS"
     },
     {
-      "source": "FreightWaves",
-      "title": "Reefer Capacity Is Breaking Away From Van, and Higher Rates Aren’t Bringing Trucks Back",
-      "desc": "Carriers are rejecting nearly one in four contracted refrigerated loads heading into the new year, and while dry van tightened too in 2026, the two ma",
-      "date": "2026-12-30",
-      "link": "https://www.freightwaves.com/news/reefer-capacity-is-breaking-away-from-van-and-higher-rates-arent-bringing-trucks-back"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Small brands, individuals fear shipping losses as UniUni liquidation proceeds",
-      "desc": "As the UniUni bankruptcy process unfolds in the U.S. and Canada, small businesses are worried they could be big losers unless they can quickly retriev",
-      "date": "2026-12-30",
-      "link": "https://www.freightwaves.com/news/small-brands-individuals-fear-shipping-losses-as-uniuni-liquidation-proceeds"
+      "source": "BBC中文",
+      "title": "美國領導層如何解釋對古巴的空襲？",
+      "desc": "在外界連日猜測美國將會採取軍事行動後，特朗普表示，美軍已襲擊古巴首都哈瓦那的一處海軍設施。",
+      "date": "2026-12-31",
+      "link": "https://www.bbc.com/zhongwen/articles/ckreeq9wlpe4o/trad?at_medium=RSS"
     }
   ],
   "tpv": [
