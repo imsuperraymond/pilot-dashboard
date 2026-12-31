@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
   "week": "第37周",
-  "updatedAt": "2026-12-31T05:40:44+08:00",
+  "updatedAt": "2026-12-31T12:57:48+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,6 +304,34 @@
   ],
   "intlNews": [
     {
+      "source": "BBC中文",
+      "title": "從壯觀日食到倒下的機械人運動員：2026年15張最震撼的影像",
+      "desc": "藝術史學家帶你欣賞今年最引人注目的攝影作品，探索它們如何與昔日經典傑作遙相呼應。",
+      "date": "2026-12-31",
+      "link": "https://www.bbc.com/zhongwen/articles/cjr44279vkgzo/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "Gucci母公司老闆為「把大戶當擠乳牛般榨取」言論道歉",
+      "desc": "Gucci高層公開稱VIP客戶「瘋狂」，可像擠乳牛般擠取他們的錢，引發爭議後公開道歉。母公司集團股價一度下跌，業界指道歉可能難挽回頂級客戶信任。",
+      "date": "2026-12-31",
+      "link": "https://www.bbc.com/zhongwen/articles/c6y00yj1rxxyo/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "2027年，人類距離世界末日有多遠？",
+      "desc": "2026年，有關世界末日的預言此起彼落。究竟哪些威脅是真實存在的？",
+      "date": "2026-12-31",
+      "link": "https://www.bbc.com/zhongwen/articles/c62330km3j9eo/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "《沙丘3》中國首映禮取消後獲准上映",
+      "desc": "此前消息稱，電影的服裝設計師受訪時表示，其中一套戲服的設計靈感來自西藏流亡精神領袖達賴喇嘛，導致首映禮被取消。",
+      "date": "2026-12-31",
+      "link": "https://www.bbc.com/zhongwen/articles/cwlyy1g572xro/trad?at_medium=RSS"
+    },
+    {
       "source": "FreightWaves",
       "title": "Reefer Capacity Is Breaking Away From Van, and Higher Rates Aren’t Bringing Trucks Back",
       "desc": "Carriers are rejecting nearly one in four contracted refrigerated loads heading into the new year, and while dry van tightened too in 2026, the two ma",
@@ -316,34 +344,6 @@
       "desc": "As the UniUni bankruptcy process unfolds in the U.S. and Canada, small businesses are worried they could be big losers unless they can quickly retriev",
       "date": "2026-12-30",
       "link": "https://www.freightwaves.com/news/small-brands-individuals-fear-shipping-losses-as-uniuni-liquidation-proceeds"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Over 1,700 transportation, logistics-related workers laid off as 2027 looms",
-      "desc": "Distribution center closures, acquisitions and corporate restructuring are putting 1,750 on the chopping block across the U.S. The post Over 1,700 tra",
-      "date": "2026-12-30",
-      "link": "https://www.freightwaves.com/news/over-1700-transportation-logistics-related-workers-laid-off-as-2027-looms"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Police recover $400K in New Balance shoes near California railroad tracks",
-      "desc": "Investigators believe someone offloaded the merchandise from a passing freight train. Two men face accusations of possessing stolen property and consp",
-      "date": "2026-12-30",
-      "link": "https://www.freightwaves.com/news/police-recover-400k-in-new-balance-shoes-near-california-railroad-tracks"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "The Gemini paradox: the premium network that became a price disruptor",
-      "desc": "In the final part of our three-part review of the container shipping market in 2026, we examine how Gemini’s operating model may have given Maersk and",
-      "date": "2026-12-30",
-      "link": "https://theloadstar.com/the-gemini-paradox-the-premium-network-that-became-a-price-disruptor/"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Weekly rail traffic climbs 6.1%, led by intermodal and metals",
-      "desc": "U.S. rail traffic rose 6.1% year over year in the latest week, driven by double-digit intermodal gains. The post Weekly rail traffic climbs 6.1%, led ",
-      "date": "2026-12-30",
-      "link": "https://www.freightwaves.com/news/weekly-rail-traffic-climbs-6-1-led-by-intermodal-and-metals"
     }
   ],
   "tpv": [
