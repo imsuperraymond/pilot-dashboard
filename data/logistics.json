@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
   "week": "第37周",
-  "updatedAt": "2026-12-31T19:56:58+08:00",
+  "updatedAt": "2026-12-31T21:39:49+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,11 +304,32 @@
   ],
   "intlNews": [
     {
+      "source": "FreightWaves",
+      "title": "Trucking company owner collected $4.75 million for shipments that never happened",
+      "desc": "Internal emails obtained by FreightWaves reveal how $106,000 in questionable freight invoices raised suspicions about a scheme spanning more than four",
+      "date": "2026-12-31",
+      "link": "https://www.freightwaves.com/news/trucking-company-owner-collected-4-75-million-for-shipments-that-never-happened"
+    },
+    {
       "source": "The Loadstar",
       "title": "Forwarders warned over customs liability as US enforcement bites",
       "desc": "Amid intensifying customs enforcement, which has seen BMW hit with a $24m settlement, lawyers have warned forwarders and customs brokers to independen",
       "date": "2026-12-31",
       "link": "https://theloadstar.com/forwarders-warned-over-customs-liability-as-us-enforcement-bites/"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "Nasdaq grants Hub Group conditional extension on overdue filings",
+      "desc": "Hub Group announced it received an extension from Nasdaq to complete its delayed financial filings and keep its shares listed on the exchange as it wo",
+      "date": "2026-12-31",
+      "link": "https://www.freightwaves.com/news/nasdaq-grants-hub-group-conditional-extension-on-overdue-filings"
+    },
+    {
+      "source": "FreightWaves",
+      "title": "New joint employer rule at Labor restores standard from Trump 45",
+      "desc": "The Department of Labor has finalized its rule on determining whether there is a joint employer relationship governing an employee, flipping back to s",
+      "date": "2026-12-31",
+      "link": "https://www.freightwaves.com/news/new-joint-employer-rule-at-labor-restores-standard-from-trump-45"
     },
     {
       "source": "BBC中文",
@@ -323,27 +344,6 @@
       "desc": "煙火透過精確控制時間的化學反應，產生繽紛色彩、圖案與聲響。但儘管人們對煙火懷有深厚情感，未來它們或許不會永遠在夜空中綻放。",
       "date": "2026-12-31",
       "link": "https://www.bbc.com/zhongwen/articles/cwdddyl5nmzeo/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "特朗普簽署法律禁止中國電動車進口美國15年",
-      "desc": "這項措施是華盛頓數十年來在汽車產業採取的最重大行動之一。",
-      "date": "2026-12-31",
-      "link": "https://www.bbc.com/zhongwen/articles/cx4gg2dnn8e2o/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "2027年，人類距離世界末日有多遠？",
-      "desc": "2026年，有關世界末日的預言此起彼落。究竟哪些威脅是真實存在的？",
-      "date": "2026-12-31",
-      "link": "https://www.bbc.com/zhongwen/articles/c62330km3j9eo/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "《沙丘3》中國首映禮取消後獲准上映",
-      "desc": "此前消息稱，電影的服裝設計師受訪時表示，其中一套戲服的設計靈感來自西藏流亡精神領袖達賴喇嘛，導致首映禮被取消。",
-      "date": "2026-12-31",
-      "link": "https://www.bbc.com/zhongwen/articles/cwlyy1g572xro/trad?at_medium=RSS"
     }
   ],
   "tpv": [
