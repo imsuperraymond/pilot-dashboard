@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
   "week": "第37周",
-  "updatedAt": "2026-12-31T21:39:49+08:00",
+  "updatedAt": "2026-12-31T23:02:14+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -311,6 +311,13 @@
       "link": "https://www.freightwaves.com/news/trucking-company-owner-collected-4-75-million-for-shipments-that-never-happened"
     },
     {
+      "source": "FreightWaves",
+      "title": "TQL backed by appellate court in transparency fight with Pink Cheetah",
+      "desc": "Not even a week after the Federal Motor Carrier Safety Administration revealed its proposed rule on broker transparency, Total Quality Logistics (TQL)",
+      "date": "2026-12-31",
+      "link": "https://www.freightwaves.com/news/tql-backed-by-appellate-court-in-transparency-fight-with-pink-cheetah"
+    },
+    {
       "source": "The Loadstar",
       "title": "Forwarders warned over customs liability as US enforcement bites",
       "desc": "Amid intensifying customs enforcement, which has seen BMW hit with a $24m settlement, lawyers have warned forwarders and customs brokers to independen",
@@ -337,13 +344,6 @@
       "desc": "儘管俄羅斯在烏克蘭各地的推進速度有所放緩，但隨着這場戰爭即將屆滿五週年，針對經濟和交通基礎設施的襲擊已日益成為戰爭的顯著特徵，對平民造成嚴重影響。",
       "date": "2026-12-31",
       "link": "https://www.bbc.com/zhongwen/articles/cq8eep1234jzo/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "跨年煙火為何如此繽紛？揭開絢麗色彩背後的化學原理",
-      "desc": "煙火透過精確控制時間的化學反應，產生繽紛色彩、圖案與聲響。但儘管人們對煙火懷有深厚情感，未來它們或許不會永遠在夜空中綻放。",
-      "date": "2026-12-31",
-      "link": "https://www.bbc.com/zhongwen/articles/cwdddyl5nmzeo/trad?at_medium=RSS"
     }
   ],
   "tpv": [
