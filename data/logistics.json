@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
   "week": "第37周",
-  "updatedAt": "2027-01-01T17:01:20+08:00",
+  "updatedAt": "2027-01-01T20:12:49+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -319,17 +319,17 @@
     },
     {
       "source": "BBC中文",
-      "title": "飲食與情緒的科學：吃對東西真的能讓我們更開心嗎？",
-      "desc": "我們的大腦和腸道之間有著深刻的連結——那麼，正確的食物能否促進我們的心理健康呢？",
-      "date": "2027-01-01",
-      "link": "https://www.bbc.com/zhongwen/articles/c9gkkg3n2z54o/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
       "title": "演員興訴稱《GTA 6》角色與自己相似",
       "desc": "一名演員起訴《俠盜獵車手6》（GTA 6）的製作方，稱該遊戲其中一個角色的形像與自己高度相似。",
       "date": "2027-01-01",
       "link": "https://www.bbc.com/zhongwen/articles/c60rr5rgkqr2o/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "英國18歲或以下終身禁煙令元旦日實施",
+      "desc": "從2027年元旦日起，英國任何年滿18歲的人士，今後都無法合法購買香煙或煙草，政府旨在以此培育無煙一代。",
+      "date": "2027-01-01",
+      "link": "https://www.bbc.com/zhongwen/articles/crz99yw1n3weo/trad?at_medium=RSS"
     },
     {
       "source": "BBC中文",
