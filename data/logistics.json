@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
   "week": "第37周",
-  "updatedAt": "2027-01-01T05:32:37+08:00",
+  "updatedAt": "2027-01-01T13:19:04+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -304,46 +304,46 @@
   ],
   "intlNews": [
     {
+      "source": "BBC中文",
+      "title": "從 Gucci 到 Lululemon：老闆失言如何損害企業生意？",
+      "desc": "公司領導人若發表不合言論可能會引發反彈，而要平息這些反彈則需耗費時日。",
+      "date": "2027-01-01",
+      "link": "https://www.bbc.com/zhongwen/articles/cw8ddgv6dv07o/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "中風重生的蘇珊大媽：「我想演唱007電影主題曲」",
+      "desc": "這位蘇格蘭歌手中風後奇蹟般康復，令她重獲新生，並對抱有遠大的抱負。",
+      "date": "2027-01-01",
+      "link": "https://www.bbc.com/zhongwen/articles/ckg55qvd9062o/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "飲食與情緒的科學：吃對東西真的能讓我們更開心嗎？",
+      "desc": "我們的大腦和腸道之間有著深刻的連結——那麼，正確的食物能否促進我們的心理健康呢？",
+      "date": "2027-01-01",
+      "link": "https://www.bbc.com/zhongwen/articles/c9gkkg3n2z54o/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "演員興訴稱《GTA 6》角色與自己相似",
+      "desc": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
+      "date": "2027-01-01",
+      "link": "https://www.bbc.com/zhongwen/articles/c60rr5rgkqr2o/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "印控克什米爾雪崩造成嚴重傷亡",
+      "desc": "一名部長表示，由於天氣條件極端惡劣，遺體搜索工作「面臨困難」。",
+      "date": "2027-01-01",
+      "link": "https://www.bbc.com/zhongwen/articles/cmqll6np17zgo/trad?at_medium=RSS"
+    },
+    {
       "source": "FreightWaves",
       "title": "Trucking company owner collected $4.75 million for shipments that never happened",
       "desc": "Internal emails obtained by FreightWaves reveal how $106,000 in questionable freight invoices raised suspicions about a scheme spanning more than four",
       "date": "2026-12-31",
       "link": "https://www.freightwaves.com/news/trucking-company-owner-collected-4-75-million-for-shipments-that-never-happened"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "C.H. Robinson: 2027 insurance increases limited despite courtroom setbacks",
-      "desc": "True to what C.H. Robinson executives have been saying for months–that the double whammy of Montgomery vs. Caribe Transport II and the Lipe vs. Lupus ",
-      "date": "2026-12-31",
-      "link": "https://www.freightwaves.com/news/c-h-robinson-2027-insurance-increases-limited-despite-courtroom-setbacks"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Gofo redelivers 50% of abandoned UniUni packages requested by retailers",
-      "desc": "Gofo says it is doing a good job clearing out undelivered packages on behalf of bankrupt UniUni and restoring its own network performance. The post Go",
-      "date": "2026-12-31",
-      "link": "https://www.freightwaves.com/news/gofo-redelivers-50-of-abandoned-uniuni-packages-requested-by-retailers"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "TQL backed by appellate court in transparency fight with Pink Cheetah",
-      "desc": "Not even a week after the Federal Motor Carrier Safety Administration revealed its proposed rule on broker transparency, Total Quality Logistics (TQL)",
-      "date": "2026-12-31",
-      "link": "https://www.freightwaves.com/news/tql-backed-by-appellate-court-in-transparency-fight-with-pink-cheetah"
-    },
-    {
-      "source": "The Loadstar",
-      "title": "Forwarders warned over customs liability as US enforcement bites",
-      "desc": "Amid intensifying customs enforcement, which has seen BMW hit with a $24m settlement, lawyers have warned forwarders and customs brokers to independen",
-      "date": "2026-12-31",
-      "link": "https://theloadstar.com/forwarders-warned-over-customs-liability-as-us-enforcement-bites/"
-    },
-    {
-      "source": "FreightWaves",
-      "title": "Nasdaq grants Hub Group conditional extension on overdue filings",
-      "desc": "Hub Group announced it received an extension from Nasdaq to complete its delayed financial filings and keep its shares listed on the exchange as it wo",
-      "date": "2026-12-31",
-      "link": "https://www.freightwaves.com/news/nasdaq-grants-hub-group-conditional-extension-on-overdue-filings"
     }
   ],
   "tpv": [
