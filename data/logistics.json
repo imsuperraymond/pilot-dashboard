@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
   "week": "第37周",
-  "updatedAt": "2027-01-01T20:12:49+08:00",
+  "updatedAt": "2027-01-01T22:10:33+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -312,17 +312,17 @@
     },
     {
       "source": "BBC中文",
+      "title": "賴清德稱「和平不能只靠一紙協定」 元旦演說能看到些什麼",
+      "desc": "賴清德元旦新年談話在國際社會高度關注台海情勢、中國人民解放軍建軍百年，以及香港移交30週年的背景下登場。",
+      "date": "2027-01-01",
+      "link": "https://www.bbc.com/zhongwen/articles/c6d77g3qdypxo/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
       "title": "中風重生的蘇珊大媽：「我想演唱007電影主題曲」",
       "desc": "這位蘇格蘭歌手中風後奇蹟般康復，令她重獲新生，並對抱有遠大的抱負。",
       "date": "2027-01-01",
       "link": "https://www.bbc.com/zhongwen/articles/ckg55qvd9062o/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "演員興訴稱《GTA 6》角色與自己相似",
-      "desc": "一名演員起訴《俠盜獵車手6》（GTA 6）的製作方，稱該遊戲其中一個角色的形像與自己高度相似。",
-      "date": "2027-01-01",
-      "link": "https://www.bbc.com/zhongwen/articles/c60rr5rgkqr2o/trad?at_medium=RSS"
     },
     {
       "source": "BBC中文",
