@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
   "week": "第37周",
-  "updatedAt": "2027-01-01T13:19:04+08:00",
+  "updatedAt": "2027-01-01T16:37:24+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -339,11 +339,11 @@
       "link": "https://www.bbc.com/zhongwen/articles/cmqll6np17zgo/trad?at_medium=RSS"
     },
     {
-      "source": "FreightWaves",
-      "title": "Trucking company owner collected $4.75 million for shipments that never happened",
-      "desc": "Internal emails obtained by FreightWaves reveal how $106,000 in questionable freight invoices raised suspicions about a scheme spanning more than four",
-      "date": "2026-12-31",
-      "link": "https://www.freightwaves.com/news/trucking-company-owner-collected-4-75-million-for-shipments-that-never-happened"
+      "source": "BBC中文",
+      "title": "美國為何禁止銷售中國汽車？",
+      "desc": "美國禁止中國汽車在美銷售至2042年，稱保護本土產業免於「滅絕級」威脅。北京批評保護主義，此舉或加劇美中關係緊張？",
+      "date": "2027-01-01",
+      "link": "https://www.bbc.com/zhongwen/articles/cv622jp56npzo/trad?at_medium=RSS"
     }
   ],
   "tpv": [
