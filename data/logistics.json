@@ -1,7 +1,7 @@
 {
   "date": "2027-01-02",
   "week": "第37周",
-  "updatedAt": "2027-01-02T05:49:51+08:00",
+  "updatedAt": "2027-01-02T12:48:57+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -305,10 +305,24 @@
   "intlNews": [
     {
       "source": "BBC中文",
-      "title": "從 Gucci 到 Lululemon：老闆失言如何損害企業生意？",
-      "desc": "公司領導人若發表不合言論可能會引發反彈，而要平息這些反彈則需耗費時日。",
-      "date": "2027-01-01",
-      "link": "https://www.bbc.com/zhongwen/articles/cw8ddgv6dv07o/trad?at_medium=RSS"
+      "title": "美國以色列大規模攻擊伊朗 哈梅內伊下落未明特朗普稱或已身亡",
+      "desc": "美國和以色列對伊朗發動新一輪大規模軍事攻擊，特朗普稱軍事行動遠未結束。伊朗已展開反擊，多個中東國家受到波及。",
+      "date": "2027-01-02",
+      "link": "https://www.bbc.com/zhongwen/articles/crz99y1j12y5o/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "美國和以色列再度攻擊伊朗：中東戰火重燃，目前已知什麼？",
+      "desc": "美國和以色列再度對伊朗發動大規模攻擊，美軍稱此次動用了據報是其威力最大的非核武器。伊朗誓言反擊，多個中東國家也面臨導彈威脅。",
+      "date": "2027-01-02",
+      "link": "https://www.bbc.com/zhongwen/articles/cmr44zdnqpe2o/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "特朗普重燃伊朗戰火，與國會的政治較量一觸即發",
+      "desc": "BBC駐北美記者安東尼·澤克爾分析指出，就在民主黨接掌美國國會前幾天，特朗普對古巴和伊朗發動了大規模軍事行動。",
+      "date": "2027-01-02",
+      "link": "https://www.bbc.com/zhongwen/articles/c6eqqg1xl7nwo/trad?at_medium=RSS"
     },
     {
       "source": "BBC中文",
@@ -316,13 +330,6 @@
       "desc": "賴清德元旦新年談話在國際社會高度關注台海情勢、中國人民解放軍建軍百年，以及香港移交30週年的背景下登場。",
       "date": "2027-01-01",
       "link": "https://www.bbc.com/zhongwen/articles/c6d77g3qdypxo/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "中風重生的蘇珊大媽：「我想演唱007電影主題曲」",
-      "desc": "這位蘇格蘭歌手中風後奇蹟般康復，令她重獲新生，並對抱有遠大的抱負。",
-      "date": "2027-01-01",
-      "link": "https://www.bbc.com/zhongwen/articles/ckg55qvd9062o/trad?at_medium=RSS"
     },
     {
       "source": "BBC中文",
@@ -337,13 +344,6 @@
       "desc": "一名部長表示，由於天氣條件極端惡劣，遺體搜索工作「面臨困難」。",
       "date": "2027-01-01",
       "link": "https://www.bbc.com/zhongwen/articles/cmqll6np17zgo/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "美國為何禁止銷售中國汽車？",
-      "desc": "美國禁止中國汽車在美銷售至2042年，稱保護本土產業免於「滅絕級」威脅。北京批評保護主義，此舉或加劇美中關係緊張？",
-      "date": "2027-01-01",
-      "link": "https://www.bbc.com/zhongwen/articles/cv622jp56npzo/trad?at_medium=RSS"
     }
   ],
   "tpv": [
