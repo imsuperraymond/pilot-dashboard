@@ -1,7 +1,7 @@
 {
   "date": "2027-01-03",
   "week": "第37周",
-  "updatedAt": "2027-01-03T01:54:17+08:00",
+  "updatedAt": "2027-01-03T03:51:09+08:00",
   "freight": [
     {
       "route": "美西 LA/LB",
@@ -306,16 +306,30 @@
     {
       "source": "BBC中文",
       "title": "美國以色列對伊朗新一輪攻擊：中東戰火重燃，目前已知什麼？",
-      "desc": "美國表示已對伊朗投下「炸彈之母」，據稱這是美方威力最強大的非核武器。",
+      "desc": "特朗普稱，伊朗最高領袖穆傑塔巴·哈梅內伊（Mojtaba Khamenei）是此次攻擊中身亡的伊朗高級官員之一。伊朗官員此前則表示，他仍然在世。",
       "date": "2027-01-02",
       "link": "https://www.bbc.com/zhongwen/articles/cmr44zdnqpe2o/trad?at_medium=RSS"
     },
     {
       "source": "BBC中文",
-      "title": "特朗普稱「大規模攻擊」伊朗將持續至「全部軍事目標達成」",
-      "desc": "特朗普稱，美國將持續攻擊直至摧毀伊朗的「戰爭機器」。伊朗最高領袖哈梅內伊下落未明，伊朗的反擊已波及多個中東國家，區內航運及航空交通受到干擾。",
+      "title": "美國、以色列空襲伊朗：特朗普稱穆傑塔巴·哈梅內伊已身亡",
+      "desc": "特朗普及以色列方面稱哈梅內伊已在攻擊中身亡，伊朗尚未證實。伊朗誓言繼續反擊，不會停火，戰事進一步波及中東多國及全球能源供應。",
       "date": "2027-01-02",
       "link": "https://www.bbc.com/zhongwen/articles/crz99y1j12y5o/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "分析：成功的戰爭都有明確戰略目標，但這場伊朗戰爭沒有",
+      "desc": "美國和以色列重啟了對伊朗的戰爭，但這場戰爭的目標究竟是什麼？",
+      "date": "2027-01-02",
+      "link": "https://www.bbc.com/zhongwen/articles/cq5yyknk7227o/trad?at_medium=RSS"
+    },
+    {
+      "source": "BBC中文",
+      "title": "「炸彈之母」是什麼？這種美國武器的威力有多大？",
+      "desc": "美軍首度對伊朗動用被稱為「炸彈之母」的巨型炸彈。這款威力驚人的非核武器有何特點？為何美軍選擇用它轟炸伊朗法西島？",
+      "date": "2027-01-02",
+      "link": "https://www.bbc.com/zhongwen/articles/ckeqqg85vwq8o/trad?at_medium=RSS"
     },
     {
       "source": "BBC中文",
@@ -330,20 +344,6 @@
       "desc": "賴清德元旦新年談話在國際社會高度關注台海情勢、中國人民解放軍建軍百年，以及香港移交30週年的背景下登場。",
       "date": "2027-01-01",
       "link": "https://www.bbc.com/zhongwen/articles/c6d77g3qdypxo/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "英國18歲或以下終身禁煙令元旦日實施",
-      "desc": "從2027年元旦日起，英國任何年滿18歲的人士，今後都無法合法購買香煙或煙草，政府旨在以此培育無煙一代。",
-      "date": "2027-01-01",
-      "link": "https://www.bbc.com/zhongwen/articles/crz99yw1n3weo/trad?at_medium=RSS"
-    },
-    {
-      "source": "BBC中文",
-      "title": "印控克什米爾雪崩造成嚴重傷亡",
-      "desc": "一名部長表示，由於天氣條件極端惡劣，遺體搜索工作「面臨困難」。",
-      "date": "2027-01-01",
-      "link": "https://www.bbc.com/zhongwen/articles/cmqll6np17zgo/trad?at_medium=RSS"
     }
   ],
   "tpv": [
